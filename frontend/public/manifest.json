@@ -1,0 +1,20 @@
+{
+  "short_name": "TNPSC Academy",
+  "name": "TNPSC Academy - AI Learning Ecosystem",
+  "description": "Bilingual AI-powered preparation ecosystem for TNPSC Group 4, VAO, and Civil Services examinations.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#142B4A",
+  "background_color": "#F7F9FC",
+  "lang": "ta",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

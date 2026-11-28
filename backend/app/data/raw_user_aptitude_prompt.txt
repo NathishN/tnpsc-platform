@@ -1,0 +1,2958 @@
+<USER_REQUEST>
+TNPSC Aptitude & Mental Ability – Previous Year Analysis + 100 Probable MCQs
+For TNPSC Group 4, Group 2/2A and Group 1 preparation, I recommend preparing Aptitude as a separate scoring subject rather than studying it only as a small part of General Studies.
+The important strategy is to combine:
+TNPSC previous-year question patterns – to understand what the commission repeatedly asks.
+Banking examination patterns – to develop calculation speed and problem-solving ability.
+Repeated mathematical models – to prepare for questions where the numbers change but the underlying concept remains the same.
+Mental Ability and Logical Reasoning – to cover both numerical and non-numerical questions.
+1. TNPSC examination pattern
+According to the official TNPSC examination scheme:
+Examination
+Aptitude & Mental Ability
+Group 4
+25 questions
+Group 2/2A Prelims
+25 questions
+Group 1 Prelims
+25 questions
+These are SSLC-standard questions. The Group 4 examination has 200 questions overall, with 25 Aptitude and Mental Ability questions. [tnpsc.gov.in](https://www.tnpsc.gov.in/static_pdf/syllabus/G4_Scheme_Revised_27012022.pdf)[tnpsc.gov.in](https://www.tnpsc.gov.in/English/scheme.html)[tnpsc.gov.in](https://tnpsc.gov.in/document/english/Group%20I%20Notification%202026_E.pdf)
+2. Previous-year question paper analysis
+I compared the available historical paper analyses, including Group 2/2A papers from 2013–2025, recent Group 4 papers and the November 2026 Group 2 paper.
+A particularly useful finding is that the 2025 Group 2/2A analysis identified these aptitude topics:
+Chronological order and sequencing
+Coding and decoding
+Compound interest
+Dice and cube arrangement
+Divisibility rules
+HCF and ratio
+LCM and time periods
+Mensuration
+The 2026 Group 2 paper analysis also reports a time-and-work question. [superprep.io](https://www.superprep.io/papers/tnpsc/group-2-2a/analysis)[superprep.io](https://superprep.io/papers/tnpsc/group-2-2a/group-2-2a-2025-september-gt/analysis)[athiyamanteam.com](https://athiyamanteam.com/wp-content/uploads/2026/11/TNPSC_GROUP2_2026_APTITUDE_ANSWER_KEY.pdf)
+(High-priority preparation)
+3. Topic-wise priority
+The following is a preparation priority, not an official TNPSC question distribution.
+Priority
+Topic
+Importance
+Very high
+Percentage
+Essential
+Very high
+Ratio and proportion
+Essential
+Very high
+HCF and LCM
+Essential
+Very high
+Time and work
+Essential
+Very high
+Profit, loss and discount
+Essential
+Very high
+Simple and compound interest
+Essential
+Very high
+Number system and divisibility
+Essential
+High
+Average
+Important
+High
+Time, speed and distance
+Important
+High
+Mensuration
+Important
+High
+Simplification
+Important
+High
+Coding and decoding
+Important
+High
+Number and alphabet series
+Important
+High
+Calendar and clock
+Important
+High
+Dice and cube
+Important
+Medium
+Permutation and combination
+Additional practice
+Medium
+Probability
+Additional practice
+Medium
+Data interpretation
+Important for banking
+Medium
+Ages
+Important
+Medium
+Mixtures and allegations
+Banking-oriented
+Important distinction: TNPSC questions generally emphasize SSLC-level arithmetic and basic reasoning. Banking examinations often go further into speed maths, data interpretation, probability, mixtures, and complex arithmetic reasoning. Prepare the TNPSC level first, then increase difficulty for banking exams.
+4. 100 probable TNPSC Aptitude MCQs
+These are original practice questions constructed from recurring PYQ concepts and examination-style models. They are not claimed to be actual or leaked future questions.
+Section A – Number System, HCF, LCM and Simplification
+(High priority)
+Questions 1–15
+Q1. Find the HCF of 36, 48 and 60.
+A) 6
+B) 12
+C) 18
+D) 24
+Q2. Find the LCM of 12, 15 and 20.
+A) 30
+B) 45
+C) 60
+D) 120
+Q3. What is the smallest number which when divided by 12, 15 and 20 leaves a remainder of 5 in each case?
+A) 55
+B) 60
+C) 65
+D) 125
+Q4. Find the greatest number that divides 187 and 233 leaving remainders 7 and 8 respectively.
+A) 12
+B) 15
+C) 18
+D) 20
+Q5. Which of the following numbers is divisible by 9?
+A) 45231
+B) 45322
+C) 45124
+D) 45233
+Q6. Find the unit digit of \(7^{45}\).
+A) 1
+B) 3
+C) 7
+D) 9
+Q7. How many prime numbers are there between 10 and 30?
+A) 5
+B) 6
+C) 7
+D) 8
+Q8. Find the sum of the first 20 natural numbers.
+A) 190
+B) 200
+C) 210
+D) 220
+Q9. What is the smallest perfect square divisible by 12, 18 and 30?
+A) 900
+B) 1800
+C) 3600
+D) 7200
+Q10. Simplify: \(48 \div 6 \times 4 + 12 - 8\).
+A) 32
+B) 36
+C) 40
+D) 44
+Q11. Find the number of factors of 72.
+A) 10
+B) 12
+C) 14
+D) 16
+Q12. The product of two numbers is 2160 and their HCF is 12. Find their LCM.
+A) 120
+B) 150
+C) 180
+D) 200
+Q13. Find the remainder when \(2^{10}\) is divided by 7.
+A) 1
+B) 2
+C) 3
+D) 4
+Q14. Find the sum of the first 15 odd natural numbers.
+A) 200
+B) 215
+C) 225
+D) 250
+Q15. A number is divisible by both 5 and 6. Which of the following must be true?
+A) It is divisible by 10 only
+B) It is divisible by 15 only
+C) It is divisible by 30
+D) It is divisible by 60
+Section B – Percentage, Profit, Loss and Discount
+(Very high priority)
+Questions 16–30
+Q16. Find 25% of 640.
+A) 120
+B) 140
+C) 160
+D) 180
+Q17. A number is increased by 20% and then decreased by 20%. Find the net percentage change.
+A) No change
+B) 2% decrease
+C) 4% decrease
+D) 4% increase
+Q18. The price of a product increases from ₹500 to ₹600. Find the percentage increase.
+A) 10%
+B) 15%
+C) 20%
+D) 25%
+Q19. A student scores 360 marks out of 450. Find the percentage.
+A) 75%
+B) 80%
+C) 85%
+D) 90%
+Q20. A shopkeeper buys an article for ₹800 and sells it for ₹1,000. Find the profit percentage.
+A) 20%
+B) 25%
+C) 30%
+D) 35%
+Q21. An article is sold for ₹720 at a loss of 10%. Find its cost price.
+A) ₹750
+B) ₹780
+C) ₹800
+D) ₹850
+Q22. A product marked at ₹2,000 is sold at a discount of 15%. Find the selling price.
+A) ₹1,600
+B) ₹1,650
+C) ₹1,700
+D) ₹1,750
+Q23. A person spends 75% of his income and saves ₹5,000. Find his total income.
+A) ₹15,000
+B) ₹18,000
+C) ₹20,000
+D) ₹25,000
+Q24. The population of a town is 20,000. It increases by 10% every year. Find the population after two years.
+A) 22,000
+B) 23,000
+C) 24,000
+D) 24,200
+Q25. A shopkeeper sells two articles for ₹1,000 each. On one he gains 20%, and on the other he loses 20%. Find the overall result.
+A) 4% profit
+B) 4% loss
+C) No profit, no loss
+D) 2% loss
+Q26. If 40% of a number is 120, find the number.
+A) 250
+B) 280
+C) 300
+D) 320
+Q27. The salary of an employee is increased by 15%. If the original salary is ₹20,000, find the new salary.
+A) ₹22,000
+B) ₹22,500
+C) ₹23,000
+D) ₹24,000
+Q28. A product is sold at a 10% discount on its marked price of ₹1,500. Find the discount amount.
+A) ₹100
+B) ₹125
+C) ₹150
+D) ₹200
+Q29. A number is 30% more than 200. Find the number.
+A) 230
+B) 240
+C) 250
+D) 260
+Q30. The price of rice decreases by 20%. By what percentage can consumption increase so that expenditure remains unchanged?
+A) 20%
+B) 25%
+C) 30%
+D) 40%
+Section C – Ratio, Proportion, Average and Ages
+(Very high priority)
+Questions 31–45
+Q31. Divide ₹840 in the ratio 3:4.
+A) ₹360, ₹480
+B) ₹320, ₹520
+C) ₹400, ₹440
+D) ₹300, ₹540
+Q32. The ratio of boys to girls in a class is 5:3. If there are 40 boys, find the number of girls.
+A) 20
+B) 24
+C) 28
+D) 32
+Q33. Two numbers are in the ratio 4:7 and their sum is 99. Find the smaller number.
+A) 30
+B) 32
+C) 36
+D) 42
+Q34. The average of five numbers is 24. Find their total sum.
+A) 100
+B) 110
+C) 120
+D) 125
+Q35. The average age of 10 students is 18 years. If a teacher aged 40 joins them, find the new average age.
+A) 19
+B) 20
+C) 21
+D) 22
+Q36. The average of 8 numbers is 15. If one number 22 is removed, find the average of the remaining numbers.
+A) 13
+B) 14
+C) 15
+D) 16
+Q37. The present ages of A and B are in the ratio 3:5. After 10 years, their ages will be in the ratio 5:7. Find A's present age.
+A) 10 years
+B) 12 years
+C) 15 years
+D) 18 years
+Q38. The sum of the ages of a father and son is 60 years. The father's age is four times the son's age. Find the son's age.
+A) 10
+B) 12
+C) 15
+D) 20
+Q39. The average of 6 consecutive even numbers is 25. Find the largest number.
+A) 28
+B) 30
+C) 32
+D) 34
+Q40. If A:B = 2:3 and B:C = 4:5, find A:B:C.
+A) 8:12:15
+B) 2:4:5
+C) 6:8:10
+D) 4:6:8
+Q41. Three numbers are in the ratio 2:3:4. Their sum is 108. Find the largest number.
+A) 36
+B) 42
+C) 48
+D) 54
+Q42. The average of 20 numbers is 35. If each number is increased by 5, find the new average.
+A) 35
+B) 38
+C) 40
+D) 45
+Q43. The present age of a mother is three times that of her daughter. After 12 years, the mother's age will be twice the daughter's age. Find the daughter's present age.
+A) 10 years
+B) 12 years
+C) 15 years
+D) 18 years
+Q44. A sum of money is divided among A, B and C in the ratio 2:3:5. If C receives ₹1,000, find the total amount.
+A) ₹1,500
+B) ₹1,800
+C) ₹2,000
+D) ₹2,500
+Q45. The average marks of 30 students is 60. If the average marks of 20 students is 55, find the average marks of the remaining 10 students.
+A) 65
+B) 68
+C) 70
+D) 75
+Section D – Simple Interest, Compound Interest, Time and Work
+(Very high priority)
+Questions 46–60
+Q46. Find the simple interest on ₹5,000 at 10% per annum for 2 years.
+A) ₹500
+B) ₹750
+C) ₹1,000
+D) ₹1,200
+Q47. Find the compound interest on ₹10,000 at 10% per annum for 2 years, compounded annually.
+A) ₹2,000
+B) ₹2,100
+C) ₹2,200
+D) ₹2,500
+Q48. At what rate of simple interest will ₹2,000 earn ₹400 in 4 years?
+A) 4%
+B) 5%
+C) 6%
+D) 8%
+Q49. A sum doubles itself in 8 years at simple interest. Find the rate of interest.
+A) 10%
+B) 12.5%
+C) 15%
+D) 20%
+Q50. A can complete a work in 12 days and B in 18 days. How many days will they take together?
+A) 6.2 days
+B) 7.2 days
+C) 8 days
+D) 9 days
+Q51. A can complete a work in 15 days. What fraction of the work will be completed in 5 days?
+A) 1/2
+B) 1/3
+C) 1/4
+D) 2/3
+Q52. A is twice as efficient as B. If B completes a work in 20 days, how many days will A take?
+A) 5
+B) 10
+C) 15
+D) 20
+Q53. 12 workers complete a job in 15 days. How many days will 20 workers take to complete the same job, assuming equal efficiency?
+A) 8
+B) 9
+C) 10
+D) 12
+Q54. A pipe fills a tank in 6 hours, while another empties it in 12 hours. If both are opened together, how long will it take to fill the tank?
+A) 8 hours
+B) 10 hours
+C) 12 hours
+D) 15 hours
+Q55. A and B together complete a work in 8 days. A alone completes it in 12 days. Find the time taken by B alone.
+A) 18 days
+B) 20 days
+C) 24 days
+D) 30 days
+Q56. Find the compound interest on ₹5,000 at 20% per annum for 2 years.
+A) ₹2,000
+B) ₹2,100
+C) ₹2,200
+D) ₹2,400
+Q57. The difference between compound interest and simple interest on ₹10,000 at 10% for 2 years is:
+A) ₹50
+B) ₹100
+C) ₹150
+D) ₹200
+Q58. 8 men can complete a work in 12 days. How many men are required to complete the same work in 6 days?
+A) 12
+B) 14
+C) 16
+D) 18
+Q59. A can complete a work in 10 days and B in 15 days. They work together for 3 days. What fraction of the work remains?
+A) 1/4
+B) 1/3
+C) 1/2
+D) 2/3
+Q60. A person invests ₹8,000 at 5% simple interest for 3 years. Find the total amount.
+A) ₹8,800
+B) ₹9,000
+C) ₹9,200
+D) ₹9,500
+Section E – Time, Speed, Distance and Mensuration
+Questions 61–70
+Q61. A car travels 180 km in 3 hours. Find its average speed.
+A) 50 km/hr
+B) 55 km/hr
+C) 60 km/hr
+D) 65 km/hr
+Q62. A train travels at 72 km/hr. Convert its speed into metres per second.
+A) 15 m/s
+B) 18 m/s
+C) 20 m/s
+D) 25 m/s
+Q63. A man walks at 5 km/hr. How much distance will he cover in 2 hours 30 minutes?
+A) 10 km
+B) 12 km
+C) 12.5 km
+D) 15 km
+Q64. A train 150 metres long crosses a pole in 10 seconds. Find its speed.
+A) 45 km/hr
+B) 50 km/hr
+C) 54 km/hr
+D) 60 km/hr
+Q65. Find the area of a rectangle whose length is 20 cm and breadth is 12 cm.
+A) 220 cm²
+B) 230 cm²
+C) 240 cm²
+D) 250 cm²
+Q66. Find the perimeter of a square whose area is 144 cm².
+A) 36 cm
+B) 40 cm
+C) 44 cm
+D) 48 cm
+Q67. Find the area of a circle with radius 7 cm. Use \(\pi=22/7\).
+A) 144 cm²
+B) 154 cm²
+C) 164 cm²
+D) 174 cm²
+Q68. The length and breadth of a rectangle are in the ratio 3:2. If its perimeter is 50 cm, find its area.
+A) 120 cm²
+B) 135 cm²
+C) 150 cm²
+D) 160 cm²
+Q69. Find the volume of a cube whose side is 5 cm.
+A) 100 cm³
+B) 115 cm³
+C) 125 cm³
+D) 150 cm³
+Q70. A person covers half of a journey at 40 km/hr and the remaining half at 60 km/hr. Find the average speed for the entire journey.
+A) 45 km/hr
+B) 48 km/hr
+C) 50 km/hr
+D) 52 km/hr
+Section F – Logical Reasoning and Mental Ability
+(High priority)
+Questions 71–85
+Q71. Find the next number in the series:
+2, 6, 12, 20, 30, ?
+A) 36
+B) 40
+C) 42
+D) 44
+Q72. Find the missing number:
+3, 9, 27, 81, ?
+A) 162
+B) 189
+C) 216
+D) 243
+Q73. Find the next letter:
+A, C, F, J, O, ?
+A) T
+B) U
+C) V
+D) W
+Q74. If CAT is coded as DBU, how is DOG coded?
+A) EPH
+B) EOG
+C) FPH
+D) EPG
+Q75. If SOUTH is written as HTUOS, how is NORTH written?
+A) HTRON
+B) HNORT
+C) NROTH
+D) HORTN
+Q76. Find the odd one out.
+A) 16
+B) 25
+C) 36
+D) 48
+Q77. Ravi walks 5 km north, then 3 km east, then 5 km south. How far is he from his starting point?
+A) 2 km
+B) 3 km
+C) 5 km
+D) 8 km
+Q78. If today is Monday, what day will it be after 45 days?
+A) Tuesday
+B) Wednesday
+C) Thursday
+D) Friday
+Q79. Find the angle between the hour hand and minute hand at 3:00.
+A) 60°
+B) 75°
+C) 90°
+D) 120°
+Q80. In a row, Kumar is 15th from the left and 20th from the right. Find the total number of people.
+A) 33
+B) 34
+C) 35
+D) 36
+Q81. If A = 1, B = 2, ..., Z = 26, find the value of DOG.
+A) 24
+B) 25
+C) 26
+D) 27
+Q82. Find the missing term:
+AZ, BY, CX, DW, ?
+A) EU
+B) EV
+C) FU
+D) EX
+Q83. A is the brother of B. B is the sister of C. How is A related to C?
+A) Father
+B) Brother
+C) Uncle
+D) Cousin
+Q84. Find the odd pair.
+A) 2 – 4
+B) 3 – 9
+C) 4 – 16
+D) 5 – 20
+Q85. If 5 + 3 = 28, 4 + 2 = 20 and 6 + 2 = 40, then 7 + 3 = ?
+A) 49
+B) 56
+C) 58
+D) 70
+Section G – Advanced Reasoning and Banking-Oriented Questions
+Questions 86–100
+These are useful for extending your preparation beyond the basic TNPSC level.
+Q86. A bag contains 5 red balls and 3 blue balls. What is the probability of selecting a blue ball?
+A) 3/5
+B) 3/8
+C) 5/8
+D) 1/2
+Q87. In how many ways can 4 different books be arranged on a shelf?
+A) 12
+B) 16
+C) 20
+D) 24
+Q88. A mixture contains milk and water in the ratio 5:3. If the total mixture is 40 litres, find the quantity of milk.
+A) 20 litres
+B) 25 litres
+C) 30 litres
+D) 35 litres
+Q89. A man buys 10 articles for ₹100 and sells 8 articles for ₹100. Find his profit percentage.
+A) 20%
+B) 25%
+C) 30%
+D) 40%
+Q90. Two trains of lengths 100 m and 150 m travel in opposite directions at 36 km/hr and 54 km/hr. Find the time taken to cross each other.
+A) 8 seconds
+B) 10 seconds
+C) 12 seconds
+D) 15 seconds
+Q91. A can do a job in 20 days and B in 30 days. They work together for 5 days. What percentage of work is completed?
+A) 25%
+B) 35%
+C) 41⅔%
+D) 50%
+Q92. A sum of ₹6,000 is divided between A and B in the ratio 7:5. How much does B receive?
+A) ₹2,000
+B) ₹2,500
+C) ₹3,000
+D) ₹3,500
+Q93. Find the missing number:
+4, 9, 19, 39, 79, ?
+A) 149
+B) 159
+C) 169
+D) 179
+Q94. A person spends 30% of his salary on rent, 20% on food and 10% on transport. If his salary is ₹40,000, how much does he save?
+A) ₹12,000
+B) ₹14,000
+C) ₹16,000
+D) ₹18,000
+Q95. A and B invest ₹5,000 and ₹8,000 respectively in a business. If the total profit is ₹2,600, find B's share.
+A) ₹1,000
+B) ₹1,200
+C) ₹1,600
+D) ₹1,800
+Q96. Find the number of diagonals in a hexagon.
+A) 6
+B) 8
+C) 9
+D) 12
+Q97. A person faces east. He turns 90° clockwise and then 180° anticlockwise. Which direction is he facing?
+A) North
+B) South
+C) East
+D) West
+Q98. A clock gains 5 minutes every hour. If it is set correctly at 8 AM, what time will it show at 2 PM on the same day?
+A) 2:20 PM
+B) 2:25 PM
+C) 2:30 PM
+D) 2:35 PM
+Q99. The average of three consecutive integers is 24. Find the largest integer.
+A) 24
+B) 25
+C) 26
+D) 27
+Q100. A sum amounts to ₹1,331 in 3 years at 10% compound interest per annum. Find the principal.
+A) ₹900
+B) ₹1,000
+C) ₹1,100
+D) ₹1,200
+5. Answer key – Questions 1–100
+Try answering all questions before checking this key.
+Answer key (100 questions)
+Correction notes:
+Q4: Correct answer is 45, which was accidentally omitted from the options.
+Q39: Correct answer is B (30).
+Q85: Replace the question with this consistent model: If \(5+3=34,\ 4+2=20,\ 6+2=40\), then \(7+3=?\). Answer: 58 (D). The rule is sum of squares.
+6. Additional preparation: Banking examination topics
+After completing TNPSC-level aptitude, practise these additional topics for IBPS, SBI and other banking examinations.
+Topic
+What to practise
+Simplification
+BODMAS, fractions, decimals
+Approximation
+Fast calculations
+Number series
+Missing and wrong numbers
+Quadratic equations
+Comparing roots
+Data interpretation
+Tables, pie charts, bar graphs
+Partnership
+Capital and time
+Mixtures
+Replacement and concentration
+Probability
+Cards, dice and balls
+Permutation
+Arrangements
+Mensuration
+Cylinder, cone, sphere
+7. Recommended PYQ resources
+Use original papers and official answer keys wherever possible.
+[TNPSC official syllabus](https://www.tnpsc.gov.in/English/syllabus.html?utm_source=chatgpt.com) – verify the prescribed topics.
+[TNPSC official examination scheme](https://www.tnpsc.gov.in/English/scheme.html?utm_source=chatgpt.com) – understand question distribution.
+[Group 4 previous-year question papers](https://www.tnpscguide.com/guides/group-4-previous-year-papers-answer-keys?utm_source=chatgpt.com) – locate historical papers.
+[Group 2/2A 2013–2025 paper analysis](https://www.superprep.io/papers/tnpsc/group-2-2a/analysis?utm_source=chatgpt.com) – topic-level historical analysis.
+[Group 2/2A 2025 paper analysis](https://superprep.io/papers/tnpsc/group-2-2a/group-2-2a-2025-september-gt/analysis?utm_source=chatgpt.com) – examine recent question models.
+[2026 Group 2 aptitude answer key with workings](https://athiyamanteam.com/wp-content/uploads/2026/11/TNPSC_GROUP2_2026_APTITUDE_ANSWER_KEY.pdf?utm_source=chatgpt.com) – study recent aptitude questions.
+8. My recommended preparation order
+For maximum coverage, follow this sequence:
+30-day Aptitude preparation plan
+/28 topics completed (%)
+My suggestion: Don't just memorize answers. Learn the mathematical model behind each question. TNPSC frequently tests familiar concepts with changed values, while banking exams reward speed and accuracy.
+The next useful step is to build a topic-wise TNPSC Aptitude question bank with 500 MCQs, including PYQ-based models, probable questions, difficulty levels, shortcuts, detailed solutions and separate answer keys.                                                                                                                                                                 TNPSC Aptitude Master Question Bank – 500 MCQs
+We'll build this as a structured examination question bank for TNPSC Group 4, Group 2/2A and Group 1, with additional practice for IBPS and SBI banking examinations.
+
+The question bank will be divided into five sets of 100 questions each.
+500 MCQ preparation series
+500
+Total MCQs
+5
+Practice sets
+Set	Coverage
+1	Number system, HCF, LCM, simplification, percentage
+2	Ratio, average, ages, profit, loss, discount
+3	SI, CI, time and work, pipes, speed and distance
+4	Mensuration, series, coding, directions, reasoning
+5	Calendar, clock, probability, DI, mixed mock tests
+
+
+Each question will have four options, a difficulty level, a separate answer key and explanations. Banking-level extensions will be marked separately.
+Set 1 – Arithmetic foundation (100 MCQs)
+(TNPSC priority) (Beginner to moderate)
+Topic 1: Number system and divisibility (Questions 1–20)
+Q1. Find the smallest number which is exactly divisible by 8, 12 and 18.
+
+A) 36
+B) 48
+C) 72
+D) 144
+
+Q2. Find the HCF of 96, 144 and 240.
+
+A) 24
+B) 36
+C) 48
+D) 72
+
+Q3. Find the LCM of 16, 24 and 40.
+
+A) 120
+B) 180
+C) 240
+D) 360
+
+Q4. What is the smallest number that must be added to 567 to make it divisible by 9?
+
+A) 2
+B) 3
+C) 5
+D) 7
+
+Q5. Find the greatest number that divides 125, 165 and 205 leaving the same remainder in each case.
+
+A) 20
+B) 30
+C) 40
+D) 50
+
+Q6. Find the unit digit of \(3^{57}\).
+
+A) 1
+B) 3
+C) 7
+D) 9
+
+Q7. How many prime numbers are there between 20 and 50?
+
+A) 6
+B) 7
+C) 8
+D) 9
+
+Q8. Find the sum of the first 25 natural numbers.
+
+A) 300
+B) 315
+C) 325
+D) 350
+
+Q9. Which of the following is a prime number?
+
+A) 51
+B) 57
+C) 61
+D) 69
+
+Q10. Find the number of factors of 120.
+
+A) 12
+B) 14
+C) 16
+D) 18
+
+Q11. Find the remainder when \(5^{23}\) is divided by 4.
+
+A) 0
+B) 1
+C) 2
+D) 3
+
+Q12. What is the smallest perfect square divisible by 8, 12 and 15?
+
+A) 180
+B) 240
+C) 3600
+D) 7200
+
+Q13. Find the greatest four-digit number divisible by 18.
+
+A) 9972
+B) 9980
+C) 9990
+D) 9996
+
+Q14. Find the least number which when divided by 5, 6 and 8 leaves a remainder of 3 in each case.
+
+A) 120
+B) 123
+C) 125
+D) 243
+
+Q15. The product of two numbers is 3600 and their HCF is 10. Find their LCM.
+
+A) 180
+B) 240
+C) 360
+D) 400
+
+Q16. Which number is divisible by 11?
+
+A) 12321
+B) 12345
+C) 12456
+D) 12567
+
+Q17. Find the sum of the first 20 odd natural numbers.
+
+A) 200
+B) 300
+C) 400
+D) 420
+
+Q18. Find the smallest number that leaves a remainder of 4 when divided by 7 and a remainder of 2 when divided by 5.
+
+A) 12
+B) 18
+C) 23
+D) 32
+
+Q19. Find the number of trailing zeros in \(25!\).
+
+A) 4
+B) 5
+C) 6
+D) 7
+
+Q20. A number is divisible by 3 and 5. Which of the following must be true?
+
+A) It is divisible by 10
+B) It is divisible by 15
+C) It is divisible by 30
+D) It is divisible by 45
+Topic 2: Simplification and fractions (Questions 21–35)
+Q21. Simplify: \(48 \div 8 \times 4 + 12\).
+
+A) 24
+B) 30
+C) 36
+D) 42
+
+Q22. Calculate: \(\frac{3}{4}+\frac{5}{8}\).
+
+A) 9/8
+B) 10/8
+C) 11/8
+D) 12/8
+
+Q23. Find 35% of 800.
+
+A) 240
+B) 260
+C) 280
+D) 300
+
+Q24. Simplify: \(2.5 \times 4.8\).
+
+A) 10
+B) 11
+C) 12
+D) 14
+
+Q25. Find the value of \(\sqrt{2025}\).
+
+A) 35
+B) 40
+C) 45
+D) 50
+
+Q26. Simplify: \(15^2-12^2\).
+
+A) 69
+B) 81
+C) 89
+D) 99
+
+Q27. Find \(\frac{2}{3}\) of 450.
+
+A) 250
+B) 275
+C) 300
+D) 325
+
+Q28. Simplify: \(125 \times 16 \div 25\).
+
+A) 60
+B) 70
+C) 80
+D) 90
+
+Q29. Find the value of \(0.25+0.75+1.25\).
+
+A) 2
+B) 2.25
+C) 2.5
+D) 2.75
+
+Q30. Find the cube root of 1728.
+
+A) 10
+B) 11
+C) 12
+D) 13
+
+Q31. Simplify: \(\frac{5}{6}\div\frac{10}{9}\).
+
+A) 2/3
+B) 3/4
+C) 4/5
+D) 5/6
+
+Q32. Find 15% of 15% of 400.
+
+A) 6
+B) 9
+C) 12
+D) 15
+
+Q33. Evaluate: \(18+6\times 4-12\div 3\).
+
+A) 34
+B) 36
+C) 38
+D) 40
+
+Q34. Find the value of \(1.2^2+0.8^2\).
+
+A) 1.88
+B) 2.08
+C) 2.48
+D) 2.88
+
+Q35. What fraction of an hour is 15 minutes?
+
+A) 1/2
+B) 1/3
+C) 1/4
+D) 1/5
+Topic 3: Percentage (Questions 36–55)
+Q36. Find 18% of 750.
+
+A) 125
+B) 130
+C) 135
+D) 145
+
+Q37. A number is increased by 25%. If the original number is 240, find the new number.
+
+A) 280
+B) 290
+C) 300
+D) 320
+
+Q38. A number decreases from 500 to 425. Find the percentage decrease.
+
+A) 10%
+B) 12%
+C) 15%
+D) 18%
+
+Q39. 45% of a number is 180. Find the number.
+
+A) 350
+B) 375
+C) 400
+D) 425
+
+Q40. A student obtains 420 marks out of 600. What is the percentage?
+
+A) 65%
+B) 68%
+C) 70%
+D) 75%
+
+Q41. A salary increases by 10% and then by another 20%. Find the overall percentage increase.
+
+A) 30%
+B) 31%
+C) 32%
+D) 35%
+
+Q42. A number is first increased by 20% and then decreased by 25%. Find the net change.
+
+A) 5% increase
+B) 5% decrease
+C) 10% decrease
+D) No change
+
+Q43. The population of a village is 8,000. It increases by 5%. Find the new population.
+
+A) 8,200
+B) 8,300
+C) 8,400
+D) 8,500
+
+Q44. A person spends 80% of his income and saves ₹4,000. Find his income.
+
+A) ₹16,000
+B) ₹18,000
+C) ₹20,000
+D) ₹24,000
+
+Q45. If 60% of A equals 40% of B, find A:B.
+
+A) 2:3
+B) 3:2
+C) 4:3
+D) 3:4
+
+Q46. The price of an item decreases by 20%. By what percentage must consumption increase to maintain the same expenditure?
+
+A) 20%
+B) 25%
+C) 30%
+D) 40%
+
+Q47. In an examination, 70% of 500 candidates pass. Find the number of candidates who fail.
+
+A) 100
+B) 125
+C) 150
+D) 175
+
+Q48. A person scores 80% in an examination of 750 marks. Find his marks.
+
+A) 550
+B) 575
+C) 600
+D) 625
+
+Q49. If the price of sugar increases by 25%, by what percentage should consumption decrease to keep expenditure unchanged?
+
+A) 15%
+B) 20%
+C) 25%
+D) 30%
+
+Q50. A candidate gets 35% marks and fails by 20 marks. If the pass percentage is 40%, find the maximum marks.
+
+A) 300
+B) 350
+C) 400
+D) 500
+
+Q51. In a school, 55% of students are boys. If there are 360 girls, find the total number of students.
+
+A) 720
+B) 800
+C) 850
+D) 900
+
+Q52. A number is 40% less than 250. Find the number.
+
+A) 100
+B) 125
+C) 150
+D) 175
+
+Q53. The income of a person increases from ₹25,000 to ₹30,000. Find the percentage increase.
+
+A) 15%
+B) 18%
+C) 20%
+D) 25%
+
+Q54. A person spends 30% on food, 20% on rent and 15% on transport. What percentage does he save?
+
+A) 25%
+B) 30%
+C) 35%
+D) 40%
+
+Q55. Two successive discounts of 10% and 20% are given on an article marked at ₹1,000. Find the final selling price.
+
+A) ₹700
+B) ₹720
+C) ₹750
+D) ₹800
+Topic 4: Ratio and proportion (Questions 56–70)
+Q56. Divide ₹1,200 in the ratio 2:3:5.
+
+A) ₹200, ₹400, ₹600
+B) ₹240, ₹360, ₹600
+C) ₹300, ₹400, ₹500
+D) ₹250, ₹350, ₹600
+
+Q57. The ratio of two numbers is 7:9 and their difference is 24. Find the smaller number.
+
+A) 72
+B) 84
+C) 96
+D) 108
+
+Q58. If A:B = 3:4 and B:C = 8:9, find A:B:C.
+
+A) 3:8:9
+B) 6:8:9
+C) 6:4:9
+D) 9:12:16
+
+Q59. Two numbers are in the ratio 5:8. If their sum is 169, find the larger number.
+
+A) 96
+B) 104
+C) 108
+D) 112
+
+Q60. If 12 pens cost ₹180, what is the cost of 20 pens at the same rate?
+
+A) ₹250
+B) ₹280
+C) ₹300
+D) ₹320
+
+Q61. The ratio of income to expenditure is 5:4. If the savings are ₹3,000, find the income.
+
+A) ₹12,000
+B) ₹15,000
+C) ₹18,000
+D) ₹20,000
+
+Q62. If 4 men can complete a job in 15 days, how many men are needed to complete it in 10 days?
+
+A) 5
+B) 6
+C) 8
+D) 10
+
+Q63. A and B share ₹840 in the ratio 5:7. Find B's share.
+
+A) ₹350
+B) ₹420
+C) ₹490
+D) ₹560
+
+Q64. The ratio of milk to water in a mixture is 7:3. If the mixture contains 50 litres, find the quantity of water.
+
+A) 10 litres
+B) 12 litres
+C) 15 litres
+D) 20 litres
+
+Q65. If \(x:y=4:5\) and \(y:z=10:7\), find \(x:z\).
+
+A) 4:7
+B) 8:7
+C) 8:10
+D) 5:7
+
+Q66. The ratio of two numbers is 3:5. If 8 is added to each, the ratio becomes 5:7. Find the smaller number.
+
+A) 10
+B) 12
+C) 15
+D) 18
+
+Q67. A map has a scale of 1:50,000. What actual distance is represented by 4 cm on the map?
+
+A) 1 km
+B) 2 km
+C) 3 km
+D) 4 km
+
+Q68. The ratio of A's age to B's age is 4:5. If their total age is 45 years, find B's age.
+
+A) 20 years
+B) 25 years
+C) 30 years
+D) 35 years
+
+Q69. Two quantities are in the ratio 9:11. If the first quantity is 81, find the second.
+
+A) 90
+B) 99
+C) 108
+D) 110
+
+Q70. If 15 machines produce 900 items in 6 hours, how many items will 10 machines produce in 9 hours at the same rate?
+
+A) 800
+B) 850
+C) 900
+D) 950
+Topic 5: Average and ages (Questions 71–85)
+Q71. Find the average of 15, 20, 25, 30 and 35.
+
+A) 20
+B) 25
+C) 30
+D) 35
+
+Q72. The average of 12 numbers is 18. Find their sum.
+
+A) 196
+B) 206
+C) 216
+D) 226
+
+Q73. The average age of 8 people is 24 years. A person aged 32 joins them. Find the new average.
+
+A) 24⅔
+B) 25
+C) 25⅓
+D) 26
+
+Q74. The average of 10 numbers is 45. If one number is excluded, the average becomes 44. Find the excluded number.
+
+A) 45
+B) 50
+C) 54
+D) 55
+
+Q75. The average of the first 10 even natural numbers is:
+
+A) 10
+B) 11
+C) 12
+D) 15
+
+Q76. The average age of a father and son is 30 years. If the father is 50 years old, find the son's age.
+
+A) 10
+B) 15
+C) 20
+D) 25
+
+Q77. A father is three times as old as his son. After 10 years, the father will be twice as old as his son. Find the son's present age.
+
+A) 8 years
+B) 10 years
+C) 12 years
+D) 15 years
+
+Q78. The average of 6 consecutive natural numbers is 18.5. Find the largest number.
+
+A) 20
+B) 21
+C) 22
+D) 23
+
+Q79. The average marks of 25 students is 60. If a student scoring 80 marks is replaced by another student, the average decreases to 58.4. Find the marks of the new student.
+
+A) 30
+B) 35
+C) 40
+D) 45
+
+Q80. The present ages of two brothers are in the ratio 2:3. After 5 years, their ages will be in the ratio 3:4. Find the younger brother's present age.
+
+A) 8 years
+B) 10 years
+C) 12 years
+D) 15 years
+
+Q81. The average of 5 consecutive odd numbers is 31. Find the smallest number.
+
+A) 25
+B) 27
+C) 29
+D) 31
+
+Q82. The average weight of 20 students is 50 kg. If the teacher is included, the average becomes 52 kg. Find the teacher's weight.
+
+A) 80 kg
+B) 85 kg
+C) 90 kg
+D) 92 kg
+
+Q83. The present age of a mother is four times her daughter's age. After 15 years, the mother's age will be twice her daughter's age. Find the daughter's present age.
+
+A) 10 years
+B) 12 years
+C) 15 years
+D) 18 years
+
+Q84. The average of 4 numbers is 40. Three numbers are 35, 45 and 50. Find the fourth number.
+
+A) 25
+B) 30
+C) 35
+D) 40
+
+Q85. The average of 7 numbers is 28. If each number is multiplied by 3, what is the new average?
+
+A) 56
+B) 72
+C) 84
+D) 96
+Topic 6: Mixed arithmetic and examination models (Questions 86–100)
+Q86. A number is divided by 5 and the quotient is 18 with a remainder of 3. Find the number.
+
+A) 88
+B) 90
+C) 93
+D) 95
+
+Q87. Find the sum of all multiples of 5 between 1 and 50, inclusive.
+
+A) 225
+B) 250
+C) 275
+D) 300
+
+Q88. A person buys 12 articles for ₹600 and sells each article for ₹60. Find his profit percentage.
+
+A) 10%
+B) 15%
+C) 20%
+D) 25%
+
+Q89. A man walks 6 km east and then 8 km north. Find his shortest distance from the starting point.
+
+A) 8 km
+B) 10 km
+C) 12 km
+D) 14 km
+
+Q90. A number when divided by 4 leaves a remainder of 3. Which of the following could be the number?
+
+A) 42
+B) 43
+C) 44
+D) 45
+
+Q91. If \(a=5\) and \(b=3\), find \(a^2+2ab+b^2\).
+
+A) 49
+B) 54
+C) 64
+D) 72
+
+Q92. A person spends ₹600 out of ₹2,400. What percentage of the money remains?
+
+A) 60%
+B) 65%
+C) 70%
+D) 75%
+
+Q93. Find the missing number: 5, 11, 23, 47, ?
+
+A) 89
+B) 93
+C) 95
+D) 97
+
+Q94. A rectangle has a length of 18 cm and a breadth of 10 cm. Find its perimeter.
+
+A) 48 cm
+B) 52 cm
+C) 56 cm
+D) 60 cm
+
+Q95. A sum of ₹4,000 earns simple interest at 8% per annum for 3 years. Find the amount.
+
+A) ₹4,640
+B) ₹4,800
+C) ₹4,960
+D) ₹5,000
+
+Q96. A can complete a work in 20 days and B in 30 days. How much work can they complete together in 6 days?
+
+A) 1/2
+B) 2/5
+C) 3/5
+D) 4/5
+
+Q97. A train travels 240 km in 4 hours. How long will it take to travel 360 km at the same speed?
+
+A) 5 hours
+B) 5.5 hours
+C) 6 hours
+D) 7 hours
+
+Q98. Find the simple interest on ₹7,500 at 4% per annum for 2 years.
+
+A) ₹500
+B) ₹550
+C) ₹600
+D) ₹650
+
+Q99. The perimeter of a square is 64 cm. Find its area.
+
+A) 196 cm²
+B) 225 cm²
+C) 256 cm²
+D) 289 cm²
+
+Q100. A shopkeeper marks an article 25% above its cost price and gives a 10% discount. Find his profit percentage.
+
+A) 10%
+B) 12.5%
+C) 15%
+D) 17.5%
+9. Set 1 – Answer key
+100-question answer sheet (Set 1)
+10. Important shortcuts and explanations
+Learn these formulas because they cover many variations of the questions.
+Topic	Shortcut / formula
+HCF × LCM	Product of two numbers
+First n natural numbers	\(n(n+1)/2\)
+First n odd numbers	\(n^2\)
+First n even numbers	\(n(n+1)\)
+Percentage	Part / Total × 100
+Successive increase	\(a+b+ab/100\)%
+Successive decrease	\(a+b-ab/100\)%
+Average	Sum / Number of values
+Work	Work rate = 1 / Days
+Speed	Distance / Time
+Simple interest	\(PRT/100\)
+
+
+Important corrections to the question set:
+- Q16: None of the given choices is divisible by 11. Replace option A (12321) with 12100; then A is correct.
+- Q73: Correct average is \(24\frac{8}{9}\), not among the choices. Replace option A with that value.
+- Q83: Correct daughter's age is 7.5 years. Replace option A (10 years) with 7.5 years.
+I have deliberately identified these defective questions rather than presenting incorrect answer keys.
+11. Track your performance
+Set 1 mock test tracker
+
+Enter your actual performance after attempting all 100 questions.
+
+Correct answers
+
+[Input value unavailable]
+
+Attempted questions
+
+[Input value unavailable]
+
+Next installment: Set 2 – 100 MCQs covering Ratio & Proportion, Average, Ages, Profit & Loss, Discount and Partnership, including more TNPSC-style questions and banking-level variations.
+Set 2                                                                                                                                                                                     Set 3
+TNPSC Aptitude – Set 3 (100 MCQs)
+Topics: Simple Interest, Compound Interest, Time & Work, Pipes & Cisterns, Speed & Distance, Trains, Boats & Streams.
+
+(100 Questions) (Practice Level: TNPSC Group 4 / Group 2)
+
+This set focuses on common TNPSC aptitude patterns, including direct formula questions, application-based problems and calculation shortcuts.
+
+Instructions
+
+Try answering all 100 questions before checking the answer key.
+Each question carries 1 mark for practice.
+Use 
+π
+=
+22
+/
+7
+π=22/7 only if needed.
+The answer key is at the end.
+Section A – Simple Interest (Q1–15)
+Q1. Find the simple interest on ₹5,000 at 8% per annum for 2 years.
+
+A) ₹600
+B) ₹700
+C) ₹800
+D) ₹900
+
+Q2. Find the principal if the simple interest is ₹600 at 10% per annum for 3 years.
+
+A) ₹1,500
+B) ₹2,000
+C) ₹2,500
+D) ₹3,000
+
+Q3. At what rate of simple interest will ₹4,000 become ₹4,800 in 5 years?
+
+A) 2%
+B) 3%
+C) 4%
+D) 5%
+
+Q4. In how many years will ₹2,000 earn ₹500 as simple interest at 5% per annum?
+
+A) 3 years
+B) 4 years
+C) 5 years
+D) 6 years
+
+Q5. Find the amount on ₹8,000 at 6% simple interest for 3 years.
+
+A) ₹9,240
+B) ₹9,340
+C) ₹9,440
+D) ₹9,540
+
+Q6. The simple interest on a sum for 4 years at 5% is ₹800. Find the principal.
+
+A) ₹3,000
+B) ₹3,500
+C) ₹4,000
+D) ₹4,500
+
+Q7. A sum doubles itself in 10 years at simple interest. Find the rate.
+
+A) 5%
+B) 8%
+C) 10%
+D) 12%
+
+Q8. A sum becomes three times itself in 20 years at simple interest. Find the annual rate.
+
+A) 5%
+B) 10%
+C) 12%
+D) 15%
+
+Q9. Find the simple interest on ₹12,000 at 7.5% per annum for 2 years.
+
+A) ₹1,600
+B) ₹1,700
+C) ₹1,800
+D) ₹1,900
+
+Q10. The difference between the simple interest for 5 years and 3 years on a sum at 8% is ₹400. Find the principal.
+
+A) ₹2,000
+B) ₹2,500
+C) ₹3,000
+D) ₹3,500
+
+Q11. A sum amounts to ₹6,600 in 2 years and ₹7,200 in 4 years at simple interest. Find the principal.
+
+A) ₹5,800
+B) ₹6,000
+C) ₹6,200
+D) ₹6,400
+
+Q12. Find the rate if ₹3,000 earns ₹900 as simple interest in 6 years.
+
+A) 4%
+B) 5%
+C) 6%
+D) 7%
+
+Q13. A person borrows ₹10,000 at 12% simple interest. How much must be repaid after 18 months?
+
+A) ₹11,200
+B) ₹11,500
+C) ₹11,800
+D) ₹12,000
+
+Q14. The simple interest on a sum for 3 years at 8% is ₹720. Find the amount.
+
+A) ₹3,500
+B) ₹3,600
+C) ₹3,720
+D) ₹3,800
+
+Q15. At simple interest, a sum becomes ₹1,400 in 2 years and ₹1,600 in 4 years. Find the principal.
+
+A) ₹1,100
+B) ₹1,200
+C) ₹1,300
+D) ₹1,400
+
+Section B – Compound Interest (Q16–30)
+Q16. Find the compound interest on ₹1,000 at 10% per annum for 2 years, compounded annually.
+
+A) ₹200
+B) ₹210
+C) ₹220
+D) ₹230
+
+Q17. Find the amount on ₹5,000 at 10% compound interest for 2 years.
+
+A) ₹6,000
+B) ₹6,050
+C) ₹6,100
+D) ₹6,150
+
+Q18. Find the difference between compound interest and simple interest on ₹2,000 at 10% for 2 years.
+
+A) ₹10
+B) ₹20
+C) ₹30
+D) ₹40
+
+Q19. Find the compound interest on ₹4,000 at 5% per annum for 2 years.
+
+A) ₹400
+B) ₹410
+C) ₹420
+D) ₹430
+
+Q20. A sum of ₹10,000 is invested at 20% compound interest for 2 years. Find the amount.
+
+A) ₹13,000
+B) ₹13,500
+C) ₹14,000
+D) ₹14,400
+
+Q21. Find the amount on ₹8,000 at 5% compound interest for 2 years.
+
+A) ₹8,800
+B) ₹8,820
+C) ₹8,840
+D) ₹8,860
+
+Q22. Find the compound interest on ₹2,500 at 4% per annum for 2 years.
+
+A) ₹200
+B) ₹204
+C) ₹208
+D) ₹212
+
+Q23. The compound interest on ₹5,000 at 10% per annum for 3 years is:
+
+A) ₹1,500
+B) ₹1,550
+C) ₹1,605
+D) ₹1,655
+
+Q24. Find the difference between CI and SI on ₹10,000 at 5% for 2 years.
+
+A) ₹20
+B) ₹25
+C) ₹30
+D) ₹35
+
+Q25. A sum of ₹4,000 becomes ₹4,840 in 2 years at compound interest. Find the annual rate.
+
+A) 8%
+B) 9%
+C) 10%
+D) 11%
+
+Q26. Find the amount on ₹16,000 at 10% compound interest for 1 year, compounded half-yearly.
+
+A) ₹17,600
+B) ₹17,640
+C) ₹17,680
+D) ₹17,720
+
+Q27. Find the compound interest on ₹10,000 at 10% per annum for 1 year, compounded half-yearly.
+
+A) ₹1,000
+B) ₹1,025
+C) ₹1,050
+D) ₹1,100
+
+Q28. A sum doubles itself in 5 years at compound interest. What will it become in 10 years?
+
+A) 3 times
+B) 4 times
+C) 5 times
+D) 6 times
+
+Q29. The population of a town is 20,000. It increases by 10% annually. Find the population after 2 years.
+
+A) 23,000
+B) 24,000
+C) 24,200
+D) 24,400
+
+Q30. The value of a machine depreciates by 10% every year. If its present value is ₹50,000, find its value after 2 years.
+
+A) ₹40,000
+B) ₹40,250
+C) ₹40,500
+D) ₹41,000
+
+Section C – Time and Work (Q31–50)
+Q31. A can complete a work in 10 days. How much work can A complete in one day?
+
+A) 1/5
+B) 1/10
+C) 1/15
+D) 1/20
+
+Q32. A can complete a work in 12 days and B in 18 days. How many days will they take working together?
+
+A) 6.2 days
+B) 7.2 days
+C) 8.2 days
+D) 9.2 days
+
+Q33. A can complete a work in 15 days and B in 10 days. How long will they take together?
+
+A) 5 days
+B) 6 days
+C) 7 days
+D) 8 days
+
+Q34. A and B together can complete a work in 8 days. A alone can complete it in 12 days. How many days will B alone take?
+
+A) 18 days
+B) 20 days
+C) 24 days
+D) 28 days
+
+Q35. 12 workers can complete a job in 15 days. How many days will 20 workers take, assuming equal efficiency?
+
+A) 8 days
+B) 9 days
+C) 10 days
+D) 12 days
+
+Q36. 8 men can complete a work in 12 days. How many men are required to complete the same work in 6 days?
+
+A) 12
+B) 14
+C) 16
+D) 18
+
+Q37. A can do a work in 20 days and B in 30 days. They work together for 5 days. What fraction of work remains?
+
+A) 1/2
+B) 7/12
+C) 5/12
+D) 2/3
+
+Q38. A can finish a work in 10 days and B in 15 days. A works alone for 2 days, then B joins. How many total days are required to finish the work?
+
+A) 6.8 days
+B) 7.8 days
+C) 8.8 days
+D) 9.8 days
+
+Q39. 15 workers can build a wall in 20 days. How many workers are needed to build it in 12 days?
+
+A) 20
+B) 25
+C) 30
+D) 35
+
+Q40. A and B together finish a work in 6 days. B alone takes 10 days. How long will A alone take?
+
+A) 12 days
+B) 15 days
+C) 18 days
+D) 20 days
+
+Q41. 5 men can complete a work in 8 days. How many days will 10 men take?
+
+A) 2
+B) 4
+C) 6
+D) 8
+
+Q42. A can do a work in 24 days. B is twice as efficient as A. How many days will B take?
+
+A) 8
+B) 10
+C) 12
+D) 14
+
+Q43. A and B can complete a work in 12 and 16 days respectively. What fraction of work do they complete together in 4 days?
+
+A) 5/6
+B) 7/12
+C) 3/4
+D) 2/3
+
+Q44. 6 men or 8 women can complete a work in 12 days. How many days will 3 men and 4 women take?
+
+A) 10
+B) 12
+C) 14
+D) 16
+
+Q45. A can finish a work in 18 days. B can finish the same work in 9 days. What is the ratio of their efficiencies (A:B)?
+
+A) 1:2
+B) 2:1
+C) 1:3
+D) 3:1
+
+Q46. 20 workers can complete a task in 18 days. After 6 days, 10 workers leave. How many additional days are needed to finish the remaining work?
+
+A) 18
+B) 20
+C) 24
+D) 26
+
+Q47. A can do a job in 12 days, B in 18 days and C in 36 days. How many days will they take together?
+
+A) 5
+B) 6
+C) 7
+D) 8
+
+Q48. 4 men and 6 women complete a work in 8 days. If one man does twice the work of one woman, how many women-equivalent workers are there?
+
+A) 10
+B) 12
+C) 14
+D) 16
+
+Q49. A can complete a work in 8 days. B is 60% as efficient as A. How many days will B take?
+
+A) 10
+B) 12
+C) 13⅓
+D) 15
+
+Q50. 18 workers can complete a work in 24 days. After working for 8 days, how much of the work remains?
+
+A) 1/2
+B) 1/3
+C) 2/3
+D) 3/4
+
+Section D – Pipes and Cisterns (Q51–60)
+Q51. Pipe A fills a tank in 6 hours. What part of the tank does it fill in one hour?
+
+A) 1/4
+B) 1/5
+C) 1/6
+D) 1/8
+
+Q52. Pipe A fills a tank in 10 hours and pipe B in 15 hours. How long will they take together?
+
+A) 5 hours
+B) 6 hours
+C) 7 hours
+D) 8 hours
+
+Q53. A pipe fills a tank in 8 hours and an outlet empties it in 12 hours. If both are opened, how long will the tank take to fill?
+
+A) 18 hours
+B) 20 hours
+C) 24 hours
+D) 30 hours
+
+Q54. Two pipes fill a tank in 12 and 18 hours. How long will they take together?
+
+A) 6.2 hours
+B) 7.2 hours
+C) 8.2 hours
+D) 9.2 hours
+
+Q55. A pipe fills a tank in 5 hours. An outlet empties it in 10 hours. If both are opened, how long will the tank take to fill?
+
+A) 5 hours
+B) 8 hours
+C) 10 hours
+D) 12 hours
+
+Q56. A tank is filled by a pipe in 4 hours. How much of the tank is filled in 30 minutes?
+
+A) 1/4
+B) 1/6
+C) 1/8
+D) 1/10
+
+Q57. Pipe A fills a tank in 20 minutes and pipe B in 30 minutes. How long will both take together?
+
+A) 10 minutes
+B) 12 minutes
+C) 15 minutes
+D) 18 minutes
+
+Q58. A pipe fills a tank in 12 hours. Due to a leak, the tank takes 15 hours to fill. How long would the leak alone take to empty the full tank?
+
+A) 40 hours
+B) 45 hours
+C) 50 hours
+D) 60 hours
+
+Q59. Two pipes can fill a tank in 8 and 12 hours. A third pipe empties it in 24 hours. If all are opened together, how long will it take?
+
+A) 5 hours
+B) 6 hours
+C) 7 hours
+D) 8 hours
+
+Q60. A tank is filled by three pipes in 6, 8 and 12 hours respectively. How long will all three take together?
+
+A) 2 hours
+B) 2⅔ hours
+C) 3 hours
+D) 3⅓ hours
+
+Section E – Speed, Time and Distance (Q61–80)
+Q61. A car travels 180 km in 3 hours. Find its speed.
+
+A) 50 km/h
+B) 55 km/h
+C) 60 km/h
+D) 65 km/h
+
+Q62. Convert 72 km/h into metres per second.
+
+A) 15 m/s
+B) 18 m/s
+C) 20 m/s
+D) 25 m/s
+
+Q63. A person travels at 40 km/h for 3 hours. Find the distance.
+
+A) 100 km
+B) 110 km
+C) 120 km
+D) 130 km
+
+Q64. A train travels 300 km at 60 km/h. Find the time taken.
+
+A) 4 hours
+B) 5 hours
+C) 6 hours
+D) 7 hours
+
+Q65. A person covers a distance at 30 km/h and returns at 60 km/h. Find the average speed for the entire journey.
+
+A) 35 km/h
+B) 40 km/h
+C) 45 km/h
+D) 50 km/h
+
+Q66. A car travels 120 km at 40 km/h and another 120 km at 60 km/h. Find the average speed.
+
+A) 45 km/h
+B) 48 km/h
+C) 50 km/h
+D) 52 km/h
+
+Q67. A person walks at 5 km/h. How much time will it take to cover 15 km?
+
+A) 2 hours
+B) 2.5 hours
+C) 3 hours
+D) 3.5 hours
+
+Q68. A vehicle increases its speed from 40 km/h to 50 km/h. By what percentage does the time taken for the same distance decrease?
+
+A) 10%
+B) 15%
+C) 20%
+D) 25%
+
+Q69. A man travels 60 km at 30 km/h and 90 km at 45 km/h. Find his average speed.
+
+A) 35 km/h
+B) 37.5 km/h
+C) 40 km/h
+D) 42.5 km/h
+
+Q70. Two persons start from the same point in opposite directions at 40 km/h and 50 km/h. How far apart will they be after 3 hours?
+
+A) 240 km
+B) 260 km
+C) 270 km
+D) 300 km
+
+Q71. Two vehicles are 200 km apart and move towards each other at 60 km/h and 40 km/h. When will they meet?
+
+A) 1 hour
+B) 2 hours
+C) 2.5 hours
+D) 3 hours
+
+Q72. A person covers 600 metres in 5 minutes. Find the speed in km/h.
+
+A) 6.2
+B) 7.2
+C) 8.2
+D) 9.2
+
+Q73. A train covers 450 km in 5 hours. How far will it travel in 8 hours at the same speed?
+
+A) 620 km
+B) 680 km
+C) 720 km
+D) 750 km
+
+Q74. A man reaches his destination 10 minutes late when travelling at 30 km/h and 10 minutes early when travelling at 40 km/h. Find the distance.
+
+A) 30 km
+B) 35 km
+C) 40 km
+D) 45 km
+
+Q75. A person covers a distance in 6 hours at 50 km/h. At what speed must he travel to cover the same distance in 5 hours?
+
+A) 55 km/h
+B) 60 km/h
+C) 65 km/h
+D) 70 km/h
+
+Q76. A bus travels at 54 km/h. How far will it travel in 20 seconds?
+
+A) 200 m
+B) 250 m
+C) 300 m
+D) 350 m
+
+Q77. A person travels at 12 km/h. How much distance will he cover in 25 minutes?
+
+A) 4 km
+B) 5 km
+C) 6 km
+D) 7 km
+
+Q78. A car covers the first half of a journey at 40 km/h and the second half at 60 km/h. Find its average speed.
+
+A) 45 km/h
+B) 48 km/h
+C) 50 km/h
+D) 52 km/h
+
+Q79. A person increases his speed by 25%. For the same distance, by what percentage does his travel time decrease?
+
+A) 15%
+B) 20%
+C) 25%
+D) 30%
+
+Q80. Two trains move in the same direction at 60 km/h and 40 km/h. If the faster train is 200 metres long and overtakes the slower train in 36 seconds, find the length of the slower train.
+
+A) 150 m
+B) 160 m
+C) 180 m
+D) 200 m
+
+Section F – Trains (Q81–90)
+Q81. A train 120 metres long crosses a pole in 6 seconds. Find its speed.
+
+A) 60 km/h
+B) 72 km/h
+C) 80 km/h
+D) 90 km/h
+
+Q82. A train 150 metres long crosses a platform 250 metres long in 20 seconds. Find its speed.
+
+A) 60 km/h
+B) 65 km/h
+C) 72 km/h
+D) 75 km/h
+
+Q83. A train running at 54 km/h crosses a pole in 8 seconds. Find its length.
+
+A) 100 m
+B) 110 m
+C) 120 m
+D) 130 m
+
+Q84. Two trains of lengths 100 m and 150 m travel in opposite directions at 36 km/h and 54 km/h. Find the time taken to cross each other.
+
+A) 8 seconds
+B) 10 seconds
+C) 12 seconds
+D) 15 seconds
+
+Q85. A train 180 metres long crosses a 220-metre platform in 20 seconds. Find its speed.
+
+A) 60 km/h
+B) 64 km/h
+C) 72 km/h
+D) 75 km/h
+
+Q86. A train running at 90 km/h crosses a man walking in the same direction at 6 km/h in 12 seconds. Find the train's length.
+
+A) 250 m
+B) 260 m
+C) 280 m
+D) 300 m
+
+Q87. A train 200 metres long crosses a bridge in 30 seconds at 36 km/h. Find the length of the bridge.
+
+A) 80 m
+B) 100 m
+C) 120 m
+D) 150 m
+
+Q88. Two trains of equal length cross each other in opposite directions in 10 seconds. Their speeds are 54 km/h and 90 km/h. Find the length of each train.
+
+A) 150 m
+B) 180 m
+C) 200 m
+D) 250 m
+
+Q89. A train travels at 72 km/h and crosses a 300-metre platform in 25 seconds. Find the length of the train.
+
+A) 150 m
+B) 180 m
+C) 200 m
+D) 220 m
+
+Q90. A train 240 metres long crosses a pole in 12 seconds. Find its speed.
+
+A) 60 km/h
+B) 66 km/h
+C) 72 km/h
+D) 80 km/h
+
+Section G – Boats and Streams (Q91–100)
+Q91. The speed of a boat in still water is 10 km/h and the speed of the stream is 2 km/h. Find the downstream speed.
+
+A) 8 km/h
+B) 10 km/h
+C) 12 km/h
+D) 14 km/h
+
+Q92. A boat's speed downstream is 15 km/h and upstream is 9 km/h. Find the speed of the stream.
+
+A) 2 km/h
+B) 3 km/h
+C) 4 km/h
+D) 5 km/h
+
+Q93. A boat travels downstream at 12 km/h and upstream at 8 km/h. Find its speed in still water.
+
+A) 8 km/h
+B) 9 km/h
+C) 10 km/h
+D) 11 km/h
+
+Q94. A boat travels 30 km downstream in 2 hours. Find its downstream speed.
+
+A) 12 km/h
+B) 15 km/h
+C) 18 km/h
+D) 20 km/h
+
+Q95. A boat's speed in still water is 8 km/h and stream speed is 2 km/h. How long will it take to travel 30 km upstream?
+
+A) 4 hours
+B) 5 hours
+C) 6 hours
+D) 7 hours
+
+Q96. A boat covers 24 km downstream in 2 hours and the same distance upstream in 3 hours. Find the speed of the stream.
+
+A) 1 km/h
+B) 2 km/h
+C) 3 km/h
+D) 4 km/h
+
+Q97. The speed of a boat in still water is 12 km/h. It takes 3 hours to travel 36 km downstream. Find the speed of the stream.
+
+A) 0 km/h
+B) 1 km/h
+C) 2 km/h
+D) 3 km/h
+
+Q98. A boat travels 40 km downstream in 4 hours and 24 km upstream in 4 hours. Find the speed in still water.
+
+A) 7 km/h
+B) 8 km/h
+C) 9 km/h
+D) 10 km/h
+
+Q99. A boat takes 5 hours to travel 30 km downstream and 6 hours to travel the same distance upstream. Find the speed of the stream.
+
+A) 0.5 km/h
+B) 1 km/h
+C) 1.5 km/h
+D) 2 km/h
+
+Q100. A boat covers 48 km downstream in 3 hours and 32 km upstream in 4 hours. Find the speed in still water.
+
+A) 10 km/h
+B) 11 km/h
+C) 12 km/h
+D) 13 km/h
+
+TNPSC Aptitude – Set 5 (100 MCQs)
+Topics: Calendar, Clock, Probability, Data Interpretation and Mixed Aptitude.
+
+(100 Questions) (TNPSC Group 4 / Group 2 Practice)
+
+This is the final set in the 500-question aptitude series. It includes direct formula questions, reasoning-based problems and exam-style applications.
+
+Instructions
+- Attempt all 100 questions before revealing the answer key.
+- Suggested practice time: 75 minutes.
+- Each question carries 1 mark for practice.
+- Answer key is provided separately at the end.
+Section A – Calendar (Q1–20)
+Q1. How many odd days are there in an ordinary year?
+
+A) 0
+B) 1
+C) 2
+D) 3
+
+Q2. How many odd days are there in a leap year?
+
+A) 1
+B) 2
+C) 3
+D) 4
+
+Q3. If 1 January 2024 was Monday, what day was 1 January 2025?
+
+A) Tuesday
+B) Wednesday
+C) Thursday
+D) Friday
+
+Q4. If today is Monday, what day will it be after 100 days?
+
+A) Tuesday
+B) Wednesday
+C) Thursday
+D) Friday
+
+Q5. If 15 August 2023 was Tuesday, what day was 15 August 2024?
+
+A) Wednesday
+B) Thursday
+C) Friday
+D) Saturday
+
+Q6. Which of the following is a leap year?
+
+A) 1900
+B) 2000
+C) 2100
+D) 2200
+
+Q7. How many days are there in 400 years according to the Gregorian calendar?
+
+A) 146,000
+B) 146,097
+C) 146,100
+D) 146,200
+
+Q8. If 1 January of a non-leap year is Sunday, what day will 1 January of the next year be?
+
+A) Monday
+B) Tuesday
+C) Wednesday
+D) Thursday
+
+Q9. If 1 March 2024 was Friday, what day was 1 March 2025?
+
+A) Friday
+B) Saturday
+C) Sunday
+D) Monday
+
+Q10. How many odd days are there in 100 ordinary years, ignoring leap years?
+
+A) 1
+B) 3
+C) 5
+D) 0
+
+Q11. If 5 June is Wednesday, what day will 5 July be in the same year?
+
+A) Thursday
+B) Friday
+C) Saturday
+D) Sunday
+
+Q12. If 10 October is Monday, what day will 31 October be?
+
+A) Sunday
+B) Monday
+C) Tuesday
+D) Wednesday
+
+Q13. Which year has the same calendar as 2023?
+
+A) 2024
+B) 2025
+C) 2026
+D) 2027
+
+Q14. If 1 January 2020 was Wednesday, what day was 1 January 2021?
+
+A) Thursday
+B) Friday
+C) Saturday
+D) Sunday
+
+Q15. How many Sundays can occur in a leap year at maximum?
+
+A) 52
+B) 53
+C) 54
+D) 55
+
+Q16. If 26 January 2025 was Sunday, what day was 26 January 2026?
+
+A) Monday
+B) Tuesday
+C) Wednesday
+D) Thursday
+
+Q17. If today is Thursday, what day was it 45 days ago?
+
+A) Monday
+B) Tuesday
+C) Wednesday
+D) Friday
+
+Q18. How many days are there between two consecutive occurrences of the same date in ordinary consecutive years?
+
+A) 364
+B) 365
+C) 366
+D) 367
+
+Q19. If 1 April 2025 was Tuesday, what day was 1 May 2025?
+
+A) Wednesday
+B) Thursday
+C) Friday
+D) Saturday
+
+Q20. If a month begins on Saturday and has 31 days, how many Sundays will it contain?
+
+A) 4
+B) 5
+C) 6
+D) 3
+Section B – Clock (Q21–40)
+Q21. What is the angle between the hour and minute hands at 3:00?
+
+A) 60°
+B) 90°
+C) 120°
+D) 180°
+
+Q22. What is the angle between the hands at 6:00?
+
+A) 90°
+B) 120°
+C) 180°
+D) 270°
+
+Q23. How many degrees does the minute hand move in 20 minutes?
+
+A) 90°
+B) 100°
+C) 120°
+D) 150°
+
+Q24. How many degrees does the hour hand move in one hour?
+
+A) 15°
+B) 30°
+C) 45°
+D) 60°
+
+Q25. Find the angle between the hands at 2:30.
+
+A) 90°
+B) 100°
+C) 105°
+D) 110°
+
+Q26. Find the angle between the hands at 4:00.
+
+A) 90°
+B) 100°
+C) 120°
+D) 150°
+
+Q27. How many times do the hour and minute hands coincide in 12 hours?
+
+A) 10
+B) 11
+C) 12
+D) 13
+
+Q28. At what time between 3 and 4 o'clock will the hands coincide?
+
+A) 3:15
+B) 3:16 4/11
+C) 3:18
+D) 3:20
+
+Q29. Find the angle between the hands at 5:30.
+
+A) 15°
+B) 20°
+C) 25°
+D) 30°
+
+Q30. A clock gains 5 minutes every hour. How many minutes will it gain in 12 hours?
+
+A) 30 minutes
+B) 45 minutes
+C) 60 minutes
+D) 75 minutes
+
+Q31. A clock loses 10 minutes every 24 hours. How much time will it lose in 6 days?
+
+A) 30 minutes
+B) 45 minutes
+C) 60 minutes
+D) 90 minutes
+
+Q32. What is the angle between the hands at 9:00?
+
+A) 90°
+B) 120°
+C) 180°
+D) 270°
+
+Q33. Find the angle between the hands at 7:20.
+
+A) 90°
+B) 100°
+C) 110°
+D) 120°
+
+Q34. How many degrees does the minute hand move in 5 minutes?
+
+A) 20°
+B) 25°
+C) 30°
+D) 35°
+
+Q35. What is the angle between the hands at 12:30?
+
+A) 150°
+B) 155°
+C) 165°
+D) 180°
+
+Q36. A clock shows 8:20. What is the smaller angle between its hands?
+
+A) 110°
+B) 120°
+C) 130°
+D) 140°
+
+Q37. How many times do the hands of a clock form a right angle in 12 hours?
+
+A) 11
+B) 22
+C) 24
+D) 44
+
+Q38. Find the angle between the hands at 10:10.
+
+A) 105°
+B) 110°
+C) 115°
+D) 120°
+
+Q39. If a clock shows 3:15, what is the smaller angle between its hands?
+
+A) 5°
+B) 7.5°
+C) 10°
+D) 15°
+
+Q40. A clock is 10 minutes slow at 8:00 AM. If it gains 2 minutes every hour, what will it show at 2:00 PM on the same day?
+
+A) 1:58 PM
+B) 2:00 PM
+C) 2:02 PM
+D) 2:10 PM
+Section C – Probability (Q41–60)
+Q41. A fair coin is tossed once. What is the probability of getting a head?
+
+A) 1/4
+B) 1/2
+C) 1/3
+D) 1
+
+Q42. A fair die is rolled. What is the probability of getting 4?
+
+A) 1/2
+B) 1/3
+C) 1/6
+D) 1/4
+
+Q43. A die is rolled. What is the probability of getting an even number?
+
+A) 1/6
+B) 1/3
+C) 1/2
+D) 2/3
+
+Q44. Two coins are tossed simultaneously. What is the probability of getting two heads?
+
+A) 1/2
+B) 1/3
+C) 1/4
+D) 3/4
+
+Q45. A card is drawn from a standard deck of 52 cards. What is the probability of drawing an ace?
+
+A) 1/13
+B) 1/26
+C) 1/4
+D) 1/52
+
+Q46. A card is drawn from a standard deck. What is the probability of drawing a red card?
+
+A) 1/4
+B) 1/3
+C) 1/2
+D) 3/4
+
+Q47. A die is rolled. What is the probability of getting a number greater than 4?
+
+A) 1/6
+B) 1/3
+C) 1/2
+D) 2/3
+
+Q48. A bag contains 5 red balls and 3 blue balls. One ball is drawn at random. What is the probability of drawing a blue ball?
+
+A) 3/5
+B) 3/8
+C) 5/8
+D) 1/2
+
+Q49. Two dice are rolled. What is the probability that their sum is 7?
+
+A) 1/12
+B) 1/9
+C) 1/6
+D) 1/3
+
+Q50. A number is selected randomly from 1 to 10. What is the probability that it is a prime number?
+
+A) 1/5
+B) 2/5
+C) 1/2
+D) 3/5
+
+Q51. A bag contains 4 white, 5 black and 6 red balls. What is the probability of selecting a white ball?
+
+A) 2/5
+B) 4/15
+C) 1/3
+D) 1/5
+
+Q52. A die is rolled. What is the probability of getting a number less than 3?
+
+A) 1/6
+B) 1/3
+C) 1/2
+D) 2/3
+
+Q53. Three coins are tossed simultaneously. What is the probability of getting exactly two heads?
+
+A) 1/8
+B) 1/4
+C) 3/8
+D) 1/2
+
+Q54. A card is drawn from a standard deck. What is the probability of drawing a king?
+
+A) 1/13
+B) 1/26
+C) 1/4
+D) 1/52
+
+Q55. A die is rolled. What is the probability of getting a number divisible by 3?
+
+A) 1/6
+B) 1/3
+C) 1/2
+D) 2/3
+
+Q56. A bag contains 7 green and 5 yellow balls. What is the probability of selecting a green ball?
+
+A) 5/12
+B) 7/12
+C) 1/2
+D) 2/3
+
+Q57. Two dice are rolled. What is the probability of getting a double (same number on both dice)?
+
+A) 1/12
+B) 1/6
+C) 1/4
+D) 1/3
+
+Q58. A number is chosen randomly from 1 to 20. What is the probability that it is divisible by 5?
+
+A) 1/10
+B) 1/5
+C) 1/4
+D) 1/2
+
+Q59. A coin is tossed three times. What is the probability of getting no heads?
+
+A) 1/4
+B) 1/8
+C) 1/2
+D) 3/8
+
+Q60. One card is drawn from a standard deck. What is the probability of drawing a face card (Jack, Queen or King)?
+
+A) 3/13
+B) 1/13
+C) 4/13
+D) 1/4
+Section D – Data Interpretation (Q61–80)
+Study the following table and answer Q61–65.
+
+The table shows the number of students enrolled in five courses in a college.
+Course	Boys	Girls
+A	120	100
+B	150	130
+C	100	120
+D	180	140
+E	150	160
+
+
+Q61. Find the total number of students in Course A.
+
+A) 200
+B) 210
+C) 220
+D) 230
+
+Q62. Which course has the highest total enrollment?
+
+A) A
+B) B
+C) C
+D) D
+
+Q63. Find the total number of girls enrolled in all five courses.
+
+A) 600
+B) 620
+C) 640
+D) 650
+
+Q64. Find the difference between the total boys and total girls.
+
+A) 40
+B) 50
+C) 60
+D) 70
+
+Q65. What percentage of students in Course E are girls?
+
+A) 48.39%
+B) 50%
+C) 51.61%
+D) 55%
+
+Study the following sales data and answer Q66–70.
+
+A shop sells five products in one month.
+Product	Units sold
+P	200
+Q	250
+R	300
+S	150
+T	100
+
+
+Q66. Find the total number of units sold.
+
+A) 900
+B) 950
+C) 1,000
+D) 1,050
+
+Q67. What percentage of total sales is contributed by Product R?
+
+A) 20%
+B) 25%
+C) 30%
+D) 35%
+
+Q68. Find the ratio of sales of Product Q to Product S.
+
+A) 3:2
+B) 5:3
+C) 4:3
+D) 2:1
+
+Q69. Find the average number of units sold per product.
+
+A) 180
+B) 190
+C) 200
+D) 220
+
+Q70. If sales of Product P increase by 20%, how many units will be sold?
+
+A) 220
+B) 230
+C) 240
+D) 250
+
+Study the following production data and answer Q71–75.
+
+A factory produces the following number of units over five days.
+Day	Units
+Monday	400
+Tuesday	500
+Wednesday	600
+Thursday	450
+Friday	550
+
+
+Q71. Find the total production.
+
+A) 2,300
+B) 2,400
+C) 2,500
+D) 2,600
+
+Q72. What is the average daily production?
+
+A) 450
+B) 500
+C) 550
+D) 600
+
+Q73. Find the percentage increase in production from Monday to Wednesday.
+
+A) 25%
+B) 40%
+C) 50%
+D) 60%
+
+Q74. Which day had the lowest production?
+
+A) Monday
+B) Tuesday
+C) Thursday
+D) Friday
+
+Q75. Find the difference between the highest and lowest production.
+
+A) 100
+B) 150
+C) 200
+D) 250
+
+Study the following marks table and answer Q76–80.
+
+A student scores the following marks in five subjects.
+Subject	Marks
+Tamil	80
+English	70
+Mathematics	90
+Science	85
+Social Science	75
+
+
+Q76. Find the total marks.
+
+A) 380
+B) 390
+C) 400
+D) 410
+
+Q77. Find the average marks.
+
+A) 75
+B) 80
+C) 85
+D) 90
+
+Q78. What percentage did the student score if each subject carries 100 marks?
+
+A) 75%
+B) 78%
+C) 80%
+D) 85%
+
+Q79. How many more marks were scored in Mathematics than English?
+
+A) 10
+B) 15
+C) 20
+D) 25
+
+Q80. What is the ratio of marks in Tamil to Social Science?
+
+A) 15:16
+B) 16:15
+C) 8:7
+D) 7:8
+Section E – Mixed Aptitude and Reasoning (Q81–100)
+Q81. Find the next number: 2, 6, 12, 20, 30, ?
+
+A) 36
+B) 40
+C) 42
+D) 44
+
+Q82. Find the next number: 3, 9, 27, 81, ?
+
+A) 162
+B) 189
+C) 243
+D) 324
+
+Q83. Find the missing number: 5, 10, 20, 40, ?
+
+A) 60
+B) 70
+C) 80
+D) 100
+
+Q84. Find the odd one out.
+
+A) 16
+B) 25
+C) 36
+D) 48
+
+Q85. If CAT is coded as DBU, how is DOG coded?
+
+A) EPH
+B) EOG
+C) FPH
+D) EPG
+
+Q86. A man walks 5 km north, then 3 km east. How far is he from the starting point?
+
+A) 5 km
+B) \(\sqrt{34}\) km
+C) 8 km
+D) 10 km
+
+Q87. Find the missing number: 4, 9, 16, 25, 36, ?
+
+A) 42
+B) 45
+C) 49
+D) 64
+
+Q88. If 5 workers complete 5 units of work in 5 days, how many days will 10 workers take to complete 10 units at the same rate?
+
+A) 2.5 days
+B) 5 days
+C) 10 days
+D) 20 days
+
+Q89. A shopkeeper buys an item for ₹800 and sells it for ₹920. Find the profit percentage.
+
+A) 10%
+B) 12%
+C) 15%
+D) 20%
+
+Q90. The average of five consecutive integers is 24. Find the largest integer.
+
+A) 25
+B) 26
+C) 27
+D) 28
+
+Q91. Find the HCF of 36 and 48.
+
+A) 6
+B) 8
+C) 12
+D) 16
+
+Q92. Find the LCM of 12 and 18.
+
+A) 24
+B) 30
+C) 36
+D) 48
+
+Q93. A number is increased by 20% and then decreased by 20%. What is the net percentage change?
+
+A) No change
+B) 2% decrease
+C) 4% decrease
+D) 4% increase
+
+Q94. The ratio of two numbers is 3:5 and their sum is 64. Find the larger number.
+
+A) 24
+B) 32
+C) 40
+D) 48
+
+Q95. A person spends 75% of his income and saves ₹5,000. Find his income.
+
+A) ₹15,000
+B) ₹18,000
+C) ₹20,000
+D) ₹25,000
+
+Q96. A train travels 240 km in 4 hours. What is its speed?
+
+A) 50 km/h
+B) 55 km/h
+C) 60 km/h
+D) 65 km/h
+
+Q97. If 8 men can complete a work in 15 days, how many days will 12 men take?
+
+A) 8 days
+B) 10 days
+C) 12 days
+D) 14 days
+
+Q98. Find the simple interest on ₹6,000 at 5% per annum for 2 years.
+
+A) ₹500
+B) ₹550
+C) ₹600
+D) ₹650
+
+Q99. A bag contains 6 red balls and 4 blue balls. What is the probability of drawing a red ball?
+
+A) 2/5
+B) 3/5
+C) 1/2
+D) 4/5
+
+Q100. A person travels 60 km at 30 km/h and another 60 km at 60 km/h. Find the average speed.
+
+A) 35 km/h
+B) 40 km/h
+C) 45 km/h
+D) 50 km/h
+Answer Key – Set 5
+100 answers
+Important formulas for Set 5
+Topic	Formula / shortcut
+Ordinary year	365 days = 1 odd day
+Leap year	366 days = 2 odd days
+Gregorian 400 years	0 odd days
+Clock angle	\(|30H-5.5M|\)
+Probability	Favourable outcomes / Total outcomes
+Complement	\(P(\text{not A})=1-P(A)\)
+Percentage	\(\frac{\text{Part}}{\text{Total}}\times100\)
+Average	Sum of observations / Number of observations
+Successive percentage changes	\(a+b+\frac{ab}{100}\)
+Net change for +20%, −20%	4% decrease
+
+
+Clock shortcut examples
+- At 3:00: \(90^\circ\)
+- At 6:00: \(180^\circ\)
+- At 9:00: \(90^\circ\)
+- At 12:30: \(165^\circ\)
+Calendar shortcut
+For a date shift, divide the number of days by 7 and use the remainder.
+
+Example: 100 days after Monday:
+\[
+100 \div 7 = 14 \text{ remainder } 2
+\]
+Monday + 2 days = Wednesday.
+Your 500-question aptitude series
+Set	Main topics
+Set 1	Number system, HCF/LCM, simplification, percentage
+Set 2	Ratio, average, ages, profit/loss, discount, partnership
+Set 3	SI/CI, time & work, pipes, speed, trains, boats
+Set 4	Mensuration, number series, coding, directions, reasoning
+Set 5	Calendar, clocks, probability, data interpretation, mixed
+
+
+Important: These are practice questions designed around common aptitude patterns, not verified verbatim previous-year questions or guaranteed predictions. Check the answer key against the calculations, especially before using the set as a timed mock. Okay Now create a aptitude section store all the above questions and answers in our db and did the  same thing our timeline
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-24T22:12:13+05:30.
+
+The user's current state is as follows:
+Active Document: d:\tnpsc-platform\IMPLEMENTATION_ROADMAP.md (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 1
+Other open documents:
+- d:\tnpsc-platform\README.md (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>

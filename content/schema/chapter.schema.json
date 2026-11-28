@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TNPSC Educational Chapter",
+  "type": "object",
+  "required": ["slug", "subject_code", "title_en", "title_ta", "beginner_explanation_en", "detailed_notes_en"],
+  "properties": {
+    "slug": { "type": "string", "minLength": 3, "maxLength": 120 },
+    "subject_code": { "type": "string" },
+    "unit_code": { "type": "string" },
+    "chapter_number": { "type": "integer", "minimum": 1 },
+    "topic": { "type": "string" },
+    "subtopic": { "type": "string" },
+    "title_en": { "type": "string" },
+    "title_ta": { "type": "string" },
+    "learning_objectives": { "type": "array", "items": { "type": "string" } },
+    "beginner_explanation_en": { "type": "string" },
+    "beginner_explanation_ta": { "type": "string" },
+    "detailed_notes_en": { "type": "string" },
+    "detailed_notes_ta": { "type": "string" },
+    "important_facts": { "type": "array", "items": { "type": "string" } },
+    "examples": { "type": "array", "items": { "type": "string" } },
+    "tables": { "type": "array", "items": { "type": "object" } },
+    "memory_techniques": { "type": "array", "items": { "type": "string" } },
+    "references": { "type": "array", "items": { "type": "string" } },
+    "difficulty": { "type": "string", "enum": ["beginner", "intermediate", "advanced"] },
+    "learning_duration_minutes": { "type": "integer", "minimum": 5, "maximum": 300 },
+    "revision_summary_en": { "type": "string" },
+    "revision_summary_ta": { "type": "string" }
+  }
+}

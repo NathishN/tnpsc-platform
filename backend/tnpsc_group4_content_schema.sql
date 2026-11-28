@@ -1,0 +1,2 @@
+-- Refer to root /tnpsc_group4_content_schema.sql for the complete DDL schema
+-- This file is kept in sync for backend migration workflows.

@@ -1,0 +1,182 @@
+import { HistoryModule } from './tnHistoryTypes';
+
+export const TN_HISTORY_MODULE_7: HistoryModule = {
+  id: 'module-7',
+  number: 7,
+  code: 'MODULE 07',
+  title: 'British Administration, Reform & National Awakening',
+  period: '1858 – 1911 CE',
+  tagline: 'British Crown rule (1858), University of Madras (1857), The Hindu & Swadesamitran, Vallalar, Veda Samaj, Theosophical Society (Adyar), MNA & MMS, 1887 INC Madras, Swadeshi (VOC, Bharati, Siva), and Ashe assassination (1911).',
+  difficulty: 'High-Priority Exam Core',
+  estimatedMinutes: 50,
+  dateConventionNote: 'This module traces the transition from armed rebellions (1750s–1806) to modern education, press, socio-religious reform, constitutional associations (1852–1884), and organized Swadeshi & revolutionary nationalism (1885–1911).',
+  learningObjectives: [
+    'Understand the Government of India Act 1858, Queen Victoria\'s Proclamation (1 Nov 1858), and Madras Presidency administration.',
+    'Master educational & press milestones: Wood\'s Despatch (1854), University of Madras (1857), The Hindu (1878), and Swadesamitran (1882).',
+    'Learn Tamil Nadu\'s socio-religious reform movements: Ramalinga Adigal (Vallalar), Veda Samaj (1864), and Theosophical Society at Adyar (1882).',
+    'Distinguish Madras Native Association (1852), Madras Mahajana Sabha (1884), and the Third INC Session at Madras (1887, Badruddin Tyabji).',
+    'Study the Swadeshi Movement in Tamil Nadu: V.O.C. (1906 shipping, 1908 Coral Mills), Subramania Siva, Subramania Bharati, V.V.S. Aiyar, and Vanchinathan (1911).',
+  ],
+  lessons: [
+    {
+      id: 'm7-l1',
+      number: 'Lesson 1',
+      title: 'British Crown Rule (1858), Modern Education & Nationalist Press',
+      subtitle: 'Queen Victoria\'s Proclamation, Wood\'s Despatch (1854), University of Madras (1857), The Hindu & Swadesamitran',
+      overview: 'Following the Revolt of 1857, the Government of India Act 1858 ended East India Company rule and transferred India to the British Crown (Queen Victoria\'s Proclamation at Allahabad, 1 Nov 1858). Lord Canning became the first Viceroy and Lord Stanley the first Secretary of State for India.',
+      tables: [
+        {
+          title: 'Key Educational, Linguistic & Press Milestones',
+          headers: ['Year', 'Institution / Publication', 'Key Founder / Exam Fact'],
+          searchable: true,
+          rows: [
+            ['1820', 'Madras School Book Society', 'Early preparation and printing of educational textbooks'],
+            ['1835 / 1837', 'Madras Medical College / Madras Christian College', 'MCC founded 1837 in Madras (moved to Tambaram a century later in 1937)'],
+            ['1854', 'Wood\'s Despatch (Charles Wood)', '"Magna Carta of English Education in India" — recommended universities & grants-in-aid'],
+            ['1856', 'Comparative Grammar of Dravidian Languages', 'Bishop Robert Caldwell; G.U. Pope translated Tirukkural (1886) & Tiruvasagam (1900)'],
+            ['5 Sep 1857', 'University of Madras established', 'One of the 3 earliest modern universities in British India (with Calcutta & Bombay)'],
+            ['20 Sep 1878', 'The Hindu newspaper launched', 'Founded by G. Subramania Iyer, M. Veeraraghavachariar & 4 others; daily from 1 Apr 1889'],
+            ['1882', 'Swadesamitran (Tamil weekly)', 'Founded by G. Subramania Iyer; became a Tamil daily in 1899'],
+          ],
+        },
+      ],
+      callouts: [
+        {
+          type: 'caution',
+          title: 'Important Platform Corrections',
+          items: [
+            'Madras Christian College was founded in 1837 in Madras — its shift to Tambaram happened in 1937.',
+            'Early Tamil printing milestones: Thambiran Vanakkam at Kollam (1578), French press brought from Pondicherry to Vepery (1761), SPCK press at Madras (1815).',
+          ],
+        },
+      ],
+    },
+    {
+      id: 'm7-l2',
+      number: 'Lesson 2',
+      title: 'Socio-Religious Reform: Vallalar, Veda Samaj & Theosophical Society',
+      subtitle: 'Jeevakarunyam at Vadalur, Brahmo Samaj of Southern India, and Adyar Headquarters',
+      tables: [
+        {
+          title: 'Three Major Reform Movements in Madras Presidency',
+          headers: ['Movement / Leader', 'Key Years & Place', 'Core Philosophy & Institutions'],
+          rows: [
+            ['Ramalinga Adigal (Vallalar, 1823–1874)', 'Vadalur: 1865, 1867, 1872', 'Samarasa Vedha/Suddha Sanmarga Sangam (1865); Sathya Dharma Salai (1867, free food / Jeevakarunyam); Sathya Gnana Sabhai (1872, Arutperunjothi); literary work Thiruvarutpa'],
+            ['Veda Samaj', '1864 • Madras', 'Inspired by Keshab Chandra Sen\'s visit & Brahmo Samaj; reorganized by K. Sridharalu Naidu; renamed Brahmo Samaj of Southern India (1871)'],
+            ['Theosophical Society', '1875 (New York) → 1882 (Adyar)', 'Founded by H.P. Blavatsky, H.S. Olcott (1st President) & W.Q. Judge; moved HQ to Adyar (1882); 1st Adyar Convention (1883); Annie Besant joined (1889), President (1907)'],
+          ],
+        },
+      ],
+    },
+    {
+      id: 'm7-l3',
+      number: 'Lesson 3',
+      title: 'Political Associations & Indian National Congress in Madras',
+      subtitle: 'Madras Native Association (1852), Madras Mahajana Sabha (1884), and 3rd INC Session (1887)',
+      tables: [
+        {
+          title: 'Madras Native Association vs Madras Mahajana Sabha vs INC',
+          headers: ['Organization', 'Founded', 'Key Leaders & Landmarks'],
+          rows: [
+            ['Madras Native Association (MNA)', '26 Feb 1852', 'Founded by Gazulu Lakshminarasu Chetty; petitions against revenue abuses led to Torture Commission (1855)'],
+            ['Madras Mahajana Sabha (MMS)', '16 May 1884', 'First President: P. Rangaiah Naidu; founders P. Ananda Charlu, G. Subramania Iyer, M. Veeraraghavachariar'],
+            ['Indian National Congress (INC)', 'Dec 1885 (Bombay)', '72 delegates, 1st President W.C. Bonnerjee, organizer A.O. Hume; Madras delegates actively participated'],
+            ['3rd INC Session (Madras)', 'Dec 1887 • Madras', 'President: Badruddin Tyabji (1st Muslim INC President); 607 delegates; Reception Chair Sir T. Madhava Rao'],
+          ],
+        },
+      ],
+      bullets: [
+        'Early INC Sessions held in Madras: 1887 (Badruddin Tyabji), 1894 (Alfred Webb), 1898 (Ananda Mohan Bose), 1903 (Lalmohan Ghosh), 1908 (Rash Behari Ghosh).',
+      ],
+    },
+    {
+      id: 'm7-l4',
+      number: 'Lesson 4',
+      title: 'Swadeshi Movement in Tamil Nadu: V.O.C., Siva & Bharati',
+      subtitle: 'Partition of Bengal (1905), Swadeshi Steam Navigation (1906), Coral Mills & Tirunelveli Uprising (1908)',
+      overview: 'Lord Curzon\'s Partition of Bengal (effective 16 October 1905; annulled 12 December 1911) sparked the Swadeshi & Boycott movement across Tamil Nadu — led by V.O. Chidambaram Pillai, Subramania Siva, and Subramania Bharati.',
+      tables: [
+        {
+          title: 'The Swadeshi Trio of Tamil Nadu (1905–1911)',
+          headers: ['Leader', 'Born / Place', 'Landmark Contributions & Works'],
+          rows: [
+            ['V.O. Chidambaram Pillai (Kappalottiya Tamizhan)', '5 Sep 1872 • Ottapidaram', 'Founded Swadeshi Steam Navigation Co. (16 Oct 1906, Tuticorin–Colombo; ships S.S. Gallia & S.S. Lawoe); led Coral Mills Strike (27 Feb 1908); arrested 12 Mar 1908 → Tirunelveli Uprising (13 Mar 1908); sentenced to 40 yrs (reduced, released 1912)'],
+            ['Subramania Siva (1884–1925)', 'Orator & Freedom Fighter', 'Worked closely with V.O.C. in Tuticorin & Tirunelveli; arrested 12 Mar 1908; journal Jnanabhanu; books Ramanuja Vijayam & Madhya Vijayam; Bharatashram at Papparapatti (Dharmapuri)'],
+            ['Subramania Bharati (Mahakavi, 1882–1921)', '11 Dec 1882 • Ettayapuram', 'Joined Swadesamitran (1904); edited Chakravartini, India weekly (1906), Bala Bharata; exiled to French Pondicherry (1908); works: Sudesa Geethangal, Kuyil Pattu, Kannan Pattu, Panchali Sabatham, Pudiya Aathichudi'],
+          ],
+        },
+      ],
+    },
+    {
+      id: 'm7-l5',
+      number: 'Lesson 5',
+      title: 'Revolutionary Nationalism: V.V.S. Aiyar & Vanchinathan (1911)',
+      subtitle: 'Pondicherry revolutionary hub and the Maniyachi Junction assassination (17 June 1911)',
+      bullets: [
+        'Pondicherry as Nationalist Refuge: French Pondicherry sheltered Subramania Bharati, V.V.S. Aiyar (Varahaneri Venkatesa Subramania Aiyar), Aurobindo Ghose, and Mandayam Srinivasachari outside direct British police jurisdiction.',
+        'Assassination of Collector Robert Ashe (17 June 1911): Revolutionary Vanchinathan (Vanchi Iyer) shot Tirunelveli Collector Robert William d\'Escourt Ashe at Maniyachi Railway Station and then shot himself to evade arrest. The station is now named Vanchi Maniyachi Junction.',
+        'Annulment of Bengal Partition (12 December 1911): Announced at the Delhi Durbar alongside the transfer of the imperial capital from Calcutta to Delhi.',
+      ],
+      callouts: [
+        {
+          type: 'memory',
+          title: 'High-Yield Chronology Chain (1852–1911)',
+          items: [
+            '1852 (MNA) → 1857 (Madras Univ) → 1858 (Crown Rule) → 1864 (Veda Samaj) → 1867 (Sathya Dharma Salai) → 1878 (The Hindu) → 1882 (Swadesamitran & Adyar HQ) → 1884 (MMS) → 1887 (INC Madras) → 1906 (VOC Shipping) → 1908 (Coral Mills & Tirunelveli) → 17 June 1911 (Ashe at Maniyachi).',
+          ],
+        },
+      ],
+    },
+  ],
+  finalRevisionPairs: [
+    { question: 'First Viceroy of India (1858)', answer: 'Lord Canning (Queen Victoria\'s Proclamation, 1 Nov 1858)' },
+    { question: 'Magna Carta of English Education', answer: 'Wood\'s Despatch (1854) → University of Madras (5 Sep 1857)' },
+    { question: 'The Hindu (1878) & Swadesamitran (1882)', answer: 'G. Subramania Iyer (became dailies in 1889 & 1899)' },
+    { question: 'Vallalar\'s Vadalur Institutions', answer: 'Sanmarga Sangam (1865), Sathya Dharma Salai (1867), Sathya Gnana Sabhai (1872)' },
+    { question: 'Veda Samaj (1864) → Renamed (1871)', answer: 'Keshab Chandra Sen & K. Sridharalu Naidu → Brahmo Samaj of Southern India' },
+    { question: 'Theosophical Society HQ at Adyar', answer: 'Founded New York (1875) → Adyar HQ (1882); Blavatsky & Olcott' },
+    { question: 'Madras Native Association (1852)', answer: 'Gazulu Lakshminarasu Chetty (Torture Commission, 1855)' },
+    { question: 'Madras Mahajana Sabha (1884)', answer: '16 May 1884 — First President P. Rangaiah Naidu' },
+    { question: '3rd INC Session at Madras (1887)', answer: 'President Badruddin Tyabji (1st Muslim INC President; 607 delegates)' },
+    { question: 'V.O.C. Shipping (1906) & Ashe (1911)', answer: 'S.S. Gallia & Lawoe (16 Oct 1906); Vanchinathan at Maniyachi (17 June 1911)' },
+  ],
+  checklist: [
+    'I know the 1858 Crown transfer (Lord Canning, Lord Stanley) and Wood\'s Despatch (1854) → University of Madras (1857).',
+    'I can distinguish Vallalar\'s three Vadalur dates (1865, 1867, 1872), Veda Samaj (1864), and Theosophical Society (1875/1882).',
+    'I never confuse Madras Native Association (1852) with Madras Mahajana Sabha (1884).',
+    'I know V.O.C.\'s ships (Gallia & Lawoe), Coral Mills Strike (27 Feb 1908), and Tirunelveli Uprising (13 Mar 1908).',
+    'I know Subramania Bharati\'s journals (India, Chakravartini), Subramania Siva (Jnanabhanu), and Vanchinathan (17 June 1911).',
+  ],
+  references: [
+    { label: 'Press Information Bureau – V.O.C. & Swadeshi Shipping', url: 'https://www.pib.gov.in/newsite/printrelease.aspx?lang=2&reg=48&relid=148684', note: 'Swadeshi Steam Navigation & Coral Mills strike' },
+    { label: 'INC Archives – Plenary Sessions (1885–2018)', url: 'https://inc.in/congress-sandesh/archives/synopsis-of-plenary-sessions-from-1885-to-2018', note: '1887 Madras session under Badruddin Tyabji' },
+    { label: 'Theosophical Society Adyar – Early History', url: 'https://www.ts-adyar.org/early-history', note: '1875 founding & 1882 Adyar headquarters' },
+  ],
+  mcqs: [
+    { id: 1, level: 'Beginner', question: 'Who became the first Viceroy of India after the Government of India Act 1858 transferred power to the British Crown?', options: [{ key: 'A', text: 'Lord Dalhousie' }, { key: 'B', text: 'Lord Canning' }, { key: 'C', text: 'Lord Curzon' }, { key: 'D', text: 'Lord Ripon' }], correctAnswer: 'B', explanation: 'Lord Canning was the last Governor-General under Company rule and the first Viceroy under Crown rule.' },
+    { id: 2, level: 'Beginner', question: 'Which 1854 educational document is popularly known as the "Magna Carta of English Education in India"?', options: [{ key: 'A', text: 'Macaulay\'s Minute' }, { key: 'B', text: 'Wood\'s Despatch' }, { key: 'C', text: 'Hunter Commission' }, { key: 'D', text: 'Sargent Plan' }], correctAnswer: 'B', explanation: 'Wood\'s Despatch (1854) led to the founding of the Universities of Madras, Calcutta, and Bombay in 1857.' },
+    { id: 3, level: 'Beginner', question: 'On which date was the University of Madras established?', options: [{ key: 'A', text: '26 February 1852' }, { key: 'B', text: '5 September 1857' }, { key: 'C', text: '1 November 1858' }, { key: 'D', text: '16 May 1884' }], correctAnswer: 'B', explanation: 'The University of Madras was established on 5 September 1857.' },
+    { id: 4, level: 'Beginner', question: 'Who founded The Hindu (1878, with associates) and Swadesamitran (1882)?', options: [{ key: 'A', text: 'Subramania Bharati' }, { key: 'B', text: 'G. Subramania Iyer' }, { key: 'C', text: 'V.O. Chidambaram Pillai' }, { key: 'D', text: 'P. Rangaiah Naidu' }], correctAnswer: 'B', explanation: 'G. Subramania Iyer co-founded The Hindu in 1878 and launched the Tamil weekly Swadesamitran in 1882.' },
+    { id: 5, level: 'Beginner', question: 'Ramalinga Adigal (Vallalar) established Sathya Dharma Salai to feed the hungry at Vadalur in:', options: [{ key: 'A', text: '1864' }, { key: 'B', text: '1865' }, { key: 'C', text: '1867' }, { key: 'D', text: '1872' }], correctAnswer: 'C', explanation: 'Vallalar founded Sanmarga Sangam (1865), Sathya Dharma Salai (1867), and Sathya Gnana Sabhai (1872).' },
+    { id: 6, level: 'Beginner', question: 'Which devotional and philosophical work was composed by Ramalinga Adigal (Vallalar)?', options: [{ key: 'A', text: 'Periyapuranam' }, { key: 'B', text: 'Thiruvarutpa' }, { key: 'C', text: 'Sudesa Geethangal' }, { key: 'D', text: 'Madhura Vijayam' }], correctAnswer: 'B', explanation: 'Thiruvarutpa is Vallalar\'s celebrated collection of spiritual and compassionate Tamil hymns.' },
+    { id: 7, level: 'Beginner', question: 'The Veda Samaj was established in Madras in 1864 following the visit of:', options: [{ key: 'A', text: 'Raja Ram Mohan Roy' }, { key: 'B', text: 'Keshab Chandra Sen' }, { key: 'C', text: 'Swami Dayananda Saraswati' }, { key: 'D', text: 'Swami Vivekananda' }], correctAnswer: 'B', explanation: 'Keshab Chandra Sen\'s 1864 visit inspired the Veda Samaj, later renamed Brahmo Samaj of Southern India (1871) by K. Sridharalu Naidu.' },
+    { id: 8, level: 'Beginner', question: 'In which year did the Theosophical Society establish its international headquarters at Adyar, Madras?', options: [{ key: 'A', text: '1875' }, { key: 'B', text: '1879' }, { key: 'C', text: '1882' }, { key: 'D', text: '1907' }], correctAnswer: 'C', explanation: 'Founded in New York in 1875 by Blavatsky & Olcott, the Society shifted its international HQ to Adyar in 1882.' },
+    { id: 9, level: 'Beginner', question: 'Who founded the Madras Native Association on 26 February 1852?', options: [{ key: 'A', text: 'Gazulu Lakshminarasu Chetty' }, { key: 'B', text: 'P. Rangaiah Naidu' }, { key: 'C', text: 'G. Subramania Iyer' }, { key: 'D', text: 'Sir T. Madhava Rao' }], correctAnswer: 'A', explanation: 'Gazulu Lakshminarasu Chetty founded the Madras Native Association in 1852.' },
+    { id: 10, level: 'Beginner', question: 'Who became the first President of the Madras Mahajana Sabha founded on 16 May 1884?', options: [{ key: 'A', text: 'Gazulu Lakshminarasu Chetty' }, { key: 'B', text: 'P. Rangaiah Naidu' }, { key: 'C', text: 'Badruddin Tyabji' }, { key: 'D', text: 'W.C. Bonnerjee' }], correctAnswer: 'B', explanation: 'P. Rangaiah Naidu served as the first president of the Madras Mahajana Sabha.' },
+    { id: 11, level: 'Intermediate', question: 'Who presided over the Third Session of the Indian National Congress held in Madras in December 1887?', options: [{ key: 'A', text: 'W.C. Bonnerjee' }, { key: 'B', text: 'Dadabhai Naoroji' }, { key: 'C', text: 'Badruddin Tyabji' }, { key: 'D', text: 'Alfred Webb' }], correctAnswer: 'C', explanation: 'Badruddin Tyabji presided over the 1887 Madras session (607 delegates), becoming the first Muslim INC President.' },
+    { id: 12, level: 'Intermediate', question: 'Which two steamships were operated by V.O. Chidambaram Pillai\'s Swadeshi Steam Navigation Company (1906)?', options: [{ key: 'A', text: 'Victoria and Britannia' }, { key: 'B', text: 'S.S. Gallia and S.S. Lawoe' }, { key: 'C', text: 'S.S. Madras and S.S. Colombo' }, { key: 'D', text: 'S.S. Swadeshi and S.S. Bharati' }], correctAnswer: 'B', explanation: 'V.O.C. operated S.S. Gallia and S.S. Lawoe on the Tuticorin–Colombo route.' },
+    { id: 13, level: 'Intermediate', question: 'The Coral Mills Strike in Tuticorin, supported by V.O. Chidambaram Pillai, began on:', options: [{ key: 'A', text: '16 October 1906' }, { key: 'B', text: '27 February 1908' }, { key: 'C', text: '13 March 1908' }, { key: 'D', text: '17 June 1911' }], correctAnswer: 'B', explanation: 'Workers at the British-owned Coral Mills struck on 27 February 1908 for better wages and working hours.' },
+    { id: 14, level: 'Intermediate', question: 'Following the arrest of V.O.C. and Subramania Siva on 12 March 1908, a major public uprising occurred on 13 March 1908 at:', options: [{ key: 'A', text: 'Madras' }, { key: 'B', text: 'Tirunelveli' }, { key: 'C', text: 'Coimbatore' }, { key: 'D', text: 'Salem' }], correctAnswer: 'B', explanation: 'The Tirunelveli Uprising erupted on 13 March 1908 in protest against the arrest of V.O.C. and Subramania Siva.' },
+    { id: 15, level: 'Intermediate', question: 'Which nationalist Tamil weekly published from 1906 was famously edited by Subramania Bharati?', options: [{ key: 'A', text: 'Jnanabhanu' }, { key: 'B', text: 'India' }, { key: 'C', text: 'Justice' }, { key: 'D', text: 'Kudi Arasu' }], correctAnswer: 'B', explanation: 'Bharati edited the nationalist Tamil weekly India (1906) and also Chakravartini and Bala Bharata.' },
+    { id: 16, level: 'Intermediate', question: 'Which journal was edited by freedom fighter Subramania Siva?', options: [{ key: 'A', text: 'India' }, { key: 'B', text: 'Jnanabhanu' }, { key: 'C', text: 'Swadesamitran' }, { key: 'D', text: 'New India' }], correctAnswer: 'B', explanation: 'Subramania Siva ran the journal Jnanabhanu and planned a Bharatashram at Papparapatti (Dharmapuri).' },
+    { id: 17, level: 'Intermediate', question: 'On 17 June 1911, revolutionary Vanchinathan assassinated Collector Robert Ashe at:', options: [{ key: 'A', text: 'Tuticorin Port' }, { key: 'B', text: 'Maniyachi Railway Station' }, { key: 'C', text: 'Pondicherry' }, { key: 'D', text: 'Madras Central' }], correctAnswer: 'B', explanation: 'Vanchinathan shot Tirunelveli Collector Robert Ashe at Maniyachi (now Vanchi Maniyachi Junction) on 17 June 1911.' },
+    { id: 18, level: 'Intermediate', question: 'Who translated Tirukkural (1886) and Tiruvasagam (1900) into English?', options: [{ key: 'A', text: 'Robert Caldwell' }, { key: 'B', text: 'G.U. Pope' }, { key: 'C', text: 'Bartholomaeus Ziegenbalg' }, { key: 'D', text: 'Veeramamunivar' }], correctAnswer: 'B', explanation: 'G.U. Pope published celebrated English translations of Tirukkural (1886) and Tiruvasagam (1900).' },
+    { id: 19, level: 'Intermediate', question: 'The petitions of the Madras Native Association contributed directly to the appointment of which 1855 inquiry?', options: [{ key: 'A', text: 'Hunter Commission' }, { key: 'B', text: 'Torture Commission' }, { key: 'C', text: 'Simon Commission' }, { key: 'D', text: 'Famine Commission' }], correctAnswer: 'B', explanation: 'MNA\'s petitions exposing revenue collection abuses led to the Torture Commission of 1855.' },
+    { id: 20, level: 'Intermediate', question: 'On which date was the annulment of the Partition of Bengal announced at the Delhi Durbar?', options: [{ key: 'A', text: '16 October 1905' }, { key: 'B', text: '17 June 1911' }, { key: 'C', text: '12 December 1911' }, { key: 'D', text: '15 August 1947' }], correctAnswer: 'C', explanation: 'The Partition of Bengal (implemented 16 Oct 1905) was annulled on 12 December 1911.' },
+    { id: 21, level: 'Advanced', question: 'Which of the following pairs of newspaper and year of becoming a DAILY is correctly matched?', options: [{ key: 'A', text: 'The Hindu – 1878; Swadesamitran – 1882' }, { key: 'B', text: 'The Hindu – 1889; Swadesamitran – 1899' }, { key: 'C', text: 'The Hindu – 1884; Swadesamitran – 1891' }, { key: 'D', text: 'The Hindu – 1895; Swadesamitran – 1905' }], correctAnswer: 'B', explanation: 'The Hindu launched as a weekly in 1878 and became a daily in 1889; Swadesamitran started in 1882 and became a daily in 1899.' },
+    { id: 22, level: 'Advanced', question: 'Which statement about Madras Christian College (MCC) is historically accurate?', options: [{ key: 'A', text: 'It was founded at Tambaram in 1837' }, { key: 'B', text: 'It began in Madras in 1837 and shifted to Tambaram a century later in 1937' }, { key: 'C', text: 'It was founded in 1857 under Wood\'s Despatch' }, { key: 'D', text: 'It was established by the Madras Mahajana Sabha' }], correctAnswer: 'B', explanation: 'MCC started as a school in Madras in 1837 and relocated to its Tambaram campus in 1937.' },
+    { id: 23, level: 'Advanced', question: 'Arrange these organizations in exact chronological order of their founding:\n1. Madras Mahajana Sabha\n2. Madras Native Association\n3. Veda Samaj\n4. Indian National Congress', options: [{ key: 'A', text: '2 → 3 → 1 → 4' }, { key: 'B', text: '2 → 1 → 3 → 4' }, { key: 'C', text: '3 → 2 → 1 → 4' }, { key: 'D', text: '2 → 3 → 4 → 1' }], correctAnswer: 'A', explanation: 'MNA (1852) → Veda Samaj (1864) → MMS (1884) → INC (1885).' },
+    { id: 24, level: 'Advanced', question: 'Who served as the first Secretary of State for India under the Government of India Act 1858?', options: [{ key: 'A', text: 'Lord Canning' }, { key: 'B', text: 'Lord Stanley' }, { key: 'C', text: 'Charles Wood' }, { key: 'D', text: 'Lord Harris' }], correctAnswer: 'B', explanation: 'Lord Stanley was appointed the first Secretary of State for India in 1858.' },
+    { id: 25, level: 'Advanced', question: 'Why did Subramania Bharati, V.V.S. Aiyar, and Aurobindo Ghose relocate to Pondicherry in 1908–1910?', options: [{ key: 'A', text: 'To attend the 3rd INC Session' }, { key: 'B', text: 'Because Pondicherry was under French control, outside ordinary British police jurisdiction' }, { key: 'C', text: 'To launch the Swadeshi Steam Navigation Company' }, { key: 'D', text: 'To join the Theosophical Society' }], correctAnswer: 'B', explanation: 'French-controlled Pondicherry served as a political refuge from British repression during the Swadeshi era.' },
+  ],
+};

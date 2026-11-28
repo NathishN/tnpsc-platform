@@ -1,0 +1,182 @@
+import { HistoryModule } from './tnHistoryTypes';
+
+export const TN_HISTORY_MODULE_4: HistoryModule = {
+  id: 'module-4',
+  number: 4,
+  code: 'MODULE 04',
+  title: 'Later Pandyas, Madurai Sultanate & Vijayanagara',
+  period: 'c. 12th – 18th Century CE',
+  tagline: 'Later Pandya zenith (Jatavarman Sundara Pandya I), Malik Kafur (1311), Madurai Sultanate (1335–1378), Kumara Kampana & Madhura Vijayam (1371), and Madurai Nayaks.',
+  difficulty: 'High-Priority Exam Core',
+  estimatedMinutes: 40,
+  dateConventionNote: 'Later Pandya kings often shared titles and ruled concurrently as co-rulers. Also distinguish 1311 (Malik Kafur raid), 1323 (Ulugh Khan conquest), 1335 (Madurai Sultanate), 1371 (Kumara Kampana conquest), and 1378 (conventional end of Sultanate).',
+  learningObjectives: [
+    'Master the Later Pandya revival and the achievements of Jatavarman Sundara Pandya I (1251–1268 CE).',
+    'Clearly separate Malik Kafur\'s 1311 raid, Ulugh Khan\'s 1323 conquest, and the Madurai Sultanate (c. 1335–1378 CE).',
+    'Remember the 4 Vijayanagara dynasties (Sangama, Saluva, Tuluva, Aravidu) and Kumara Kampana\'s conquest of Madurai (1371 CE).',
+    'Connect Gangadevi\'s Madhura Vijayam, the Amara-Nayaka vs Palaiyam systems, and Ariyanatha Mudali.',
+    'Study Madurai Nayak milestones: Viswanatha Nayak (1529), Thirumalai Nayak (1623–1659), Rani Mangammal (1689–1704), and Rani Meenakshi (1736).',
+  ],
+  lessons: [
+    {
+      id: 'm4-l1',
+      number: 'Lesson 1',
+      title: 'Later Pandya Dynasty & Malik Kafur\'s Invasion (1311 CE)',
+      subtitle: 'Pandya zenith in the 13th century, succession crisis, and Delhi Sultanate campaigns',
+      tables: [
+        {
+          title: 'Key Later Pandya Rulers',
+          headers: ['Ruler', 'Approx. Period', 'Key Contributions'],
+          rows: [
+            ['Maravarman Sundara Pandya I', '1216–1238 CE', 'Challenged Chola supremacy and invaded Chola territories'],
+            ['Jatavarman Sundara Pandya I', '1251–1268 CE', 'Greatest Later Pandya ruler; defeated Hoysalas; extended to Nellore; lavish donations to Srirangam temple'],
+            ['Jatavarman Vira Pandya', 'From c. 1253 CE', 'Co-ruler during the powerful Later Pandya era'],
+            ['Maravarman Kulasekara I', 'c. 1268–1308 CE', 'Last major ruler before civil war between sons Sundara Pandya & Vira Pandya'],
+          ],
+        },
+        {
+          title: 'Do Not Confuse: 1311 vs 1323 vs 1335',
+          headers: ['Year', 'Event', 'Key Leader'],
+          rows: [
+            ['1311 CE', 'Southern raid & plunder of Pandya country during civil war', 'Malik Kafur (general of Alauddin Khalji)'],
+            ['1323 CE', 'Campaign bringing Madurai under Delhi Sultanate control', 'Ulugh Khan (later Muhammad bin Tughlaq)'],
+            ['c. 1333–1335 CE', 'Madurai governor declared independence → Madurai Sultanate', 'Jalaluddin Ahsan Shah (ended c. 1378 CE; last Sultan Ala-ud-Din Sikandar Shah)'],
+          ],
+        },
+      ],
+      callouts: [
+        {
+          type: 'distinction',
+          title: 'Critical Exam Distinction',
+          items: [
+            'Malik Kafur\'s 1311 raid did NOT establish the Madurai Sultanate — it was a plunder expedition under Alauddin Khalji.',
+            'Do not confuse Maravarman Sundara Pandya I (1216–1238) with Jatavarman Sundara Pandya I (1251–1268).',
+            'Primary sources for Madurai Sultanate: Ibn Battuta\'s travel account, coins/inscriptions, and Gangadevi\'s Madhura Vijayam.',
+          ],
+        },
+      ],
+    },
+    {
+      id: 'm4-l2',
+      number: 'Lesson 2',
+      title: 'Vijayanagara Empire & Kumara Kampana (1371 CE)',
+      subtitle: 'Founded 1336 CE on Tungabhadra river; Four Dynasties; Madhura Vijayam',
+      overview: 'The Vijayanagara Empire was founded in 1336 CE by brothers Harihara I and Bukka I (Sangama dynasty) with its capital at Vijayanagara (Hampi) on the banks of the Tungabhadra river.',
+      tables: [
+        {
+          title: 'Four Dynasties of Vijayanagara (In Exact Order)',
+          headers: ['Order', 'Dynasty', 'Approx. Period', 'Key Rulers'],
+          rows: [
+            ['1', 'Sangama', '1336–1485 CE', 'Harihara I, Bukka I (father of Kumara Kampana), Deva Raya I, Deva Raya II'],
+            ['2', 'Saluva', '1485–1505 CE', 'Saluva Narasimha'],
+            ['3', 'Tuluva', '1503/1505–1570 CE', 'Krishnadevaraya (1509–1529 CE, greatest emperor), Achyuta Deva Raya, Sadasiva Raya'],
+            ['4', 'Aravidu', 'From c. 1570 CE', 'Continued Vijayanagara legacy after Battle of Talikota (1565 CE)'],
+          ],
+        },
+      ],
+      callouts: [
+        {
+          type: 'memory',
+          title: 'Kumara Kampana & Madhura Vijayam (High-Yield PYQ)',
+          items: [
+            'Conqueror of Madurai (1371 CE): Kumara Kampana (son of Bukka I).',
+            'Author of Madhura Vijayam (Veera Kamparaya Charitam): Gangadevi (wife of Kumara Kampana).',
+            'Battle of Talikota (1565 CE): Severely weakened Vijayanagara imperial power, though Aravidu dynasty continued.',
+          ],
+        },
+      ],
+    },
+    {
+      id: 'm4-l3',
+      number: 'Lesson 3',
+      title: 'Madurai Nayaks — Viswanatha, Thirumalai & Rani Mangammal',
+      subtitle: 'Palaiyam (Poligar) system, Thirumalai Nayak Mahal, and public works (1529–1736 CE)',
+      overview: 'Vijayanagara appointed Nayak governors at Madurai, Thanjavur, and Gingee (Senji). In Madurai, Viswanatha Nayak (c. 1529–1564 CE) founded the Madurai Nayak kingdom and, together with his able minister Ariyanatha Mudali, organised the Palaiyam (Poligar) administrative-military system.',
+      tables: [
+        {
+          title: 'Important Madurai Nayak Rulers & Contributions',
+          headers: ['Ruler', 'Approx. Period', 'Key Achievements'],
+          rows: [
+            ['Viswanatha Nayak', 'c. 1529–1564 CE', 'Founder of Madurai Nayak rule; organised Palaiyam system with Ariyanatha Mudali'],
+            ['Thirumalai Nayak', '1623–1659 CE', 'Constructed Thirumalai Nayak Mahal, Pudhu Mandapam, and major Meenakshi Amman Temple expansions'],
+            ['Chokkanatha Nayak', '1659–1682 CE', 'Later Madurai Nayak ruler'],
+            ['Rani Mangammal', 'Regent, 1689–1704 CE', 'Famous for road building, rest houses (chattrams), water facilities, and able administration'],
+            ['Rani Meenakshi', '1732–1736 CE', 'Last ruler of the Madurai Nayak line (ended 1736 CE)'],
+          ],
+        },
+      ],
+      callouts: [
+        {
+          type: 'distinction',
+          title: 'Amara-Nayaka vs Palaiyam System',
+          items: [
+            'Vijayanagara Amara-Nayaka system (military commanders assigned territory) and the later Tamil Palaiyam / Palaiyakkarar (Poligar) system are historically related, but were distinct institutional evolutions.',
+          ],
+        },
+      ],
+    },
+    {
+      id: 'm4-l4',
+      number: 'Lesson 4',
+      title: 'Master Chronology of Module 4 (1216–1736 CE)',
+      subtitle: 'Essential year-by-year anchor table for chronological MCQs',
+      keyDates: [
+        { year: '1251 CE', title: 'Jatavarman Sundara Pandya I', detail: 'Peak of Later Pandya Empire' },
+        { year: '1311 CE', title: 'Malik Kafur\'s Invasion', detail: 'Alauddin Khalji\'s southern campaign' },
+        { year: '1335 CE', title: 'Madurai Sultanate', detail: 'Jalaluddin Ahsan Shah (c. 1335–1378)' },
+        { year: '1336 CE', title: 'Vijayanagara Founded', detail: 'Harihara I & Bukka I (Sangama)' },
+        { year: '1371 CE', title: 'Madurai Conquered', detail: 'Kumara Kampana (Madhura Vijayam)' },
+        { year: '1509 CE', title: 'Krishnadevaraya', detail: 'Greatest Tuluva Emperor (1509–1529)' },
+        { year: '1529 CE', title: 'Viswanatha Nayak', detail: 'Madurai Nayak rule begins' },
+        { year: '1565 CE', title: 'Battle of Talikota', detail: 'Vijayanagara central decline' },
+        { year: '1623–1659', title: 'Thirumalai Nayak', detail: 'Thirumalai Nayak Mahal & architecture' },
+        { year: '1736 CE', title: 'End of Madurai Nayaks', detail: 'End of Rani Meenakshi\'s reign' },
+      ],
+    },
+  ],
+  finalRevisionPairs: [
+    { question: 'Greatest Later Pandya Ruler', answer: 'Jatavarman Sundara Pandya I (1251–1268 CE; Srirangam donations)' },
+    { question: 'Malik Kafur\'s Raid (1311 CE)', answer: 'General of Delhi Sultan Alauddin Khalji' },
+    { question: 'Ulugh Khan Campaign', answer: '1323 CE (brought Madurai under Delhi Sultanate)' },
+    { question: 'Madurai Sultanate Founder & Period', answer: 'Jalaluddin Ahsan Shah (c. 1335–1378 CE)' },
+    { question: 'Vijayanagara Empire Foundation', answer: '1336 CE — Harihara I & Bukka I (Hampi, Tungabhadra)' },
+    { question: 'Four Vijayanagara Dynasties', answer: 'Sangama → Saluva → Tuluva → Aravidu' },
+    { question: 'Conqueror of Madurai (1371 CE)', answer: 'Kumara Kampana (son of Bukka I)' },
+    { question: 'Author of Madhura Vijayam', answer: 'Gangadevi (wife of Kumara Kampana)' },
+    { question: 'Madurai Nayak Founder & Palaiyam System', answer: 'Viswanatha Nayak (1529 CE) & Ariyanatha Mudali' },
+    { question: 'Thirumalai Nayak & Rani Mangammal', answer: 'Mahal (1623–1659) & Roads/Public Works (1689–1704)' },
+  ],
+  checklist: [
+    'I can distinguish Malik Kafur (1311), Ulugh Khan (1323), and Jalaluddin Ahsan Shah (1335).',
+    'I can list the 4 Vijayanagara dynasties in exact order: Sangama, Saluva, Tuluva, Aravidu.',
+    'I know Kumara Kampana (1371 CE) and Gangadevi\'s Madhura Vijayam.',
+    'I know Viswanatha Nayak, Ariyanatha Mudali (Palaiyam system), Thirumalai Nayak, Rani Mangammal, and Rani Meenakshi (1736).',
+  ],
+  references: [
+    { label: 'INFLIBNET – The Vijayanagara Empire', url: 'https://ebooks.inflibnet.ac.in/icp01/chapter/the-vijayanagara-empire/', note: 'Foundation, four dynasties & administration' },
+    { label: 'Bharathidasan University – History of Tamil Nadu', url: 'https://www.bdu.ac.in/cde/REVISEDSLM/UG/BA%20History/History%20of%20Tamil%20Nadu%20upto%201336%20AD_CRC.pdf', note: 'Later Pandyas & Madurai Sultanate' },
+    { label: 'IGNCA – Madurai Through the Ages', url: 'https://ignca.gov.in/Asi_data/65812.pdf', note: 'Nayak administration & architecture' },
+  ],
+  mcqs: [
+    { id: 1, level: 'Beginner', question: 'Who is regarded as the most powerful ruler of the Later Pandya dynasty (1251–1268 CE)?', options: [{ key: 'A', text: 'Kadungon' }, { key: 'B', text: 'Jatavarman Sundara Pandya I' }, { key: 'C', text: 'Maravarman Kulasekara I' }, { key: 'D', text: 'Arikesari Maravarman' }], correctAnswer: 'B', explanation: 'Jatavarman Sundara Pandya I (1251–1268 CE) expanded Later Pandya power and lavishly patronized Srirangam.' },
+    { id: 2, level: 'Beginner', question: 'In which year did Malik Kafur lead a southern campaign into the Pandya kingdom?', options: [{ key: 'A', text: '1279 CE' }, { key: 'B', text: '1311 CE' }, { key: 'C', text: '1323 CE' }, { key: 'D', text: '1336 CE' }], correctAnswer: 'B', explanation: 'Malik Kafur invaded the Pandya country in 1311 CE.' },
+    { id: 3, level: 'Beginner', question: 'Malik Kafur was the military commander of which Delhi Sultan?', options: [{ key: 'A', text: 'Qutb-ud-din Aibak' }, { key: 'B', text: 'Alauddin Khalji' }, { key: 'C', text: 'Muhammad bin Tughlaq' }, { key: 'D', text: 'Firoz Shah Tughlaq' }], correctAnswer: 'B', explanation: 'Malik Kafur served as general under Delhi Sultan Alauddin Khalji.' },
+    { id: 4, level: 'Beginner', question: 'Who founded the independent Madurai Sultanate around 1335 CE?', options: [{ key: 'A', text: 'Malik Kafur' }, { key: 'B', text: 'Ulugh Khan' }, { key: 'C', text: 'Jalaluddin Ahsan Shah' }, { key: 'D', text: 'Ala-ud-Din Sikandar Shah' }], correctAnswer: 'C', explanation: 'Jalaluddin Ahsan Shah declared independence from Delhi to establish the Madurai Sultanate (c. 1335–1378 CE).' },
+    { id: 5, level: 'Beginner', question: 'In which year was the Vijayanagara Empire founded by Harihara I and Bukka I?', options: [{ key: 'A', text: '1311 CE' }, { key: 'B', text: '1323 CE' }, { key: 'C', text: '1336 CE' }, { key: 'D', text: '1371 CE' }], correctAnswer: 'C', explanation: 'Harihara I and Bukka I founded the Vijayanagara Empire in 1336 CE on the Tungabhadra river.' },
+    { id: 6, level: 'Beginner', question: 'Who conquered Madurai for the Vijayanagara Empire in 1371 CE?', options: [{ key: 'A', text: 'Harihara I' }, { key: 'B', text: 'Kumara Kampana' }, { key: 'C', text: 'Krishnadevaraya' }, { key: 'D', text: 'Viswanatha Nayak' }], correctAnswer: 'B', explanation: 'Kumara Kampana, son of Bukka I, defeated the Madurai Sultanate forces in 1371 CE.' },
+    { id: 7, level: 'Beginner', question: 'Who authored the Sanskrit work Madhura Vijayam describing Kumara Kampana\'s conquest of Madurai?', options: [{ key: 'A', text: 'Avvaiyar' }, { key: 'B', text: 'Gangadevi' }, { key: 'C', text: 'Rani Mangammal' }, { key: 'D', text: 'Sekkizhar' }], correctAnswer: 'B', explanation: 'Gangadevi, wife of Kumara Kampana, composed Madhura Vijayam (Veera Kamparaya Charitam).' },
+    { id: 8, level: 'Beginner', question: 'Who founded the Madurai Nayak dynasty around 1529 CE?', options: [{ key: 'A', text: 'Thirumalai Nayak' }, { key: 'B', text: 'Viswanatha Nayak' }, { key: 'C', text: 'Chokkanatha Nayak' }, { key: 'D', text: 'Krishnappa Nayak' }], correctAnswer: 'B', explanation: 'Viswanatha Nayak established Madurai Nayak authority around 1529 CE.' },
+    { id: 9, level: 'Beginner', question: 'Who constructed the famous Thirumalai Nayak Mahal in Madurai?', options: [{ key: 'A', text: 'Viswanatha Nayak' }, { key: 'B', text: 'Thirumalai Nayak' }, { key: 'C', text: 'Rani Mangammal' }, { key: 'D', text: 'Krishnadevaraya' }], correctAnswer: 'B', explanation: 'Thirumalai Nayak (1623–1659 CE) built the iconic Thirumalai Nayak Mahal in Madurai.' },
+    { id: 10, level: 'Beginner', question: 'Which Madurai Nayak regent (1689–1704 CE) is celebrated for building roads, rest houses, and public works?', options: [{ key: 'A', text: 'Rani Meenakshi' }, { key: 'B', text: 'Rani Mangammal' }, { key: 'C', text: 'Velu Nachiyar' }, { key: 'D', text: 'Gangadevi' }], correctAnswer: 'B', explanation: 'Rani Mangammal is renowned for road infrastructure, chattrams, and water works.' },
+    { id: 11, level: 'Intermediate', question: 'Which foreign traveller left a vivid contemporary account of the Madurai Sultanate?', options: [{ key: 'A', text: 'Marco Polo' }, { key: 'B', text: 'Ibn Battuta' }, { key: 'C', text: 'Megasthenes' }, { key: 'D', text: 'Hiuen Tsang' }], correctAnswer: 'B', explanation: 'Moroccan traveller Ibn Battuta visited South India and documented conditions under the Madurai Sultanate.' },
+    { id: 12, level: 'Intermediate', question: 'Which officer assisted Viswanatha Nayak in organizing the Palaiyam (Poligar) system in Madurai?', options: [{ key: 'A', text: 'Udayachandra' }, { key: 'B', text: 'Ariyanatha Mudali' }, { key: 'C', text: 'Karunakara Tondaiman' }, { key: 'D', text: 'Ekoji' }], correctAnswer: 'B', explanation: 'Ariyanatha Mudali (Dalavay / Pradhani) is closely associated with organizing the Palaiyam system.' },
+    { id: 13, level: 'Intermediate', question: 'Krishnadevaraya (1509–1529 CE) belonged to which dynasty of the Vijayanagara Empire?', options: [{ key: 'A', text: 'Sangama' }, { key: 'B', text: 'Saluva' }, { key: 'C', text: 'Tuluva' }, { key: 'D', text: 'Aravidu' }], correctAnswer: 'C', explanation: 'Krishnadevaraya was the greatest emperor of the Tuluva dynasty.' },
+    { id: 14, level: 'Intermediate', question: 'In which year was the Battle of Talikota fought, severely weakening Vijayanagara\'s imperial power?', options: [{ key: 'A', text: '1509 CE' }, { key: 'B', text: '1529 CE' }, { key: 'C', text: '1565 CE' }, { key: 'D', text: '1623 CE' }], correctAnswer: 'C', explanation: 'The Battle of Talikota occurred in 1565 CE; the Aravidu dynasty continued Vijayanagara rule afterward.' },
+    { id: 15, level: 'Intermediate', question: 'Who was the last ruler of the Madurai Nayak dynasty (ending in 1736 CE)?', options: [{ key: 'A', text: 'Rani Mangammal' }, { key: 'B', text: 'Rani Meenakshi' }, { key: 'C', text: 'Chokkanatha Nayak' }, { key: 'D', text: 'Muthu Veerappa Nayak' }], correctAnswer: 'B', explanation: 'Rani Meenakshi (1732–1736 CE) was the last ruler of the Madurai Nayak line.' },
+    { id: 16, level: 'Intermediate', question: 'Which campaign in 1323 CE directly brought Madurai under Delhi Sultanate control?', options: [{ key: 'A', text: 'Malik Kafur\'s raid' }, { key: 'B', text: 'Ulugh Khan\'s campaign' }, { key: 'C', text: 'Kumara Kampana\'s expedition' }, { key: 'D', text: 'Ekoji\'s invasion' }], correctAnswer: 'B', explanation: 'Ulugh Khan\'s 1323 CE campaign brought Madurai under Delhi control, distinct from Malik Kafur\'s 1311 raid.' },
+    { id: 17, level: 'Advanced', question: 'Arrange the four dynasties of the Vijayanagara Empire in exact chronological order:', options: [{ key: 'A', text: 'Sangama → Tuluva → Saluva → Aravidu' }, { key: 'B', text: 'Sangama → Saluva → Tuluva → Aravidu' }, { key: 'C', text: 'Saluva → Sangama → Tuluva → Aravidu' }, { key: 'D', text: 'Sangama → Saluva → Aravidu → Tuluva' }], correctAnswer: 'B', explanation: 'The exact sequence is Sangama (1336–1485) → Saluva (1485–1505) → Tuluva (1505–1570) → Aravidu (from c. 1570).' },
+    { id: 18, level: 'Advanced', question: 'Which of the following were the three major Nayak kingdoms that emerged in Tamil Nadu under Vijayanagara?', options: [{ key: 'A', text: 'Madurai, Thanjavur, and Gingee (Senji)' }, { key: 'B', text: 'Kanchipuram, Vellore, and Salem' }, { key: 'C', text: 'Coimbatore, Erode, and Karur' }, { key: 'D', text: 'Madurai, Korkai, and Puhar' }], correctAnswer: 'A', explanation: 'Madurai, Thanjavur, and Gingee (Senji) were the three principal Nayak centres in Tamil Nadu.' },
+    { id: 19, level: 'Advanced', question: 'Arrange the following historical events in chronological order:\n1. Foundation of Vijayanagara Empire\n2. Malik Kafur\'s invasion\n3. Battle of Talikota\n4. Kumara Kampana\'s conquest of Madurai', options: [{ key: 'A', text: '2 → 1 → 4 → 3' }, { key: 'B', text: '1 → 2 → 4 → 3' }, { key: 'C', text: '2 → 4 → 1 → 3' }, { key: 'D', text: '2 → 1 → 3 → 4' }], correctAnswer: 'A', explanation: 'Malik Kafur (1311) → Vijayanagara founded (1336) → Kumara Kampana conquers Madurai (1371) → Battle of Talikota (1565).' },
+    { id: 20, level: 'Advanced', question: 'Who was the father of Kumara Kampana, the Vijayanagara prince who conquered Madurai?', options: [{ key: 'A', text: 'Harihara I' }, { key: 'B', text: 'Bukka I' }, { key: 'C', text: 'Deva Raya II' }, { key: 'D', text: 'Saluva Narasimha' }], correctAnswer: 'B', explanation: 'Kumara Kampana was the son of Bukka I (1356–1377 CE), co-founder of the Vijayanagara Empire.' },
+  ],
+};
