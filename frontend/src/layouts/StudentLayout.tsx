@@ -205,10 +205,15 @@ export const StudentLayout: React.FC = () => {
               <div className="pt-2 border-t border-slate-100">
                 <Link
                   to="/admin"
-                  className="flex items-center gap-2.5 px-3 py-2 rounded-lg text-xs font-semibold text-slate-700 hover:bg-slate-100 transition"
+                  className="flex items-center justify-between px-3 py-2.5 rounded-xl text-xs font-bold text-amber-900 bg-amber-50 hover:bg-amber-100 border border-amber-200 transition shadow-2xs"
                 >
-                  <Shield className="w-4 h-4 text-slate-500" />
-                  <span>{language === 'ta' ? 'நிர்வாகி தளம்' : 'Admin Portal'}</span>
+                  <div className="flex items-center gap-2.5">
+                    <Shield className="w-4 h-4 text-amber-600" />
+                    <span>{language === 'ta' ? 'நிர்வாக போர்ட்டல்' : 'Admin Portal'}</span>
+                  </div>
+                  <span className="text-[9px] bg-amber-500 text-slate-950 px-1.5 py-0.5 rounded font-black uppercase">
+                    CMS
+                  </span>
                 </Link>
               </div>
             )}

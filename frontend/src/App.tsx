@@ -101,6 +101,7 @@ export function App() {
                   <Route path="/mock-tests" element={<MockTestsPage />} />
                   <Route path="/pyq" element={<PYQPage />} />
                   <Route path="/current-affairs" element={<CurrentAffairsPage />} />
+                  <Route path="/ai-tutor" element={<AITutorPage />} />
                   <Route path="/chronology" element={<HistoricalChronologyPage />} />
                   <Route path="/aptitude" element={<AptitudeMasterPage />} />
                   <Route path="/grammar" element={<EnglishGrammarPage />} />
@@ -133,7 +134,6 @@ export function App() {
                   <Route path="/wrong-answers" element={<WrongAnswerNotebookPage />} />
                   <Route path="/learn/:chapterId" element={<ChapterLearningPage />} />
                   <Route path="/leaderboard" element={<LeaderboardPage />} />
-                  <Route path="/ai-tutor" element={<AITutorPage />} />
                   <Route path="/analytics" element={<AnalyticsPage />} />
                   <Route path="/study-planner" element={<StudyPlannerPage />} />
                   <Route path="/profile" element={<ProfilePage />} />
