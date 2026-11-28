@@ -66,7 +66,9 @@ export const StudentLayout: React.FC = () => {
       titleTa: 'முதன்மை',
       items: [
         { path: '/dashboard', icon: LayoutDashboard, labelEn: 'Dashboard', labelTa: 'முகப்பு பலகை', tone: 'indigo' },
+        { path: '/ai-tutor', icon: Bot, labelEn: 'AI Study Tutor', labelTa: 'AI ஆசிரியர்', tone: 'teal' },
         { path: '/syllabus', icon: BookOpen, labelEn: 'Syllabus & Units', labelTa: 'பாடத்திட்டம்', tone: 'violet' },
+        { path: '/analytics', icon: LineChart, labelEn: 'Analytics', labelTa: 'செயல்திறன்', tone: 'indigo' },
       ],
     },
     {
@@ -98,9 +100,7 @@ export const StudentLayout: React.FC = () => {
       items: [
         { path: '/materials', icon: FileText, labelEn: 'Study Materials', labelTa: 'பாடக் குறிப்புகள்', tone: 'sky' },
         { path: '/current-affairs', icon: Newspaper, labelEn: 'Current Affairs', labelTa: 'நடப்பு நிகழ்வுகள்', tone: 'blue' },
-        { path: '/ai-tutor', icon: Bot, labelEn: 'AI Study Tutor', labelTa: 'AI ஆசிரியர்', tone: 'teal' },
         { path: '/study-planner', icon: Calendar, labelEn: 'Study Planner', labelTa: 'படிப்புத் திட்டம்', tone: 'lime' },
-        { path: '/analytics', icon: LineChart, labelEn: 'Performance Analytics', labelTa: 'செயல்திறன்', tone: 'indigo' },
       ],
     },
   ];

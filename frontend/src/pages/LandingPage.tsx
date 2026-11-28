@@ -4,7 +4,7 @@ import {
   GraduationCap, Target, BookOpen, Clock, CheckCircle2,
   FileCheck2, Award, ArrowRight, ShieldCheck, Zap, ChevronRight,
   TrendingUp, Users, HelpCircle, Layers, Calculator, Calendar,
-  Check, ArrowUpRight, Bot, Sparkles, Brain, Newspaper, BarChart3, Shield
+  Check, ArrowUpRight
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { useAuth } from '../context/AuthContext';
@@ -221,16 +221,8 @@ export const LandingPage: React.FC = () => {
                 <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
               </Link>
               <Link
-                to="/ai-tutor"
-                className="btn-press w-full sm:w-auto px-6 py-3.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-900 border border-teal-300 shadow-subtle flex items-center justify-center gap-2 font-bold text-sm transition"
-              >
-                <Sparkles className="w-4 h-4 text-teal-600 animate-pulse" />
-                <span>{language === 'ta' ? 'AI ஆசிரியரிடம் கேளுங்கள்' : 'Ask AI Tutor (24/7)'}</span>
-                <span className="text-[10px] uppercase px-1.5 py-0.5 rounded-full bg-teal-600 text-white font-extrabold tracking-wider">NEW</span>
-              </Link>
-              <Link
                 to="/mock-tests"
-                className="btn-press w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white hover:bg-rose-50 text-slate-800 hover:text-rose-700 text-sm font-semibold border border-slate-200 hover:border-rose-200 shadow-subtle flex items-center justify-center gap-2"
+                className="btn-press w-full sm:w-auto px-7 py-3.5 rounded-xl bg-white hover:bg-rose-50 text-slate-800 hover:text-rose-700 text-sm font-semibold border border-slate-200 hover:border-rose-200 shadow-subtle flex items-center justify-center gap-2"
               >
                 <Target className="w-4 h-4 text-rose-500" />
                 <span>{language === 'ta' ? 'மாதிரித் தேர்வுகள்' : 'Explore CBT Mock Tests'}</span>
@@ -254,73 +246,6 @@ export const LandingPage: React.FC = () => {
               <div className="card-lift rounded-2xl bg-white/80 backdrop-blur border border-amber-100 p-4 shadow-subtle">
                 <div className="text-2xl font-black text-amber-600">6th–12th</div>
                 <div className="text-xs text-slate-500 font-medium mt-0.5">Samacheer Kalvi Coverage</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 1.5 NEW: AI & PLATFORM INTELLIGENCE SPOTLIGHT */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8">
-        <div className="rounded-3xl bg-gradient-to-r from-teal-900 via-indigo-950 to-slate-900 text-white p-6 sm:p-10 shadow-elevated border border-teal-500/30 relative overflow-hidden">
-          <div className="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-teal-500/20 blur-3xl" />
-          <div className="absolute right-1/3 -bottom-16 w-64 h-64 rounded-full bg-indigo-500/20 blur-3xl" />
-
-          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-7 space-y-4">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/20 border border-teal-400/40 text-teal-300 text-xs font-bold uppercase tracking-wider">
-                <Sparkles className="w-3.5 h-3.5 text-teal-400" />
-                <span>AI-Powered Study Intelligence (Active in Platform)</span>
-              </div>
-              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
-                {language === 'ta'
-                  ? 'உங்கள் தனிப்பட்ட 24/7 TNPSC AI ஆசிரியர் & திறன் வழிகாட்டி'
-                  : 'Personalized 24/7 TNPSC AI Tutor & Smart Guidance'}
-              </h2>
-              <p className="text-sm text-slate-300 leading-relaxed max-w-2xl">
-                {language === 'ta'
-                  ? 'சமச்சீர் கல்வி நூல்கள், பொதுத்தமிழ் இலக்கணம், திருக்குறள் மற்றும் முந்தைய ஆண்டு வினாத்தாள்களை அடிப்படையாகக் கொண்டு உடனடியாக சந்தேகம் தீர்க்கும் RAG AI ஆசிரியர். தவறுகளைப் பகுப்பாய்வு செய்து உங்களை 100% தயார்படுத்துகிறது.'
-                  : 'Multi-source RAG engine trained on Samacheer Kalvi textbooks, Tamil Grammar, Thirukkural, and verified PYQs. Explains tricky concepts in simple Tamil/English and identifies your weak zones.'}
-              </p>
-              <div className="flex flex-wrap gap-3 pt-2">
-                <Link
-                  to="/ai-tutor"
-                  className="px-5 py-2.5 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-extrabold text-xs flex items-center gap-2 shadow-glow-teal transition"
-                >
-                  <Bot className="w-4 h-4" />
-                  <span>{language === 'ta' ? 'AI ஆசிரியரை இப்போது முயற்சிக்கவும்' : 'Try AI Tutor Free'}</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
-                <Link
-                  to="/current-affairs"
-                  className="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-xs flex items-center gap-2 transition"
-                >
-                  <Newspaper className="w-4 h-4 text-sky-400" />
-                  <span>{language === 'ta' ? 'நடப்பு நிகழ்வுகள் தேர்வு மையம்' : 'Current Affairs Portal'}</span>
-                </Link>
-              </div>
-            </div>
-
-            <div className="lg:col-span-5 grid grid-cols-2 gap-3 text-left">
-              <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur">
-                <Brain className="w-5 h-5 text-teal-400 mb-2" />
-                <div className="text-xs font-bold text-white">Multi-Source RAG</div>
-                <div className="text-[11px] text-slate-400 mt-1">Grounded in verified syllabus, no hallucinations</div>
-              </div>
-              <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur">
-                <BarChart3 className="w-5 h-5 text-indigo-400 mb-2" />
-                <div className="text-xs font-bold text-white">Exam Readiness Index</div>
-                <div className="text-[11px] text-slate-400 mt-1">4-Pillar predictive mastery scoring</div>
-              </div>
-              <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur">
-                <Target className="w-5 h-5 text-rose-400 mb-2" />
-                <div className="text-xs font-bold text-white">Wrong Answer Notebook</div>
-                <div className="text-[11px] text-slate-400 mt-1">AI diagnosis for repeat mistake elimination</div>
-              </div>
-              <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur">
-                <Shield className="w-5 h-5 text-amber-400 mb-2" />
-                <div className="text-xs font-bold text-white">Faculty CMS Portal</div>
-                <div className="text-[11px] text-slate-400 mt-1">Admin review & syllabus curriculum curation</div>
               </div>
             </div>
           </div>
@@ -694,39 +619,6 @@ export const LandingPage: React.FC = () => {
               </div>
             );
           })}
-        </div>
-      </section>
-
-      {/* 5.5 FACULTY & ADMIN MANAGEMENT PORTAL */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="rounded-2xl bg-slate-900 text-white p-6 sm:p-8 border border-slate-800 shadow-md flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="space-y-2 max-w-2xl">
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold">
-              <Shield className="w-3.5 h-3.5" />
-              <span>Faculty & Administrative Command Center</span>
-            </div>
-            <h3 className="text-xl sm:text-2xl font-bold text-white">
-              {language === 'ta' ? 'நிர்வாக மற்றும் ஆசிரியர் போர்ட்டல்' : 'Institutional Content & Exam Administration'}
-            </h3>
-            <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-              {language === 'ta'
-                ? 'வினாக்களை மதிப்பாய்வு செய்து அனுமதித்தல், மாதிரித் தேர்வுகளை உருவாக்குதல், பாடத்திட்டத்தை நிர்வகித்தல் மற்றும் மாணவர் முன்னேற்றத்தை மேற்பார்வையிட பிரத்யேக நிர்வாக போர்ட்டல்.'
-                : 'Dedicated workspace for syllabus curators and faculty to review submitted MCQs, publish curriculum chapters, create full 200Q mock exams, and monitor platform analytics.'}
-            </p>
-            <div className="text-[11px] text-slate-500 pt-1">
-              Test Admin Login: <span className="text-amber-400 font-mono font-bold">admin@tnpscacademy.in</span> / <span className="text-amber-400 font-mono font-bold">Admin@123</span>
-            </div>
-          </div>
-          <div className="shrink-0 flex flex-col sm:flex-row gap-3 w-full md:w-auto">
-            <Link
-              to="/login?role=admin"
-              className="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs flex items-center justify-center gap-2 shadow-glow-amber transition"
-            >
-              <Shield className="w-4 h-4" />
-              <span>{language === 'ta' ? 'நிர்வாக உள்நுழைவு' : 'Open Admin Portal'}</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
-          </div>
         </div>
       </section>
 
