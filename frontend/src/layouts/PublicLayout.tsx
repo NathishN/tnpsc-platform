@@ -1,13 +1,12 @@
 import React, { useEffect, useState } from 'react';
 import { Outlet, Link, NavLink, useNavigate, useLocation } from 'react-router-dom';
-import { GraduationCap, Globe, Menu, X, ArrowRight, ShieldCheck } from 'lucide-react';
+import { Landmark, Globe, ArrowRight, ShieldCheck } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { useAuth } from '../context/AuthContext';
 
 export const PublicLayout: React.FC = () => {
   const { language, toggleLanguage, t } = useLanguage();
   const { user, logout } = useAuth();
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const navigate = useNavigate();
   const location = useLocation();
@@ -19,34 +18,29 @@ export const PublicLayout: React.FC = () => {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  useEffect(() => {
-    setMobileMenuOpen(false);
-  }, [location.pathname]);
-
   const isLanding = location.pathname === '/';
 
   const links = [
-    { to: '/syllabus', label: t('syllabus'), dot: 'bg-violet-500' },
-    { to: '/mock-tests', label: t('mockTests'), dot: 'bg-rose-500' },
-    { to: '/pyq', label: t('pyq'), dot: 'bg-amber-500' },
-    { to: '/aptitude', label: language === 'ta' ? 'திறனறிவு (25/25)' : 'Aptitude Hub', dot: 'bg-emerald-500' },
-    { to: '/grammar', label: language === 'ta' ? 'ஆங்கில இலக்கணம் (150M)' : 'English Grammar', dot: 'bg-indigo-600' },
-    { to: '/tamil-grammar', label: language === 'ta' ? 'தமிழ் இலக்கணம் (150M)' : 'Tamil Grammar', dot: 'bg-emerald-600' },
-    { to: '/history-geography', label: language === 'ta' ? 'பொது அறிவுக் களம்' : 'GS Hub', dot: 'bg-amber-600' },
-    { to: '/chronology', label: language === 'ta' ? 'ஆண்டுகள் மாஸ்டர்' : 'Year Master', dot: 'bg-orange-500' },
-    { to: '/materials', label: t('materials'), dot: 'bg-sky-500' },
+    { to: '/syllabus', label: t('syllabus') },
+    { to: '/mock-tests', label: t('mockTests') },
+    { to: '/pyq', label: t('pyq') },
+    { to: '/aptitude', label: language === 'ta' ? 'திறனறிவு (25/25)' : 'Aptitude Hub' },
+    { to: '/grammar', label: language === 'ta' ? 'ஆங்கில இலக்கணம் (150M)' : 'English Grammar' },
+    { to: '/tamil-grammar', label: language === 'ta' ? 'தமிழ் இலக்கணம் (150M)' : 'Tamil Grammar' },
+    { to: '/history-geography', label: language === 'ta' ? 'பொது அறிவுக் களம்' : 'GS Hub' },
+    { to: '/chronology', label: language === 'ta' ? 'ஆண்டுகள் மாஸ்டர்' : 'Year Master' },
+    { to: '/materials', label: t('materials') },
   ];
 
   const Brand = ({ small = false }: { small?: boolean }) => (
-    <Link to="/" className="group flex items-center gap-2.5">
+    <Link to="/" className="flex items-center gap-2.5">
       <div
-        className={`relative ${small ? 'w-8 h-8' : 'w-9 h-9'} rounded-xl bg-gradient-to-br from-indigo-600 via-violet-600 to-teal-500 text-white flex items-center justify-center shadow-glow-indigo transition-transform duration-300 group-hover:rotate-[-8deg] group-hover:scale-105`}
+        className={`${small ? 'w-7 h-7' : 'w-8 h-8'} rounded-lg bg-slate-900 text-white flex items-center justify-center shrink-0`}
       >
-        <GraduationCap className={small ? 'w-4 h-4' : 'w-5 h-5'} />
-        <span className="absolute -top-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-amber-400 ring-2 ring-white" />
+        <Landmark className={small ? 'w-4 h-4' : 'w-4 h-4'} strokeWidth={1.75} />
       </div>
-      <span className={`${small ? 'text-sm' : 'text-base'} font-extrabold text-slate-900 tracking-tight`}>
-        TNPSC<span className="font-medium text-indigo-600 ml-0.5">Academy</span>
+      <span className={`${small ? 'text-sm' : 'text-base'} font-bold text-slate-900 tracking-tight`}>
+        TNPSC <span className="font-semibold text-indigo-700">Academy</span>
       </span>
     </Link>
   );
@@ -70,12 +64,11 @@ export const PublicLayout: React.FC = () => {
                   key={l.to}
                   to={l.to}
                   className={({ isActive }) =>
-                    `group flex items-center gap-1.5 px-3 py-1.5 rounded-lg transition-colors duration-200 ${
+                    `px-3 py-1.5 rounded-lg transition-colors duration-150 ${
                       isActive ? 'bg-slate-100 text-slate-900' : 'hover:bg-slate-100/70 hover:text-slate-900'
                     }`
                   }
                 >
-                  <span className={`w-1.5 h-1.5 rounded-full ${l.dot} transition-transform duration-300 group-hover:scale-150`} />
                   {l.label}
                 </NavLink>
               ))}

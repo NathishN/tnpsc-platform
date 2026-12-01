@@ -16,15 +16,6 @@ const TRACK_TONES = [
   { bar: 'from-emerald-400 to-teal-500', badge: 'text-emerald-800 bg-emerald-50 border-emerald-200/70', link: 'text-emerald-700', hover: 'hover:shadow-glow-teal hover:border-emerald-200' },
 ];
 
-const PILLAR_TONES = [
-  'from-rose-500 to-orange-500',
-  'from-sky-500 to-indigo-500',
-  'from-emerald-500 to-teal-500',
-  'from-orange-400 to-amber-500',
-  'from-violet-500 to-fuchsia-500',
-  'from-teal-500 to-cyan-500',
-];
-
 export const LandingPage: React.FC = () => {
   const { language } = useLanguage();
   const { user } = useAuth();
@@ -555,10 +546,10 @@ export const LandingPage: React.FC = () => {
             return (
               <Reveal key={idx} delay={(idx % 3) * 100}>
               <div
-                className="group card-lift h-full bg-white rounded-2xl p-6 border border-slate-200/80 shadow-xs space-y-3 hover:border-indigo-100"
+                className="group h-full bg-white rounded-xl p-6 border border-slate-200 hover:border-slate-300 shadow-2xs hover:shadow-sm transition-all space-y-3"
               >
-                <div className={`icon-pop w-11 h-11 rounded-xl bg-gradient-to-br ${PILLAR_TONES[idx % PILLAR_TONES.length]} text-white flex items-center justify-center shadow-md`}>
-                  <Icon className="w-5 h-5" />
+                <div className="w-10 h-10 rounded-lg bg-slate-100 border border-slate-200 text-slate-800 group-hover:bg-slate-900 group-hover:text-white group-hover:border-slate-900 transition-colors flex items-center justify-center">
+                  <Icon className="w-5 h-5" strokeWidth={1.75} />
                 </div>
                 <h3 className="text-base font-bold text-slate-900">
                   {language === 'ta' ? p.titleTa : p.titleEn}

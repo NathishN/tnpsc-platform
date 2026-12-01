@@ -385,15 +385,6 @@ export interface RecommendationItem {
 
 export type RevisionDashboard = RevisionDashboardData;
 
-export interface StudyPlan {
-  id: string;
-  target_exam: string;
-  target_date?: string;
-  daily_hours: number;
-  schedule: Record<string, any>;
-  is_active: boolean;
-}
-
 export interface AdvancedAnalyticsData {
   readiness_score: number;
   readiness_band: string;

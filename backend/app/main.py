@@ -12,7 +12,7 @@ from app.core.config import settings
 from app.core.database import engine, Base, SessionLocal
 from app.api import (
     auth, syllabus, materials, questions, mock_tests, pyq,
-    current_affairs, analytics, planner, ai, admin, content, wrong_answers, lms,
+    current_affairs, analytics, ai, admin, content, wrong_answers, lms,
     revision, gamification, notes, chronology, aptitude, grammar, tamil_grammar, thirukkural
 )
 
@@ -150,7 +150,6 @@ app.include_router(mock_tests.router, prefix=f"{api_v1_prefix}/mock-tests", tags
 app.include_router(pyq.router, prefix=f"{api_v1_prefix}/pyq", tags=["Previous Year Questions"])
 app.include_router(current_affairs.router, prefix=f"{api_v1_prefix}/current-affairs", tags=["Current Affairs"])
 app.include_router(analytics.router, prefix=f"{api_v1_prefix}/analytics", tags=["Student Analytics"])
-app.include_router(planner.router, prefix=f"{api_v1_prefix}/planner", tags=["Smart Study Planner"])
 app.include_router(ai.router, prefix=f"{api_v1_prefix}/ai", tags=["AI Tutor & Question Generator"])
 app.include_router(revision.router, prefix=f"{api_v1_prefix}/revision", tags=["Spaced-Repetition Revision"])
 app.include_router(gamification.router, prefix=f"{api_v1_prefix}/gamification", tags=["Gamification & Badges"])
@@ -174,7 +173,6 @@ app.include_router(mock_tests.router, prefix="/api/mock-tests", tags=["Mock-Lega
 app.include_router(pyq.router, prefix="/api/pyq", tags=["PYQ-Legacy"])
 app.include_router(current_affairs.router, prefix="/api/current-affairs", tags=["CA-Legacy"])
 app.include_router(analytics.router, prefix="/api/analytics", tags=["Analytics-Legacy"])
-app.include_router(planner.router, prefix="/api/planner", tags=["Planner-Legacy"])
 app.include_router(ai.router, prefix="/api/ai", tags=["AI-Legacy"])
 app.include_router(revision.router, prefix="/api/revision", tags=["Revision-Legacy"])
 app.include_router(gamification.router, prefix="/api/gamification", tags=["Gamification-Legacy"])

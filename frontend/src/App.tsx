@@ -26,7 +26,6 @@ const PYQPage = lazy(() => import('./pages/PYQPage').then((m) => ({ default: m.P
 const CurrentAffairsPage = lazy(() => import('./pages/CurrentAffairsPage').then((m) => ({ default: m.CurrentAffairsPage })));
 const AITutorPage = lazy(() => import('./pages/AITutorPage').then((m) => ({ default: m.AITutorPage })));
 const AnalyticsPage = lazy(() => import('./pages/AnalyticsPage').then((m) => ({ default: m.AnalyticsPage })));
-const StudyPlannerPage = lazy(() => import('./pages/StudyPlannerPage').then((m) => ({ default: m.StudyPlannerPage })));
 const ProfilePage = lazy(() => import('./pages/ProfilePage').then((m) => ({ default: m.ProfilePage })));
 const RevisionPage = lazy(() => import('./pages/RevisionPage').then((m) => ({ default: m.RevisionPage })));
 const WrongAnswerNotebookPage = lazy(() => import('./pages/WrongAnswerNotebookPage').then((m) => ({ default: m.WrongAnswerNotebookPage })));
@@ -135,7 +134,6 @@ export function App() {
                   <Route path="/learn/:chapterId" element={<ChapterLearningPage />} />
                   <Route path="/leaderboard" element={<LeaderboardPage />} />
                   <Route path="/analytics" element={<AnalyticsPage />} />
-                  <Route path="/study-planner" element={<StudyPlannerPage />} />
                   <Route path="/profile" element={<ProfilePage />} />
                 </Route>
 

@@ -4,7 +4,7 @@ from sqlalchemy.orm import Session
 from sqlalchemy import func
 from app.models.models import (
     User, UserProfile, TestAttempt, StudentResponse, Subject, Chapter,
-    StudyProgress, Question, StudyPlan, WrongAnswerEntry, RevisionSchedule
+    StudyProgress, Question, WrongAnswerEntry, RevisionSchedule
 )
 
 class AnalyticsService:
@@ -133,27 +133,7 @@ class AnalyticsService:
                 "time_spent_minutes": round(a.time_spent_seconds / 60, 1)
             })
 
-        # Today's Study Plan tasks derived from active StudyPlan if present
         today_plan = []
-        active_plan = (
-            db.query(StudyPlan)
-            .filter(StudyPlan.user_id == user_id, StudyPlan.is_active == True)
-            .order_by(StudyPlan.created_at.desc())
-            .first()
-        )
-        if active_plan and isinstance(active_plan.schedule_data, dict):
-            weekly = active_plan.schedule_data.get("weekly_schedule", [])
-            weekday_idx = today.weekday()  # 0=Mon .. 6=Sun
-            if 0 <= weekday_idx < len(weekly):
-                day_slots = weekly[weekday_idx].get("slots", [])
-                for idx, slot in enumerate(day_slots):
-                    today_plan.append({
-                        "id": f"plan_{idx}",
-                        "title": f"{slot.get('subject', '')}: {slot.get('topic', '')}",
-                        "duration": slot.get("duration", "1 hr"),
-                        "completed": bool(slot.get("completed", False)),
-                        "category": slot.get("subject", "Study"),
-                    })
 
         # Recommended topics derived strictly from real weak subjects or uncompleted chapters
         recommended_topics = []
@@ -311,13 +291,7 @@ class AnalyticsService:
 
         # 5. Syllabus Completion Projection
         remaining_chapters = max(0, len(chapters) - completed_chapters)
-        active_plan = (
-            db.query(StudyPlan)
-            .filter(StudyPlan.user_id == user_id, StudyPlan.is_active == True)
-            .order_by(StudyPlan.created_at.desc())
-            .first()
-        )
-        daily_hours = active_plan.daily_hours if active_plan else 4.0
+        daily_hours = 4.0
         # Realistic pace: ~2 hours study per chapter -> chapters_per_day = daily_hours / 2.0
         chapters_per_day = max(0.5, daily_hours / 2.0)
         estimated_days = int((remaining_chapters / chapters_per_day) + 0.99) if remaining_chapters > 0 else 0

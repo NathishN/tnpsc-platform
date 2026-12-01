@@ -1,7 +1,7 @@
 import {
   AuthResponse, User, Subject, StudyMaterial, Question, MockTest,
   StartAttemptData, ExamResult, CurrentAffairsArticle, DashboardStats,
-  StudyPlan, Examination, SyllabusUnit, RevisionDashboardData,
+  Examination, SyllabusUnit, RevisionDashboardData,
   GamificationOverview, LeaderboardEntry, StudentNote,
   AIExplainWrongAnswerResponse, CACompilation, CAMonthlyExam
 } from '../types';
@@ -461,31 +461,6 @@ class ApiClient {
 
   async getAdvancedAnalytics(): Promise<any> {
     return this.request('/analytics/advanced');
-  }
-
-  // Study Planner
-  async getStudyPlan(): Promise<StudyPlan> {
-    return this.request<StudyPlan>('/planner');
-  }
-
-  async generateStudyPlan(data: any): Promise<StudyPlan> {
-    return this.request<StudyPlan>('/planner/generate', {
-      method: 'POST',
-      body: JSON.stringify(data),
-    });
-  }
-
-  async togglePlannerTask(dayIndex: number, slotIndex: number): Promise<StudyPlan> {
-    return this.request<StudyPlan>('/planner/tasks/toggle', {
-      method: 'POST',
-      body: JSON.stringify({ day_index: dayIndex, slot_index: slotIndex }),
-    });
-  }
-
-  async rebalanceStudyPlan(): Promise<StudyPlan> {
-    return this.request<StudyPlan>('/planner/rebalance', {
-      method: 'POST',
-    });
   }
 
   // Admin

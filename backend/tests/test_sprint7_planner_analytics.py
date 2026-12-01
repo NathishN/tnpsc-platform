@@ -1,14 +1,10 @@
 """
-Sprint 7 Tests: Adaptive Study Planner & Advanced Student Analytics
+Sprint 7 Tests: Advanced Student Analytics
 Verifies:
-- Adaptive schedule generation with target_date, days_remaining, milestones, study_phase
-- Interactive task toggle and adherence_percentage recalculation
-- Auto-rebalance from student analytics
 - GET /api/v1/analytics/advanced: Exam Readiness Index, subject time & mastery matrix,
   syllabus completion projection, and mistake health strictly from real DB records
 """
 import secrets
-from datetime import datetime, timedelta, timezone
 
 
 def _register_fresh_student(client):
@@ -23,57 +19,6 @@ def _register_fresh_student(client):
     )
     assert res.status_code == 200
     return {"Authorization": f"Bearer {res.json()['access_token']}"}
-
-
-def test_adaptive_study_planner_lifecycle(client):
-    headers = _register_fresh_student(client)
-    target_date = (datetime.now(timezone.utc).date() + timedelta(days=45)).isoformat()
-
-    # 1. Generate adaptive plan
-    gen = client.post(
-        "/api/v1/planner/generate",
-        json={
-            "target_exam": "TNPSC Group 4",
-            "target_date": target_date,
-            "daily_hours": 6.0,
-            "strong_subjects": ["General Tamil"],
-            "weak_subjects": ["Aptitude"],
-        },
-        headers=headers,
-    )
-    assert gen.status_code == 200
-    plan = gen.json()
-    assert plan["daily_hours"] == 6.0
-    sched = plan["schedule"]
-    assert sched["study_phase"] == "intensive"
-    assert sched["days_remaining"] >= 44
-    assert len(sched["milestones"]) == 3
-    assert len(sched["weekly_schedule"]) == 7
-    assert sched["adherence_percentage"] == 0.0
-
-    # 2. Toggle first task -> adherence > 0
-    tog = client.post(
-        "/api/v1/planner/tasks/toggle",
-        json={"day_index": 0, "slot_index": 0},
-        headers=headers,
-    )
-    assert tog.status_code == 200
-    assert tog.json()["schedule"]["weekly_schedule"][0]["slots"][0]["completed"] is True
-    assert tog.json()["schedule"]["adherence_percentage"] > 0.0
-
-    # 3. Invalid day_index returns 400
-    bad = client.post(
-        "/api/v1/planner/tasks/toggle",
-        json={"day_index": 99, "slot_index": 0},
-        headers=headers,
-    )
-    assert bad.status_code == 400
-
-    # 4. Auto-rebalance preserves target_exam & daily_hours
-    reb = client.post("/api/v1/planner/rebalance", headers=headers)
-    assert reb.status_code == 200
-    assert reb.json()["daily_hours"] == 6.0
-    assert reb.json()["target_exam"] == "TNPSC Group 4"
 
 
 def test_advanced_analytics_and_readiness_real_data(client):

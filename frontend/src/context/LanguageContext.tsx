@@ -24,7 +24,6 @@ const translations: Record<string, { en: string; ta: string }> = {
   currentAffairs: { en: 'Current Affairs', ta: 'நடப்பு நிகழ்வுகள்' },
   aiTutor: { en: 'AI Tutor', ta: 'AI ஆசிரியர்' },
   analytics: { en: 'Analytics', ta: 'செயல்திறன் பகுப்பாய்வு' },
-  studyPlanner: { en: 'Study Planner', ta: 'படிப்புத் திட்டம்' },
   adminPortal: { en: 'Admin Portal', ta: 'நிர்வாகி தளம்' },
   profile: { en: 'Profile', ta: 'சுயவிவரம்' },
   settings: { en: 'Settings', ta: 'அமைப்புகள்' },
