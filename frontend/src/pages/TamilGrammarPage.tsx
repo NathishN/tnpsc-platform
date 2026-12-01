@@ -12,6 +12,8 @@ import {
   Compass,
   ListChecks,
   ShieldCheck,
+  PanelLeftClose,
+  PanelLeftOpen,
 } from 'lucide-react';
 import {
   TAMIL_PROGRAMME_OVERVIEW,
@@ -240,6 +242,7 @@ export const TamilGrammarPage: React.FC = () => {
   const [loadingChapter, setLoadingChapter] = useState(false);
   const [loadingQuestions, setLoadingQuestions] = useState(false);
   const [roadmapSearch, setRoadmapSearch] = useState('');
+  const [chaptersHidden, setChaptersHidden] = useState(false);
 
   // Fetch DB-backed Tamil grammar chapter on demand (API first, JSON fallback if offline)
   useEffect(() => {
@@ -330,7 +333,7 @@ export const TamilGrammarPage: React.FC = () => {
       {/* HERO HEADER */}
       <section className="relative overflow-hidden bg-gradient-to-br from-emerald-950 via-teal-900 to-slate-900 text-white border-b-4 border-amber-400">
         <div className="absolute inset-0 opacity-15 bg-[radial-gradient(#ffffff_1.5px,transparent_1.5px)] [background-size:22px_22px]" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+        <div className="relative w-full px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
           <div className="flex flex-wrap items-center gap-2.5 mb-4">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-400 text-slate-950 text-xs sm:text-sm font-extrabold tracking-wide shadow">
               <Award className="w-4 h-4" />
@@ -412,19 +415,31 @@ export const TamilGrammarPage: React.FC = () => {
       </section>
 
       {/* MAIN CONTENT CONTAINER */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
+      <div className="w-full px-3 sm:px-5 lg:px-6 mt-6">
         {/* TAB 1: CHAPTER-WISE LEARNING */}
         {activeTab === 'learn' && (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
             {/* Sticky Left Chapter Navigator */}
-            <aside className="lg:col-span-3 lg:sticky lg:top-20 space-y-4">
-              <div className="bg-white rounded-2xl border-2 border-slate-200 shadow-sm p-4 space-y-3">
-                <div className="flex items-center justify-between border-b-2 border-slate-100 pb-3">
-                  <h2 className="text-sm font-extrabold text-slate-900">இலக்கணப் பாடங்கள்</h2>
-                  <span className="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 text-xs font-extrabold">
-                    19 Live
-                  </span>
-                </div>
+            {!chaptersHidden && (
+              <aside className="lg:col-span-3 lg:sticky lg:top-20 space-y-4">
+                <div className="bg-white rounded-2xl border-2 border-slate-200 shadow-sm p-4 space-y-3">
+                  <div className="flex items-center justify-between border-b-2 border-slate-100 pb-3">
+                    <h2 className="text-sm font-extrabold text-slate-900">இலக்கணப் பாடங்கள்</h2>
+                    <div className="flex items-center gap-1.5">
+                      <span className="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 text-xs font-extrabold">
+                        19 Live
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => setChaptersHidden(true)}
+                        className="p-1.5 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-100 transition-colors"
+                        title="பாடப் பட்டியலை மறை"
+                        aria-label="Hide chapters"
+                      >
+                        <PanelLeftClose className="w-4 h-4" />
+                      </button>
+                    </div>
+                  </div>
 
                 <div className="space-y-2 max-h-[540px] overflow-y-auto pr-1">
                   {TAMIL_CHAPTER_NAV.map((item) => {
@@ -479,9 +494,23 @@ export const TamilGrammarPage: React.FC = () => {
                 </button>
               </div>
             </aside>
+            )}
 
             {/* Main Lesson Reader */}
-            <div className="lg:col-span-9">
+            <div className={`${chaptersHidden ? 'lg:col-span-12' : 'lg:col-span-9'} space-y-4`}>
+              {chaptersHidden && (
+                <div className="flex items-center justify-between bg-white rounded-xl border border-slate-200 px-4 py-2.5 shadow-2xs">
+                  <button
+                    type="button"
+                    onClick={() => setChaptersHidden(false)}
+                    className="inline-flex items-center gap-2 text-xs font-bold text-slate-700 hover:text-emerald-700 transition-colors"
+                  >
+                    <PanelLeftOpen className="w-4 h-4" />
+                    <span>இலக்கணப் பாடங்களைக் காட்டு</span>
+                  </button>
+                  <span className="text-xs font-semibold text-slate-500">Full-Screen Reading Mode</span>
+                </div>
+              )}
               {loadingChapter || !dbChapters[activeLesson] ? (
                 <div className="bg-white rounded-2xl border-2 border-slate-200 p-12 flex flex-col items-center justify-center gap-3 text-emerald-900">
                   <div className="w-8 h-8 border-4 border-emerald-200 border-t-emerald-700 rounded-full animate-spin" />

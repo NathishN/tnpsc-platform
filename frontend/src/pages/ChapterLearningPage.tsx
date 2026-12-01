@@ -121,7 +121,7 @@ export const ChapterLearningPage: React.FC = () => {
   const prog = bundle.progress;
 
   return (
-    <div className="max-w-5xl mx-auto space-y-6 pb-12">
+    <div className="w-full space-y-6 pb-12">
       {/* Header */}
       <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">

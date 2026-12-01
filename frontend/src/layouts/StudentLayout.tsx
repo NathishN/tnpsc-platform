@@ -340,7 +340,7 @@ export const StudentLayout: React.FC = () => {
         </header>
 
         {/* Content with route transition */}
-        <main className="flex-1 p-4 sm:p-6 lg:p-8 max-w-7xl w-full mx-auto">
+        <main className={`flex-1 w-full ${sidebarHidden ? 'px-3 sm:px-5 lg:px-6 py-4 sm:py-6' : 'p-4 sm:p-6 lg:p-8'}`}>
           <div key={location.pathname} className="animate-page">
             <Outlet />
           </div>

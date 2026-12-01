@@ -544,7 +544,7 @@ export const ExamEnginePage: React.FC = () => {
       </header>
 
       {/* Main Examination Working Area */}
-      <div className="flex-1 max-w-7xl w-full mx-auto p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div className="flex-1 w-full p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left Column: Active Question Workspace (8 cols) */}
         <div className="lg:col-span-8 bg-white rounded-3xl border border-slate-200/80 shadow-subtle p-6 sm:p-8 flex flex-col justify-between space-y-6">
           <div className="space-y-6">

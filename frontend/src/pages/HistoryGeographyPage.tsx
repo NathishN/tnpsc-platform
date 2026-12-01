@@ -182,7 +182,7 @@ export const HistoryGeographyPage: React.FC = () => {
       {/* HERO HEADER */}
       <section className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-indigo-950 to-amber-950 text-white border-b-4 border-amber-400">
         <div className="absolute inset-0 opacity-15 bg-[radial-gradient(#ffffff_1.5px,transparent_1.5px)] [background-size:22px_22px]" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-11 space-y-6">
+        <div className="relative w-full px-4 sm:px-6 lg:px-8 py-8 sm:py-11 space-y-6">
           <div className="flex flex-wrap items-center gap-2.5">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-400 text-slate-950 text-xs sm:text-sm font-extrabold tracking-wide shadow">
               <Award className="w-4 h-4" />
@@ -299,7 +299,7 @@ export const HistoryGeographyPage: React.FC = () => {
       </section>
 
       {/* MAIN BODY */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 space-y-6">
+      <div className="w-full px-4 sm:px-6 lg:px-8 pt-6 space-y-6">
         {/* ================= SUBJECT 1: TAMIL NADU HISTORY (9 MODULES) ================= */}
         {subject === 'tn-history' && (
           <>

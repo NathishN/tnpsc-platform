@@ -285,8 +285,8 @@ export const AptitudeMasterPage: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 py-8 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto space-y-6">
+    <div className="min-h-screen bg-slate-50 py-6 px-3 sm:px-5 lg:px-6">
+      <div className="w-full space-y-6">
         {/* Header Hero Banner */}
         <div className="relative overflow-hidden bg-gradient-to-br from-white via-white to-emerald-50 rounded-2xl border border-emerald-100 p-6 sm:p-8 shadow-premium animate-fade-up">
           <div className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-emerald-400 via-teal-500 to-cyan-500" />

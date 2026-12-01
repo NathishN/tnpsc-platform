@@ -68,7 +68,7 @@ export const SyllabusPage: React.FC = () => {
   };
 
   return (
-    <div className="space-y-6 pb-12 max-w-6xl mx-auto">
+    <div className="space-y-6 pb-12 w-full">
       {/* 1. CLEAN TOP TITLE & EXAM SELECTOR */}
       <div className="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-5">
         <div className="space-y-1">
