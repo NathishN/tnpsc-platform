@@ -1,6 +1,7 @@
 import logging
 import os
-from contextlib import asynccontextmanager
+import tempfile
+from contextlib import asynccontextmanager, contextmanager
 from fastapi import FastAPI, Request, status
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
@@ -34,6 +35,24 @@ def check_database_connection() -> bool:
         return False
 
 
+@contextmanager
+def _startup_lock():
+    """Serialize schema initialization and seeding across concurrent Uvicorn workers."""
+    lock_path = os.path.join(tempfile.gettempdir(), "tnpsc_academy_startup.lock")
+    try:
+        import fcntl
+    except ImportError:
+        yield
+        return
+
+    with open(lock_path, "w") as lock_file:
+        fcntl.flock(lock_file, fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(lock_file, fcntl.LOCK_UN)
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     # Validate production security settings before accepting traffic
@@ -43,23 +62,24 @@ async def lifespan(app: FastAPI):
     if not check_database_connection():
         raise RuntimeError("FATAL: Unable to connect to database during startup.")
 
-    Base.metadata.create_all(bind=engine)
+    with _startup_lock():
+        Base.metadata.create_all(bind=engine)
 
-    from app.core.migrate import run_auto_migrations
-    run_auto_migrations(engine)
-    logger.info("Database schema and auto-migrations verified.")
+        from app.core.migrate import run_auto_migrations
+        run_auto_migrations(engine)
+        logger.info("Database schema and auto-migrations verified.")
 
-    # Auto-seed database with authentic syllabus, units, and PYQs if fresh
-    if os.getenv("SKIP_AUTO_SEED", "").lower() not in {"1", "true", "yes"}:
-        from app.data.seed import seed_database
-        db = SessionLocal()
-        try:
-            seed_database(db)
-        except Exception:
-            logger.exception("Database auto-seed failed during startup")
-            raise
-        finally:
-            db.close()
+        # Auto-seed database with authentic syllabus, units, and PYQs if fresh
+        if os.getenv("SKIP_AUTO_SEED", "").lower() not in {"1", "true", "yes"}:
+            from app.data.seed import seed_database
+            db = SessionLocal()
+            try:
+                seed_database(db)
+            except Exception:
+                logger.exception("Database auto-seed failed during startup")
+                raise
+            finally:
+                db.close()
 
     yield
 
