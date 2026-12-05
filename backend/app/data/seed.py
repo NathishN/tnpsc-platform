@@ -67,6 +67,14 @@ def ensure_extended_datasets(db: Session):
         except Exception as e:
             print(f"Group 2 auto-seed note: {e}")
 
+    if db.query(StudyMaterial).filter(StudyMaterial.material_type == "question_paper").count() < 46:
+        try:
+            from app.data.ingest_question_paper_pdfs import ingest_official_question_papers
+            count = ingest_official_question_papers(db)
+            print(f"Seeded {count} official TNPSC question paper PDFs into StudyMaterials.")
+        except Exception as e:
+            print(f"Official question paper PDF seed note: {e}")
+
 
 def seed_database(db: Session):
     # Check if already seeded

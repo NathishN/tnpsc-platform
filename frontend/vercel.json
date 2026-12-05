@@ -5,7 +5,7 @@
       "destination": "https://tnpsc-platform.onrender.com/api/$1"
     },
     {
-      "source": "/(.*)",
+      "source": "/((?!api/|assets/|question-papers/|sw\\.js|manifest\\.json|favicon\\.svg).*)",
       "destination": "/index.html"
     }
   ]
