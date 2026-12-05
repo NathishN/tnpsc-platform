@@ -5,13 +5,74 @@ from app.models.models import (
     User, UserProfile, Examination, ExaminationPattern, SyllabusVersion,
     SyllabusUnit, Subject, Chapter, Topic, StudyMaterial, Question,
     MockTest, MockTestQuestion, CurrentAffairs, TestAttempt, StudentResponse,
-    Achievement
+    Achievement, HistoricalEvent, AptitudeFormula, GrammarChapter, ThirukkuralCouplet
 )
+
+
+def ensure_extended_datasets(db: Session):
+    """Idempotently populate extended datasets (Chronology, PYQs, Aptitude, Grammar, Thirukkural, Group 1/2)."""
+    if db.query(GrammarChapter).filter(~GrammarChapter.chapter_code.like("TAM-GRAM-%")).count() == 0:
+        try:
+            from app.data.ingest_grammar import ingest_grammar_chapters
+            ingest_grammar_chapters(db, export_frontend_json=False)
+        except Exception as e:
+            print(f"Grammar auto-seed note: {e}")
+
+    if db.query(GrammarChapter).filter(GrammarChapter.chapter_code.like("TAM-GRAM-%")).count() == 0:
+        try:
+            from app.data.ingest_tamil_grammar import ingest_tamil_grammar_chapters
+            ingest_tamil_grammar_chapters(db, export_frontend_json=False)
+        except Exception as e:
+            print(f"Tamil grammar auto-seed note: {e}")
+
+    if db.query(ThirukkuralCouplet).count() == 0:
+        try:
+            from app.data.ingest_thirukkural import ingest_thirukkural
+            ingest_thirukkural()
+        except Exception as e:
+            print(f"Thirukkural auto-seed note: {e}")
+
+    if db.query(HistoricalEvent).count() == 0:
+        try:
+            from app.data.ingest_historical_years import run_ingestion as ingest_chronology
+            ingest_chronology()
+        except Exception as e:
+            print(f"Chronology auto-seed note: {e}")
+
+    if db.query(AptitudeFormula).count() == 0:
+        try:
+            from app.data.ingest_aptitude_questions import run_ingestion as ingest_aptitude
+            ingest_aptitude()
+        except Exception as e:
+            print(f"Aptitude auto-seed note: {e}")
+
+    if db.query(Question).filter(Question.question_source == "official_pyq").count() < 20:
+        try:
+            from app.data.ingest_uploaded_pyqs import ingest_pyq_data
+            ingest_pyq_data()
+        except Exception as e:
+            print(f"PYQ auto-seed note: {e}")
+
+    if not db.query(Examination).filter(Examination.code == "GROUP_1").first():
+        try:
+            from app.data.ingest_group1 import main as ingest_group1
+            ingest_group1()
+        except Exception as e:
+            print(f"Group 1 auto-seed note: {e}")
+
+    if not db.query(Examination).filter(Examination.code == "GROUP_2").first():
+        try:
+            from app.data.ingest_group2 import run as ingest_group2
+            ingest_group2()
+        except Exception as e:
+            print(f"Group 2 auto-seed note: {e}")
+
 
 def seed_database(db: Session):
     # Check if already seeded
     existing_user = db.query(User).filter(User.email == "aspirant@tnpscacademy.in").first()
     if existing_user and db.query(Examination).count() > 0:
+        ensure_extended_datasets(db)
         return
 
     print("Seeding TNPSC Academy production database with authentic curriculum...")
@@ -509,9 +570,5 @@ def seed_database(db: Session):
         ))
 
     db.commit()
-    try:
-        from app.data.ingest_grammar import ingest_grammar_chapters
-        ingest_grammar_chapters(db, export_frontend_json=False)
-    except Exception as e:
-        print(f"Grammar auto-seed note: {e}")
+    ensure_extended_datasets(db)
     print("Database seeding completed successfully with authentic TNPSC Group 4 data!")
