@@ -4,7 +4,8 @@ import {
   FileText, Search, Bookmark, Eye, Clock,
   BookmarkCheck, BookOpen, Download, X, RefreshCw,
   Printer, StickyNote, Plus, Trash2, Maximize2, Minimize2,
-  ExternalLink, Calendar, Layers, Award, Filter, FolderOpen
+  ExternalLink, Calendar, Layers, Award, Filter, FolderOpen,
+  PlayCircle, Youtube, CheckCircle2
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { api } from '../services/api';
@@ -14,8 +15,9 @@ import {
   OFFICIAL_QUESTION_PAPERS,
   OfficialQuestionPaper,
 } from '../data/officialQuestionPapers';
+import { YOUTUBE_STUDY_CHANNELS } from '../data/youtubeChannelsData';
 
-type HubSection = 'question_papers' | 'notes';
+type HubSection = 'question_papers' | 'videos' | 'notes';
 type GroupFilter = 'ALL' | 'GROUP_1' | 'GROUP_2' | 'GROUP_4';
 type StageFilter = 'ALL' | 'Prelims' | 'Mains' | 'Single Stage';
 type OrganizeMode = 'group_wise' | 'year_wise';
@@ -107,8 +109,8 @@ export const StudyMaterialsPage: React.FC = () => {
         material_type: selectedType !== 'all' ? selectedType : undefined,
         search: search || undefined,
       });
-      // Filter out seeded question_paper items in the Notes tab so they don't duplicate the dedicated Question Papers hub
-      setMaterials(data.filter((m) => m.material_type !== 'question_paper'));
+      // Filter out seeded question_paper & video items in the Notes tab so they don't duplicate the dedicated hubs
+      setMaterials(data.filter((m) => m.material_type !== 'question_paper' && m.material_type !== 'video'));
     } catch (err) {
       console.error(err);
     } finally {
@@ -377,17 +379,17 @@ export const StudyMaterialsPage: React.FC = () => {
           </h1>
           <p className="text-xs sm:text-sm text-text-muted max-w-2xl">
             {language === 'ta'
-              ? 'குரூப் 1, குரூப் 2/2A மற்றும் குரூப் 4 (2011–2026) அசல் TNPSC வினாத்தாள்கள் (PDF) மற்றும் சமச்சீர் கல்வி பாடக் குறிப்புகள்.'
-              : 'Browse 46 authentic TNPSC Group 1, Group 2/2A & Group 4 previous year question paper PDFs (2011–2026) organized Group-wise and Year-wise, alongside Samacheer Kalvi study notes.'}
+              ? 'குரூப் 1, குரூப் 2/2A மற்றும் குரூப் 4 (2011–2026) அசல் TNPSC வினாத்தாள்கள் (PDF), தேர்ந்தெடுக்கப்பட்ட YouTube வீடியோ பாடத்தொகுப்புகள் மற்றும் சமச்சீர் கல்வி பாடக் குறிப்புகள்.'
+              : 'Browse 46 authentic TNPSC Group 1, Group 2/2A & Group 4 previous year question paper PDFs (2011–2026), curated YouTube video coaching playlists, and Samacheer Kalvi study notes.'}
           </p>
         </div>
 
         {/* Primary Hub Section Switcher */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 bg-slate-100 p-1.5 rounded-2xl border border-slate-200 shrink-0">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 bg-slate-100 p-1.5 rounded-2xl border border-slate-200 shrink-0">
           <button
             type="button"
             onClick={() => setActiveSection('question_papers')}
-            className={`px-4 py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 transition ${
+            className={`px-3.5 py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 transition whitespace-nowrap ${
               activeSection === 'question_papers'
                 ? 'bg-primary text-white shadow-sm'
                 : 'text-slate-700 hover:bg-white/70'
@@ -396,15 +398,32 @@ export const StudyMaterialsPage: React.FC = () => {
             <FolderOpen className="w-4 h-4 text-amber-400 shrink-0" />
             <span>
               {language === 'ta'
-                ? `அசல் வினாத்தாள்கள் (${OFFICIAL_QUESTION_PAPERS.length} PDF)`
-                : `Official Question Papers (${OFFICIAL_QUESTION_PAPERS.length})`}
+                ? `அசல் வினாத்தாள்கள் (${OFFICIAL_QUESTION_PAPERS.length})`
+                : `Question Papers (${OFFICIAL_QUESTION_PAPERS.length})`}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setActiveSection('videos')}
+            className={`px-3.5 py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 transition whitespace-nowrap ${
+              activeSection === 'videos'
+                ? 'bg-primary text-white shadow-sm'
+                : 'text-slate-700 hover:bg-white/70'
+            }`}
+          >
+            <PlayCircle className="w-4 h-4 text-rose-500 shrink-0" />
+            <span>
+              {language === 'ta'
+                ? `வீடியோ வகுப்புகள் (${YOUTUBE_STUDY_CHANNELS.length})`
+                : `Video Playlists (${YOUTUBE_STUDY_CHANNELS.length})`}
             </span>
           </button>
 
           <button
             type="button"
             onClick={() => setActiveSection('notes')}
-            className={`px-4 py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 transition ${
+            className={`px-3.5 py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 transition whitespace-nowrap ${
               activeSection === 'notes'
                 ? 'bg-primary text-white shadow-sm'
                 : 'text-slate-700 hover:bg-white/70'
@@ -412,7 +431,7 @@ export const StudyMaterialsPage: React.FC = () => {
           >
             <FileText className="w-4 h-4 text-teal-400 shrink-0" />
             <span>
-              {language === 'ta' ? 'பாடக் குறிப்புகள் & சுருக்கம்' : 'Study Notes & Summaries'}
+              {language === 'ta' ? 'பாடக் குறிப்புகள்' : 'Study Notes'}
             </span>
           </button>
         </div>
@@ -735,7 +754,122 @@ export const StudyMaterialsPage: React.FC = () => {
       )}
 
       {/* =====================================================================
-          SECTION B: DIGITAL STUDY NOTES & SAMACHEER SUMMARIES
+          SECTION B: CURATED YOUTUBE VIDEO COACHING CHANNELS & PLAYLISTS
+         ===================================================================== */}
+      {activeSection === 'videos' && (
+        <div className="space-y-6 animate-page">
+          <div className="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white rounded-2xl sm:rounded-3xl p-5 sm:p-7 border border-slate-800 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="space-y-1.5">
+              <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-rose-500/20 border border-rose-400/30 text-rose-200 text-[11px] font-extrabold uppercase tracking-wider">
+                <Youtube className="w-3.5 h-3.5 text-rose-400" />
+                <span>{language === 'ta' ? 'இலவச வீடியோ பயிற்சித் தொகுப்புகள்' : 'Curated Free Video Coaching Channels'}</span>
+              </div>
+              <h2 className="text-lg sm:text-2xl font-black tracking-tight">
+                {language === 'ta'
+                  ? 'TNPSC YouTube பாடத்திட்ட வீடியோ வகுப்புகள் & Playlists'
+                  : 'TNPSC YouTube Video Lecture Playlists (6th–12th Samacheer)'}
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-300 max-w-2xl">
+                {language === 'ta'
+                  ? 'குரூப் 1, குரூப் 2/2A மற்றும் குரூப் 4 தேர்வுகளுக்கான சமச்சீர் பாடப்புத்தக வகுப்புகள், One-Shot மாரத்தான் திருப்புதல் மற்றும் PYQ விளக்க வீடியோக்கள்.'
+                  : 'Direct access to structured Samacheer Kalvi video playlists, full-subject marathon revisions, and PYQ walkthroughs for Group 1, Group 2/2A, and Group 4.'}
+              </p>
+            </div>
+            <span className="px-3.5 py-2 rounded-xl bg-white/10 border border-white/15 text-xs font-extrabold text-amber-300 shrink-0 self-start sm:self-center">
+              {YOUTUBE_STUDY_CHANNELS.length} {language === 'ta' ? 'சிறப்பு சேனல்கள்' : 'Verified Channels'}
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-6">
+            {YOUTUBE_STUDY_CHANNELS.map((ch) => (
+              <div
+                key={ch.id}
+                className="group relative overflow-hidden bg-white rounded-2xl sm:rounded-3xl border border-slate-200/90 hover:border-slate-300 shadow-subtle hover:shadow-premium transition-all p-5 sm:p-6 flex flex-col justify-between gap-5"
+              >
+                <div className={`absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r ${ch.accentBarCls}`} />
+
+                <div className="space-y-4">
+                  {/* Channel Header */}
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="flex items-center gap-3 min-w-0">
+                      <div className="w-11 h-11 rounded-2xl bg-rose-600 text-white flex items-center justify-center shadow-xs shrink-0">
+                        <PlayCircle className="w-6 h-6" />
+                      </div>
+                      <div className="min-w-0">
+                        <h3 className="text-base sm:text-lg font-black text-slate-900 leading-snug truncate">
+                          {language === 'ta' ? ch.nameTa : ch.nameEn}
+                        </h3>
+                        <p className="text-xs font-mono font-bold text-slate-500 truncate">{ch.handle}</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Educator & Exam Chips */}
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <span className={`text-[10px] font-extrabold px-2.5 py-0.5 rounded-md border ${ch.badgeCls}`}>
+                      {language === 'ta' ? ch.languageMediumTa : ch.languageMediumEn}
+                    </span>
+                    {ch.targetExams.map((ex) => (
+                      <span
+                        key={ex}
+                        className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-slate-100 text-slate-700"
+                      >
+                        {ex}
+                      </span>
+                    ))}
+                  </div>
+
+                  <p className="text-xs text-slate-600 leading-relaxed">
+                    {language === 'ta' ? ch.descriptionTa : ch.descriptionEn}
+                  </p>
+
+                  {/* Key Playlists Covered */}
+                  <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
+                    <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500">
+                      {language === 'ta' ? 'முக்கிய வீடியோ தொகுப்புகள்:' : 'Key Playlists Available:'}
+                    </p>
+                    <ul className="space-y-1.5 text-xs text-slate-800">
+                      {(language === 'ta' ? ch.keyPlaylistsTa : ch.keyPlaylistsEn).map((pl, idx) => (
+                        <li key={idx} className="flex items-start gap-2">
+                          <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
+                          <span>{pl}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+
+                {/* Action Links */}
+                <div className="pt-3 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  <a
+                    href={ch.playlistsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-press px-3.5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold flex items-center justify-center gap-1.5 shadow-2xs transition"
+                  >
+                    <PlayCircle className="w-4 h-4 shrink-0" />
+                    <span>{language === 'ta' ? 'Playlists திற' : 'Open Playlists'}</span>
+                    <ExternalLink className="w-3 h-3 shrink-0 opacity-80" />
+                  </a>
+
+                  <a
+                    href={ch.channelUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-press px-3.5 py-2.5 rounded-xl border border-slate-200 hover:border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-800 text-xs font-extrabold flex items-center justify-center gap-1.5 transition"
+                  >
+                    <Youtube className="w-4 h-4 text-rose-600 shrink-0" />
+                    <span>{language === 'ta' ? 'சேனல் பக்கம்' : 'Visit Channel'}</span>
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* =====================================================================
+          SECTION C: DIGITAL STUDY NOTES & SAMACHEER SUMMARIES
          ===================================================================== */}
       {activeSection === 'notes' && (
         <div className="space-y-6">

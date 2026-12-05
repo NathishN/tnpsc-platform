@@ -75,6 +75,56 @@ def ensure_extended_datasets(db: Session):
         except Exception as e:
             print(f"Official question paper PDF seed note: {e}")
 
+    if db.query(StudyMaterial).filter(StudyMaterial.material_type == "video").count() < 3:
+        try:
+            video_channels = [
+                (
+                    "Online TNPSC Coaching – Samacheer 6th–12th Playlists (@onlinetnpsccoaching)",
+                    "ஆன்லைன் டிஎன்பிஎஸ்சி கோச்சிங் – சமச்சீர் 6–12 வீடியோ தொகுப்புகள் (@onlinetnpsccoaching)",
+                    "Structured Samacheer Kalvi 6th–12th playlists covering Polity, Economy, Geography, INM, Unit 8 & 9, and Group 1/2/2A/4 study plans.",
+                    "6–12 சமச்சீர் கல்வி அரசியலமைப்பு, பொருளாதாரம், புவியியல், யூனிட் 8 & 9 மற்றும் தேர்வு வழிகாட்டி வீடியோ தொகுப்புகள்.",
+                    "https://www.youtube.com/@onlinetnpsccoaching/playlists",
+                ),
+                (
+                    "GK SHANKAR Sir – One-Shot Revisions & PYQ Playlists (@GKSHANKARSIR)",
+                    "ஜி.கே. சங்கர் சார் – One-Shot திருப்புதல் & PYQ வீடியோ தொகுப்புகள் (@GKSHANKARSIR)",
+                    "6th–12th Samacheer One-Shot revisions, 50-hour live marathons, Group 4 & Group 1/2 PYQ discussions, General Tamil, General English & Maths shortcuts.",
+                    "6–12 சமச்சீர் One-Shot திருப்புதல் வகுப்புகள், நேரலை மாரத்தான், முந்தைய வினாத்தாள் ஆய்வு மற்றும் கணிதக் குறுக்குவழிகள்.",
+                    "https://www.youtube.com/@GKSHANKARSIR/playlists",
+                ),
+                (
+                    "Gurunath IAS Academy – Full-Subject Marathon Lectures (@gurunathiasacademy6153)",
+                    "குருநாத் ஐஏஎஸ் அகாடமி – முழுப் பாட மாரத்தான் வகுப்புகள் (@gurunathiasacademy6153)",
+                    "Comprehensive marathon classes and revision playlists for INM, Polity, Geography, Economy, General Tamil, and Aptitude shortcuts.",
+                    "இந்திய தேசிய இயக்கம், அரசியலமைப்பு, புவியியல், பொருளாதாரம், பொதுத்தமிழ் மற்றும் கணித மாரத்தான் வகுப்புகள்.",
+                    "https://www.youtube.com/@gurunathiasacademy6153/playlists",
+                ),
+            ]
+            existing_urls = {
+                m.file_url
+                for m in db.query(StudyMaterial).filter(StudyMaterial.material_type == "video").all()
+            }
+            for t_en, t_ta, d_en, d_ta, url in video_channels:
+                if url not in existing_urls:
+                    db.add(
+                        StudyMaterial(
+                            title_en=t_en,
+                            title_ta=t_ta,
+                            description_en=d_en,
+                            description_ta=d_ta,
+                            material_type="video",
+                            file_url=url,
+                            content_text_en=f"{d_en}\n\nWatch Playlists: {url}",
+                            content_text_ta=f"{d_ta}\n\nவீடியோ தொகுப்புகள்: {url}",
+                            language="both",
+                            estimated_read_minutes=60,
+                            is_published=True,
+                        )
+                    )
+            db.commit()
+        except Exception as e:
+            print(f"Video playlist seed note: {e}")
+
 
 def seed_database(db: Session):
     # Check if already seeded
