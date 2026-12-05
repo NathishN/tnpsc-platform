@@ -160,8 +160,8 @@ export const StudentDashboardPage: React.FC = () => {
   return (
     <div className="space-y-8 pb-12">
       {/* 1. HERO / WELCOME */}
-      <div className="relative overflow-hidden rounded-2xl bg-slate-900 text-white p-6 sm:p-8 shadow-sm border border-slate-800">
-        <div className="relative flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+      <div className="relative overflow-hidden rounded-2xl bg-slate-900 text-white p-5 sm:p-8 shadow-sm border border-slate-800">
+        <div className="relative flex flex-col lg:flex-row lg:items-center justify-between gap-5 sm:gap-6">
           <div className="space-y-3 max-w-2xl">
             <div className="flex flex-wrap items-center gap-2">
               <span key={targetExam} className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-white/10 border border-white/15 text-[11px] font-semibold">
@@ -170,7 +170,7 @@ export const StudentDashboardPage: React.FC = () => {
               </span>
               <span className="text-[11px] text-slate-300 font-medium">{examMeta.scheme}</span>
             </div>
-            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">
+            <h1 className="text-xl sm:text-3xl font-bold tracking-tight">
               {language === 'ta' ? greetingTa : greetingEn},{' '}
               <span className="text-amber-300">
                 {user?.full_name || (language === 'ta' ? 'மாணவர்' : 'Aspirant')}
@@ -181,26 +181,26 @@ export const StudentDashboardPage: React.FC = () => {
                 ? 'உங்கள் கற்றல் முன்னேற்றத்தைக் கண்காணித்து, பாடத்திட்ட அலகுகள் மற்றும் மாதிரித் தேர்வுகளில் பயிற்சி செய்யுங்கள்.'
                 : 'Continue your structured preparation with unit-wise syllabus coverage, previous year papers, and full-length CBT tests.'}
             </p>
-            <div className="flex flex-wrap gap-2.5 pt-2">
+            <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-2.5 pt-2">
               <Link
                 to="/mock-tests"
-                className="px-4 py-2 rounded-lg bg-white text-slate-900 hover:bg-slate-100 text-xs font-semibold flex items-center gap-2 transition-colors"
+                className="px-3.5 sm:px-4 py-2.5 sm:py-2 rounded-lg bg-white text-slate-900 hover:bg-slate-100 text-xs font-semibold flex items-center justify-center gap-1.5 sm:gap-2 transition-colors"
               >
-                <ClipboardCheck className="w-4 h-4" strokeWidth={1.75} />
-                <span>{language === 'ta' ? 'மாதிரித் தேர்வு எழுதுக' : 'Take Mock CBT'}</span>
+                <ClipboardCheck className="w-4 h-4 shrink-0" strokeWidth={1.75} />
+                <span className="truncate">{language === 'ta' ? 'மாதிரித் தேர்வு' : 'Take Mock CBT'}</span>
               </Link>
               <Link
                 to="/syllabus"
-                className="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold border border-slate-700 flex items-center gap-2 transition-colors"
+                className="px-3.5 sm:px-4 py-2.5 sm:py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold border border-slate-700 flex items-center justify-center gap-1.5 sm:gap-2 transition-colors"
               >
-                <ScrollText className="w-4 h-4" strokeWidth={1.75} />
-                <span>{language === 'ta' ? 'பாடத்திட்டம்' : 'View Syllabus'}</span>
+                <ScrollText className="w-4 h-4 shrink-0" strokeWidth={1.75} />
+                <span className="truncate">{language === 'ta' ? 'பாடத்திட்டம்' : 'View Syllabus'}</span>
               </Link>
             </div>
           </div>
 
           {/* Preparation progress ring */}
-          <div className="relative shrink-0 self-start lg:self-center">
+          <div className="relative shrink-0 self-center lg:self-center">
             <div className="w-32 h-32 rounded-full bg-slate-800/80 border border-slate-700 flex items-center justify-center">
               <svg viewBox="0 0 100 100" className="w-28 h-28 -rotate-90">
                 <circle cx="50" cy="50" r="42" stroke="rgba(255,255,255,0.12)" strokeWidth="8" fill="none" />
@@ -301,30 +301,30 @@ export const StudentDashboardPage: React.FC = () => {
       )}
 
       {/* 4. KEY METRICS */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
         {metrics.map((m, i) => {
           const Icon = m.icon;
           return (
-            <div key={i} className="bg-white p-5 rounded-xl border border-slate-200 shadow-2xs space-y-2">
-              <div className="flex items-center justify-between">
-                <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">{m.label}</span>
-                <span className="w-8 h-8 rounded-lg bg-slate-50 border border-slate-200/80 flex items-center justify-center">
-                  <Icon className="w-4 h-4 text-slate-600" strokeWidth={1.75} />
+            <div key={i} className="bg-white p-3.5 sm:p-5 rounded-xl border border-slate-200 shadow-2xs space-y-2">
+              <div className="flex items-center justify-between gap-1">
+                <span className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-slate-500 truncate">{m.label}</span>
+                <span className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-slate-50 border border-slate-200/80 flex items-center justify-center shrink-0">
+                  <Icon className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-slate-600" strokeWidth={1.75} />
                 </span>
               </div>
-              <div className="text-2xl font-bold text-slate-900">
+              <div className="text-xl sm:text-2xl font-bold text-slate-900">
                 <CountUp value={m.value} decimals={m.decimals} suffix={m.suffix} />
               </div>
-              <p className="text-[11px] text-slate-400">{m.note}</p>
+              <p className="text-[11px] text-slate-400 leading-snug">{m.note}</p>
             </div>
           );
         })}
       </div>
 
       {/* 5. WEEKLY ACTIVITY & SUBJECT PROFICIENCY */}
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <div className="lg:col-span-2 bg-white rounded-2xl p-6 border border-slate-200/80 shadow-xs space-y-4 animate-fade-up" style={{ animationDelay: '0.15s' }}>
-          <div className="flex items-center justify-between">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6">
+        <div className="lg:col-span-2 bg-white rounded-2xl p-4 sm:p-6 border border-slate-200/80 shadow-xs space-y-4 animate-fade-up" style={{ animationDelay: '0.15s' }}>
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <h2 className="text-sm font-bold text-slate-900">{t('weeklyActivity')}</h2>
               <p className="text-xs text-slate-400 mt-0.5">Questions solved in the last 7 days</p>
@@ -334,9 +334,9 @@ export const StudentDashboardPage: React.FC = () => {
             </span>
           </div>
 
-          <div className="h-56 w-full pt-2">
+          <div className="h-52 sm:h-56 w-full pt-2">
             <ResponsiveContainer width="100%" height="100%">
-              <BarChart data={stats?.weekly_activity || []}>
+              <BarChart data={stats?.weekly_activity || []} margin={{ left: -16, right: 6, top: 4, bottom: 0 }}>
                 <defs>
                   {barColors.map((c, i) => (
                     <linearGradient key={i} id={`barGrad${i}`} x1="0" y1="0" x2="0" y2="1">

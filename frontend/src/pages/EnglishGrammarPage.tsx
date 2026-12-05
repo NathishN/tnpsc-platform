@@ -171,6 +171,7 @@ export const EnglishGrammarPage: React.FC = () => {
   const [loadingChapter, setLoadingChapter] = useState<boolean>(false);
   const [loadingQuestions, setLoadingQuestions] = useState<boolean>(false);
   const [chaptersHidden, setChaptersHidden] = useState<boolean>(false);
+  const [mobileChaptersOpen, setMobileChaptersOpen] = useState<boolean>(false);
 
   // Fetch DB-backed chapter on demand (API first, dynamic JSON fallback only if offline)
   useEffect(() => {
@@ -350,7 +351,7 @@ export const EnglishGrammarPage: React.FC = () => {
           </div>
 
           {/* Primary Navigation Tabs */}
-          <div className="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-2.5">
+          <div className="mt-6 sm:mt-8 grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-2.5">
             {tabs.map((tab) => {
               const Icon = tab.icon;
               const isActive = activeTab === tab.id;
@@ -358,19 +359,19 @@ export const EnglishGrammarPage: React.FC = () => {
                 <button
                   key={tab.id}
                   onClick={() => setActiveTab(tab.id)}
-                  className={`flex items-center justify-between gap-2 px-4 py-3.5 rounded-2xl border-2 text-left transition-all ${
+                  className={`flex items-center justify-between gap-2 px-2.5 sm:px-4 py-2.5 sm:py-3.5 rounded-xl sm:rounded-2xl border-2 text-left transition-all ${
                     isActive
                       ? 'bg-white text-indigo-950 border-amber-400 shadow-lg scale-[1.01]'
                       : 'bg-white/10 text-white border-white/15 hover:bg-white/20'
                   }`}
                 >
-                  <div className="flex items-center gap-2.5 min-w-0">
+                  <div className="flex items-center gap-2 sm:gap-2.5 min-w-0">
                     <div
-                      className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${
+                      className={`w-8 h-8 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl flex items-center justify-center shrink-0 ${
                         isActive ? 'bg-indigo-600 text-white' : 'bg-white/15 text-amber-300'
                       }`}
                     >
-                      <Icon className="w-5 h-5" />
+                      <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
                     </div>
                     <div className="min-w-0">
                       <p className="text-xs sm:text-sm font-extrabold truncate">{tab.label}</p>
@@ -397,15 +398,33 @@ export const EnglishGrammarPage: React.FC = () => {
         {/* ================================================================ */}
         {activeTab === 'learn' && (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-            {/* Sticky Left Chapter Navigator */}
+            {/* Sticky Left Chapter Navigator (collapsible picker on mobile) */}
             {!chaptersHidden && (
               <aside className="lg:col-span-3 lg:sticky lg:top-20 space-y-4">
-                <div className="bg-white rounded-2xl border-2 border-slate-200 shadow-sm p-4 space-y-3">
-                  <div className="flex items-center justify-between border-b-2 border-slate-100 pb-3">
-                    <h2 className="text-sm font-extrabold text-slate-900 uppercase tracking-wider">
+                <div className="bg-white rounded-2xl border-2 border-slate-200 shadow-sm p-3.5 sm:p-4 space-y-3">
+                  <div className="flex items-center justify-between lg:border-b-2 lg:border-slate-100 lg:pb-3">
+                    <button
+                      type="button"
+                      onClick={() => setMobileChaptersOpen((v) => !v)}
+                      className="lg:hidden flex-1 flex items-center justify-between gap-2 text-left min-w-0"
+                    >
+                      <div className="min-w-0">
+                        <span className="text-[10px] font-extrabold text-indigo-700 uppercase tracking-wider block">
+                          Course Chapters (20 Live)
+                        </span>
+                        <span className="text-sm font-extrabold text-slate-900 truncate block">
+                          {CHAPTER_NAV_ITEMS.find((i) => i.id === activeLesson)?.title || 'Select Chapter'}
+                        </span>
+                      </div>
+                      <span className="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-800 text-xs font-extrabold border border-indigo-200 shrink-0">
+                        {mobileChaptersOpen ? 'Hide' : 'Change'}
+                      </span>
+                    </button>
+
+                    <h2 className="hidden lg:block text-sm font-extrabold text-slate-900 uppercase tracking-wider">
                       Course Chapters
                     </h2>
-                    <div className="flex items-center gap-1.5">
+                    <div className="hidden lg:flex items-center gap-1.5">
                       <span className="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 text-xs font-extrabold">
                         20 Live
                       </span>
@@ -421,13 +440,16 @@ export const EnglishGrammarPage: React.FC = () => {
                     </div>
                   </div>
 
-                <div className="space-y-2 max-h-[540px] overflow-y-auto pr-1">
+                <div className={`${mobileChaptersOpen ? 'block' : 'hidden'} lg:block space-y-2 max-h-[55vh] lg:max-h-[540px] overflow-y-auto pr-1 pt-2 lg:pt-0 border-t lg:border-t-0 border-slate-100`}>
                   {CHAPTER_NAV_ITEMS.map((item) => {
                     const isSelected = activeLesson === item.id;
                     return (
                       <button
                         key={item.id}
-                        onClick={() => setActiveLesson(item.id)}
+                        onClick={() => {
+                          setActiveLesson(item.id);
+                          setMobileChaptersOpen(false);
+                        }}
                         className={`w-full text-left p-3 rounded-xl border-2 transition ${
                           isSelected
                             ? 'bg-indigo-600 text-white border-indigo-700 shadow-md'
@@ -470,7 +492,7 @@ export const EnglishGrammarPage: React.FC = () => {
                 {/* Quick Jump to Practice */}
                 <button
                   onClick={() => setActiveTab('practice')}
-                  className="w-full flex items-center justify-between px-4 py-3 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-sm transition shadow-sm"
+                  className={`${mobileChaptersOpen ? 'flex' : 'hidden'} lg:flex w-full items-center justify-between px-4 py-3 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-sm transition shadow-sm`}
                 >
                   <span>Practice Centre (900 MCQs)</span>
                   <ChevronRight className="w-4 h-4" />
@@ -478,7 +500,7 @@ export const EnglishGrammarPage: React.FC = () => {
               </div>
 
               {/* Upcoming Sequence Preview */}
-              <div className="bg-white rounded-2xl border-2 border-slate-200 p-4 space-y-2.5">
+              <div className="hidden lg:block bg-white rounded-2xl border-2 border-slate-200 p-4 space-y-2.5">
                 <p className="text-xs font-extrabold text-slate-900 uppercase tracking-wider">
                   Coming Next in Sequence
                 </p>

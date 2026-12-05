@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Outlet, Link, useLocation, useNavigate } from 'react-router-dom';
 import {
   ShieldCheck, Users, ListChecks, ClipboardCheck, FileText,
@@ -27,6 +27,24 @@ export const AdminLayout: React.FC = () => {
     });
   };
 
+  useEffect(() => {
+    setSidebarOpen(false);
+  }, [location.pathname]);
+
+  useEffect(() => {
+    if (!sidebarOpen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setSidebarOpen(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [sidebarOpen]);
+
   const adminNav = [
     { path: '/admin', icon: LayoutGrid, labelEn: 'Overview & Metrics', labelTa: 'கண்ணோட்டம் & புள்ளிவிவரம்' },
     { path: '/admin/content', icon: FileText, labelEn: 'Content CMS & Versions', labelTa: 'பாட உள்ளடக்க மேலாண்மை (CMS)' },
@@ -50,17 +68,17 @@ export const AdminLayout: React.FC = () => {
 
       {/* Admin Sidebar */}
       <aside
-        className={`fixed top-0 left-0 z-50 h-screen bg-slate-900 text-slate-200 flex flex-col justify-between transition-all duration-200 ease-out border-r border-slate-800 shrink-0 ${
-          sidebarOpen ? 'translate-x-0 w-64' : '-translate-x-full w-64'
+        className={`fixed top-0 left-0 z-50 h-[100dvh] lg:h-screen bg-slate-900 text-slate-200 flex flex-col justify-between transition-all duration-200 ease-out border-r border-slate-800 shrink-0 ${
+          sidebarOpen ? 'translate-x-0 w-72 max-w-[85vw] lg:w-64' : '-translate-x-full w-72 max-w-[85vw] lg:w-64'
         } ${
           sidebarHidden
             ? 'lg:sticky lg:w-0 lg:translate-x-0 lg:overflow-hidden lg:border-r-0'
             : 'lg:sticky lg:w-64 lg:translate-x-0'
         }`}
       >
-        <div className="flex flex-col h-full w-64 justify-between overflow-hidden">
-          <div>
-            <div className="h-16 flex items-center justify-between px-5 border-b border-slate-800">
+        <div className="flex flex-col h-full w-full lg:w-64 justify-between overflow-hidden">
+          <div className="flex-1 flex flex-col min-h-0">
+            <div className="h-14 sm:h-16 flex items-center justify-between px-5 border-b border-slate-800 shrink-0">
               <div className="flex items-center gap-2.5">
                 <ShieldCheck className="w-5 h-5 text-amber-400" strokeWidth={1.75} />
                 <span className="font-bold text-base text-white tracking-tight">TNPSC Admin</span>
@@ -84,12 +102,12 @@ export const AdminLayout: React.FC = () => {
               </div>
             </div>
 
-            <div className="px-4 py-2.5 bg-slate-800/60 border-b border-slate-800 text-[11px] text-slate-300 font-medium flex items-center gap-2">
+            <div className="px-4 py-2.5 bg-slate-800/60 border-b border-slate-800 text-[11px] text-slate-300 font-medium flex items-center gap-2 shrink-0">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
               <span>Administrator Control Center</span>
             </div>
 
-            <nav className="p-3 space-y-1">
+            <nav className="p-3 space-y-1 flex-1 overflow-y-auto custom-scrollbar">
               {adminNav.map((item) => {
                 const Icon = item.icon;
                 const isActive = location.pathname === item.path;
@@ -136,18 +154,18 @@ export const AdminLayout: React.FC = () => {
 
       {/* Main Container */}
       <div className="flex-1 flex flex-col min-w-0">
-        <header className="h-16 bg-white border-b border-slate-200 px-6 flex items-center justify-between shadow-2xs">
-          <div className="flex items-center gap-3">
+        <header className="sticky top-0 z-30 h-14 sm:h-16 bg-white/95 backdrop-blur-md border-b border-slate-200 px-3 sm:px-6 flex items-center justify-between gap-2 shadow-2xs">
+          <div className="flex items-center gap-2 sm:gap-3 min-w-0">
             <button
               onClick={() => setSidebarOpen(true)}
-              className="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100"
+              className="lg:hidden p-2 -ml-1 rounded-lg text-slate-600 hover:bg-slate-100 shrink-0"
               aria-label="Open menu"
             >
               <Menu className="w-5 h-5" strokeWidth={1.75} />
             </button>
             <button
               onClick={handleToggleSidebarHidden}
-              className="hidden lg:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-600 hover:text-slate-900 hover:bg-slate-50 text-xs font-medium transition-colors"
+              className="hidden lg:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-600 hover:text-slate-900 hover:bg-slate-50 text-xs font-medium transition-colors shrink-0"
               title={sidebarHidden ? 'Show sidebar' : 'Hide sidebar'}
               aria-label={sidebarHidden ? 'Show sidebar' : 'Hide sidebar'}
             >
@@ -160,19 +178,20 @@ export const AdminLayout: React.FC = () => {
                 <PanelLeftClose className="w-4 h-4" strokeWidth={1.75} />
               )}
             </button>
-            <div className="text-sm font-bold text-slate-800">
-              TNPSC Examination Management System
+            <div className="text-xs sm:text-sm font-bold text-slate-800 truncate">
+              <span className="sm:hidden">TNPSC Admin</span>
+              <span className="hidden sm:inline">TNPSC Examination Management System</span>
             </div>
           </div>
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <LanguageToggle variant="navbar" />
-            <span className="text-xs bg-slate-100 text-slate-600 px-3 py-1 rounded-md font-medium border border-slate-200">
+            <span className="hidden md:inline-block text-xs bg-slate-100 text-slate-600 px-3 py-1 rounded-md font-medium border border-slate-200 truncate max-w-[200px]">
               Admin: {user?.email}
             </span>
           </div>
         </header>
 
-        <main className="flex-1 p-5 sm:p-6 w-full">
+        <main className="flex-1 p-3 sm:p-6 w-full">
           <Outlet />
         </main>
       </div>

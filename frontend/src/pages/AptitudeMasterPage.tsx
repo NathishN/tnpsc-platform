@@ -344,7 +344,7 @@ export const AptitudeMasterPage: React.FC = () => {
         </div>
 
         {/* Tab Navigation */}
-        <div className="flex border-b border-slate-200 bg-white rounded-xl shadow-sm px-4 overflow-x-auto">
+        <div className="flex border-b border-slate-200 bg-white rounded-xl shadow-sm px-2 sm:px-4 overflow-x-auto no-scrollbar">
           <button
             onClick={() => setActiveTab('all_400')}
             className={`flex items-center gap-2 py-4 px-4 font-semibold text-sm border-b-2 transition-colors whitespace-nowrap ${
@@ -410,9 +410,9 @@ export const AptitudeMasterPage: React.FC = () => {
            ========================================================================= */}
         {activeTab === 'all_400' && (
           <div className="space-y-6">
-            {/* Sticky Control & Jump Bar */}
-            <div className="sticky top-20 z-30 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-md border border-slate-200/90 space-y-3">
-              <div className="flex flex-col md:flex-row justify-between items-center gap-3">
+            {/* Sticky Control & Jump Bar (sticky on desktop; inline on mobile to preserve reading viewport) */}
+            <div className="lg:sticky lg:top-20 z-20 bg-white/95 backdrop-blur-md p-3.5 sm:p-4 rounded-2xl shadow-md border border-slate-200/90 space-y-3">
+              <div className="flex flex-col md:flex-row justify-between items-stretch md:items-center gap-3">
                 {/* Search Bar */}
                 <div className="relative w-full md:w-80">
                   <Search className="w-4 h-4 absolute left-3 top-3 text-slate-400" />
@@ -430,7 +430,7 @@ export const AptitudeMasterPage: React.FC = () => {
                   <select
                     value={selectedSet}
                     onChange={(e) => setSelectedSet(e.target.value)}
-                    className="px-3 py-2 border border-slate-300 rounded-xl text-xs bg-white font-medium outline-none"
+                    className="flex-1 sm:flex-none px-3 py-2 border border-slate-300 rounded-xl text-xs bg-white font-medium outline-none"
                   >
                     <option value="all">All 4 Sets (400 MCQs)</option>
                     <option value="Probable_100">Q1–Q100: Probable 100 MCQs</option>
@@ -442,7 +442,7 @@ export const AptitudeMasterPage: React.FC = () => {
                   <select
                     value={selectedDifficulty}
                     onChange={(e) => setSelectedDifficulty(e.target.value)}
-                    className="px-3 py-2 border border-slate-300 rounded-xl text-xs bg-white font-medium outline-none"
+                    className="flex-1 sm:flex-none px-3 py-2 border border-slate-300 rounded-xl text-xs bg-white font-medium outline-none"
                   >
                     <option value="all">All Difficulties</option>
                     <option value="easy">Easy</option>

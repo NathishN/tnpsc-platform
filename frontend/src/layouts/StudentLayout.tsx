@@ -10,9 +10,9 @@ import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 
 const EXAMS = [
-  { code: 'GROUP_1', label: 'Group 1' },
-  { code: 'GROUP_2', label: 'Group 2 & 2A' },
-  { code: 'GROUP_4', label: 'Group 4 & VAO' },
+  { code: 'GROUP_1', label: 'Group 1', shortLabel: 'G1' },
+  { code: 'GROUP_2', label: 'Group 2 & 2A', shortLabel: 'G2/2A' },
+  { code: 'GROUP_4', label: 'Group 4 & VAO', shortLabel: 'G4' },
 ];
 
 export const StudentLayout: React.FC = () => {
@@ -37,7 +37,23 @@ export const StudentLayout: React.FC = () => {
   // Scroll to top on route change so the entrance animation is visible
   useEffect(() => {
     window.scrollTo({ top: 0 });
+    setSidebarOpen(false);
   }, [location.pathname]);
+
+  // Lock body scroll & handle Escape while mobile sidebar drawer is open
+  useEffect(() => {
+    if (!sidebarOpen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setSidebarOpen(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [sidebarOpen]);
 
   const handleToggleSidebarHidden = () => {
     setSidebarHidden((prev) => {
@@ -111,15 +127,15 @@ export const StudentLayout: React.FC = () => {
 
       {/* Sidebar */}
       <aside
-        className={`fixed top-0 left-0 z-50 h-screen bg-white text-slate-700 flex flex-col justify-between transition-all duration-200 ease-out border-r border-slate-200 shrink-0 ${
-          sidebarOpen ? 'translate-x-0 w-64 shadow-elevated' : '-translate-x-full w-64'
+        className={`fixed top-0 left-0 z-50 h-[100dvh] lg:h-screen bg-white text-slate-700 flex flex-col justify-between transition-all duration-200 ease-out border-r border-slate-200 shrink-0 ${
+          sidebarOpen ? 'translate-x-0 w-72 max-w-[85vw] lg:w-64 shadow-elevated' : '-translate-x-full w-72 max-w-[85vw] lg:w-64'
         } ${
           sidebarHidden
             ? 'lg:sticky lg:w-0 lg:translate-x-0 lg:overflow-hidden lg:border-r-0'
             : 'lg:sticky lg:w-64 lg:translate-x-0'
         }`}
       >
-        <div className="flex flex-col h-full w-64 overflow-hidden">
+        <div className="flex flex-col h-full w-full lg:w-64 overflow-hidden">
           {/* Brand Header */}
           <div className="h-16 flex items-center justify-between px-4 border-b border-slate-200/80 shrink-0">
             <Link to="/dashboard" className="flex items-center gap-2.5 min-w-0">
@@ -274,11 +290,11 @@ export const StudentLayout: React.FC = () => {
       {/* Main Content Area */}
       <div className="flex-1 flex flex-col min-w-0">
         {/* Sticky Header */}
-        <header className="sticky top-0 z-30 h-16 bg-white/95 border-b border-slate-200 px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-          <div className="flex items-center gap-2.5">
+        <header className="sticky top-0 z-30 h-14 sm:h-16 bg-white/95 backdrop-blur-md border-b border-slate-200 px-3 sm:px-6 lg:px-8 flex items-center justify-between gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2.5 min-w-0">
             <button
               onClick={() => setSidebarOpen(true)}
-              className="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 transition-colors"
+              className="lg:hidden p-2 -ml-1 rounded-lg text-slate-700 hover:bg-slate-100 active:bg-slate-200 transition-colors shrink-0"
               aria-label="Open menu"
             >
               <Menu className="w-5 h-5" strokeWidth={1.75} />
@@ -286,7 +302,7 @@ export const StudentLayout: React.FC = () => {
 
             <button
               onClick={handleToggleSidebarHidden}
-              className="hidden lg:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-600 hover:text-slate-900 hover:bg-slate-50 text-xs font-medium transition-colors"
+              className="hidden lg:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-600 hover:text-slate-900 hover:bg-slate-50 text-xs font-medium transition-colors shrink-0"
               title={sidebarHidden ? 'Show sidebar' : 'Hide sidebar'}
               aria-label={sidebarHidden ? 'Show sidebar' : 'Hide sidebar'}
             >
@@ -301,7 +317,7 @@ export const StudentLayout: React.FC = () => {
             </button>
 
             {/* Target Exam Segmented Control with sliding pill */}
-            <div className="relative grid grid-cols-3 bg-slate-100 p-1 rounded-lg border border-slate-200/80">
+            <div className="relative grid grid-cols-3 bg-slate-100 p-1 rounded-lg border border-slate-200/80 min-w-0">
               <span
                 className="absolute top-1 bottom-1 left-1 rounded-md bg-slate-900 shadow-xs transition-transform duration-200 ease-out"
                 style={{ width: 'calc((100% - 0.5rem) / 3)', transform: `translateX(${examIndex * 100}%)` }}
@@ -314,13 +330,14 @@ export const StudentLayout: React.FC = () => {
                     targetExam === exam.code ? 'text-white' : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
-                  {exam.label}
+                  <span className="sm:hidden">{exam.shortLabel}</span>
+                  <span className="hidden sm:inline">{exam.label}</span>
                 </button>
               ))}
             </div>
           </div>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
             <Link
               to="/mock-tests"
               className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition-colors"
@@ -331,20 +348,65 @@ export const StudentLayout: React.FC = () => {
 
             <button
               onClick={toggleLanguage}
-              className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-medium transition-colors"
+              className="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-[11px] sm:text-xs font-semibold transition-colors shrink-0"
+              aria-label="Toggle language"
             >
-              <Globe className="w-3.5 h-3.5 text-slate-500" strokeWidth={1.75} />
-              <span>{language === 'ta' ? 'தமிழ்' : 'English'}</span>
+              <Globe className="w-3.5 h-3.5 text-slate-500 shrink-0" strokeWidth={1.75} />
+              <span className="sm:hidden">{language === 'ta' ? 'தமிழ்' : 'EN'}</span>
+              <span className="hidden sm:inline">{language === 'ta' ? 'தமிழ்' : 'English'}</span>
             </button>
           </div>
         </header>
 
         {/* Content with route transition */}
-        <main className={`flex-1 w-full ${sidebarHidden ? 'px-3 sm:px-5 lg:px-6 py-4 sm:py-6' : 'p-4 sm:p-6 lg:p-8'}`}>
+        <main
+          className={`flex-1 w-full pb-24 lg:pb-8 ${
+            sidebarHidden ? 'px-3 sm:px-5 lg:px-6 pt-4 sm:pt-6' : 'px-3 pt-4 sm:p-6 lg:p-8'
+          }`}
+        >
           <div key={location.pathname} className="animate-page">
             <Outlet />
           </div>
         </main>
+
+        {/* Mobile Bottom Navigation Bar */}
+        <nav
+          aria-label="Mobile navigation"
+          className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-[0_-4px_16px_rgba(15,23,42,0.06)] pb-safe"
+        >
+          <div className="grid grid-cols-5 h-14">
+            {[
+              { path: '/dashboard', icon: LayoutGrid, labelEn: 'Home', labelTa: 'முகப்பு' },
+              { path: '/syllabus', icon: ScrollText, labelEn: 'Syllabus', labelTa: 'பாடம்' },
+              { path: '/mock-tests', icon: ClipboardCheck, labelEn: 'Mocks', labelTa: 'தேர்வு' },
+              { path: '/practice', icon: Crosshair, labelEn: 'Practice', labelTa: 'பயிற்சி' },
+            ].map((item) => {
+              const Icon = item.icon;
+              const isActive = location.pathname === item.path;
+              return (
+                <Link
+                  key={item.path}
+                  to={item.path}
+                  className={`flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold transition-colors ${
+                    isActive ? 'text-indigo-700' : 'text-slate-500 active:text-slate-900'
+                  }`}
+                >
+                  <Icon className={`w-5 h-5 ${isActive ? 'text-indigo-700' : 'text-slate-400'}`} strokeWidth={isActive ? 2.25 : 1.75} />
+                  <span className="truncate max-w-[60px]">{language === 'ta' ? item.labelTa : item.labelEn}</span>
+                </Link>
+              );
+            })}
+            <button
+              type="button"
+              onClick={() => setSidebarOpen(true)}
+              className="flex flex-col items-center justify-center gap-0.5 text-[10px] font-bold text-slate-500 active:text-slate-900"
+              aria-label="Open all modules menu"
+            >
+              <Menu className="w-5 h-5 text-slate-400" strokeWidth={1.75} />
+              <span>{language === 'ta' ? 'மேலும்' : 'More'}</span>
+            </button>
+          </div>
+        </nav>
       </div>
     </div>
   );

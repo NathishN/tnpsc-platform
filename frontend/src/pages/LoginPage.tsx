@@ -55,8 +55,8 @@ export const LoginPage: React.FC = () => {
   };
 
   return (
-    <div className="min-h-[80vh] flex items-center justify-center px-4 py-12">
-      <div className="max-w-md w-full space-y-6">
+    <div className="min-h-[80vh] flex items-center justify-center px-3 sm:px-4 py-6 sm:py-12">
+      <div className="max-w-md w-full space-y-5 sm:space-y-6">
         {/* Header */}
         <div className="text-center space-y-2">
           <div className="w-14 h-14 rounded-2xl bg-primary text-white flex items-center justify-center mx-auto shadow-md">
@@ -103,7 +103,7 @@ export const LoginPage: React.FC = () => {
         </div>
 
         {/* Form Card */}
-        <div className="bg-white p-8 rounded-2xl shadow-subtle border border-slate-200/80 space-y-5">
+        <div className="bg-white p-5 sm:p-8 rounded-2xl shadow-subtle border border-slate-200/80 space-y-5">
           {error && (
             <div className="p-3 rounded-lg bg-rose-50 border border-rose-200 text-rose-700 text-xs font-medium">
               {error}

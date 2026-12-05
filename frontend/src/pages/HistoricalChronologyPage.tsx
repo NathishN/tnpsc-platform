@@ -290,7 +290,7 @@ export const HistoricalChronologyPage: React.FC = () => {
         </div>
 
         {/* Tab Navigation */}
-        <div className="flex border-b border-slate-200 bg-white rounded-xl shadow-sm px-4 overflow-x-auto">
+        <div className="flex border-b border-slate-200 bg-white rounded-xl shadow-sm px-2 sm:px-4 overflow-x-auto no-scrollbar">
           <button
             onClick={() => setActiveTab('timeline')}
             className={`flex items-center gap-2 py-4 px-4 font-semibold text-sm border-b-2 transition-colors whitespace-nowrap ${
@@ -371,7 +371,7 @@ export const HistoricalChronologyPage: React.FC = () => {
                 <select
                   value={selectedCategory}
                   onChange={(e) => setSelectedCategory(e.target.value)}
-                  className="px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-primary outline-none"
+                  className="w-full sm:w-auto px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-primary outline-none"
                 >
                   {Object.entries(CATEGORY_MAP).map(([key, val]) => (
                     <option key={key} value={key}>
@@ -384,7 +384,7 @@ export const HistoricalChronologyPage: React.FC = () => {
                 <select
                   value={selectedImportance}
                   onChange={(e) => setSelectedImportance(e.target.value)}
-                  className="px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-primary outline-none"
+                  className="w-full sm:w-auto px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-primary outline-none"
                 >
                   <option value="all">{language === 'ta' ? 'அனைத்து முக்கியத்துவமும்' : 'All Priority Levels'}</option>
                   <option value="must_remember">🔥 {language === 'ta' ? 'கட்டாயம் நினைவில் கொள்ளவேண்டியவை' : 'Must Remember (High Priority)'}</option>
@@ -393,7 +393,7 @@ export const HistoricalChronologyPage: React.FC = () => {
               </div>
 
               {/* View & Sort Controls */}
-              <div className="flex items-center gap-2 self-end md:self-center">
+              <div className="flex flex-wrap items-center justify-between sm:justify-end gap-2 w-full md:w-auto">
                 <button
                   onClick={() => setSortDirection((prev) => (prev === 'asc' ? 'desc' : 'asc'))}
                   className="px-3 py-2 border border-slate-300 rounded-lg text-sm font-medium flex items-center gap-1.5 hover:bg-slate-50 transition"

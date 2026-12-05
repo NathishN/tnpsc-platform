@@ -131,9 +131,9 @@ export const LandingPage: React.FC = () => {
   ];
 
   return (
-    <div className="space-y-20 pb-24">
+    <div className="space-y-14 sm:space-y-20 pb-16 sm:pb-24">
       {/* 1. HERO SECTION */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-indigo-50/80 via-white to-background border-b border-slate-200/70 pt-16 pb-20 lg:pt-20 lg:pb-24">
+      <section className="relative overflow-hidden bg-gradient-to-b from-indigo-50/80 via-white to-background border-b border-slate-200/70 pt-10 pb-14 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24">
         {/* Decorative animated colour blobs + kolam dots */}
         <div className="absolute inset-0 bg-kolam opacity-60 [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]" />
         <div className="absolute -top-24 -left-16 w-80 h-80 rounded-full bg-violet-300/40 blur-3xl animate-blob" />
@@ -177,7 +177,7 @@ export const LandingPage: React.FC = () => {
             </div>
 
             {/* Main Headline */}
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.12]">
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.15]">
               {language === 'ta' ? (
                 <>
                   உங்கள் அரசுப் பணி கனவு, <br />
@@ -320,7 +320,7 @@ export const LandingPage: React.FC = () => {
             </div>
 
             {/* Segment Controller with sliding pill */}
-            <div className="relative grid grid-cols-3 p-1 bg-slate-100 rounded-xl border border-slate-200">
+            <div className="relative grid grid-cols-3 p-1 bg-slate-100 rounded-xl border border-slate-200 w-full sm:w-auto">
               <span
                 className="absolute top-1 bottom-1 left-1 rounded-lg bg-gradient-to-r from-indigo-600 to-violet-600 shadow-glow-indigo transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
                 style={{
@@ -329,18 +329,19 @@ export const LandingPage: React.FC = () => {
                 }}
               />
               {([
-                ['group4', 'Group 4 & VAO'],
-                ['group2', 'Group 2 & 2A'],
-                ['group1', 'Group 1'],
-              ] as const).map(([key, label]) => (
+                ['group4', 'Group 4 & VAO', 'Group 4'],
+                ['group2', 'Group 2 & 2A', 'Group 2/2A'],
+                ['group1', 'Group 1', 'Group 1'],
+              ] as const).map(([key, label, shortLabel]) => (
                 <button
                   key={key}
                   onClick={() => setSelectedSchemeTab(key)}
-                  className={`relative z-10 px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition-colors duration-300 ${
+                  className={`relative z-10 px-1.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold whitespace-nowrap transition-colors duration-300 ${
                     selectedSchemeTab === key ? 'text-white' : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
-                  {label}
+                  <span className="sm:hidden">{shortLabel}</span>
+                  <span className="hidden sm:inline">{label}</span>
                 </button>
               ))}
             </div>
@@ -589,10 +590,10 @@ export const LandingPage: React.FC = () => {
               >
                 <button
                   onClick={() => setOpenFaq(open ? null : i)}
-                  className="w-full text-left px-6 py-5 flex items-start justify-between gap-4"
+                  className="w-full text-left px-4 py-4 sm:px-6 sm:py-5 flex items-start justify-between gap-3 sm:gap-4"
                   aria-expanded={open}
                 >
-                  <span className="text-sm sm:text-base font-bold text-slate-900 flex items-start gap-3">
+                  <span className="text-sm sm:text-base font-bold text-slate-900 flex items-start gap-2.5 sm:gap-3">
                     <HelpCircle className={`w-4 h-4 shrink-0 mt-1 transition-colors ${open ? 'text-indigo-600' : 'text-slate-400'}`} />
                     <span>{language === 'ta' ? faq.qTa : faq.qEn}</span>
                   </span>
@@ -602,7 +603,7 @@ export const LandingPage: React.FC = () => {
                 </button>
                 <div className={`grid transition-all duration-300 ease-out ${open ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
                   <div className="overflow-hidden">
-                    <p className="text-xs sm:text-sm text-slate-600 pl-13 pr-6 pb-5 leading-relaxed" style={{ paddingLeft: '3.25rem' }}>
+                    <p className="text-xs sm:text-sm text-slate-600 px-4 sm:pl-[3.25rem] sm:pr-6 pb-4 sm:pb-5 leading-relaxed">
                       {language === 'ta' ? faq.aTa : faq.aEn}
                     </p>
                   </div>

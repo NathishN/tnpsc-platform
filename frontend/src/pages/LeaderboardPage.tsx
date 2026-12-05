@@ -77,7 +77,7 @@ export const LeaderboardPage: React.FC = () => {
         </div>
 
         {/* User Level Card */}
-        <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 min-w-[240px] space-y-3">
+        <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 w-full md:w-auto md:min-w-[240px] space-y-3">
           <div className="flex items-center justify-between">
             <div>
               <span className="text-[10px] uppercase font-bold text-slate-500">Current Level</span>
@@ -90,11 +90,11 @@ export const LeaderboardPage: React.FC = () => {
           </div>
 
           <div>
-            <div className="flex justify-between text-[10px] text-slate-300 font-bold mb-1">
+            <div className="flex justify-between text-[10px] text-slate-500 font-bold mb-1">
               <span>Progress to Level {level + 1}</span>
               <span>{Math.round(progressInLevel)}%</span>
             </div>
-            <div className="w-full h-2 rounded-full bg-white/20 overflow-hidden">
+            <div className="w-full h-2 rounded-full bg-slate-200 overflow-hidden">
               <div
                 className="h-full bg-accent transition-all duration-500 rounded-full"
                 style={{ width: `${progressInLevel}%` }}

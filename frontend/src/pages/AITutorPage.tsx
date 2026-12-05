@@ -97,16 +97,16 @@ export const AITutorPage: React.FC = () => {
   };
 
   return (
-    <div className="max-w-4xl mx-auto space-y-6 pb-12">
+    <div className="max-w-4xl mx-auto space-y-4 sm:space-y-6 pb-8 sm:pb-12">
       {/* Header Banner */}
-      <div className="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-subtle flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div className="flex items-center gap-3.5">
-          <div className="w-11 h-11 rounded-xl bg-slate-900 text-white flex items-center justify-center shadow-xs">
-            <Bot className="w-6 h-6 text-teal-400" />
+      <div className="bg-white p-4 sm:p-8 rounded-2xl sm:rounded-3xl border border-slate-200/80 shadow-subtle flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="flex items-center gap-3">
+          <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-slate-900 text-white flex items-center justify-center shadow-xs shrink-0">
+            <Bot className="w-5 h-5 sm:w-6 sm:h-6 text-teal-400" />
           </div>
-          <div>
-            <div className="flex items-center gap-2">
-              <h1 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
+              <h1 className="text-base sm:text-xl font-bold text-slate-900 tracking-tight">
                 AI TNPSC Study Mentor
               </h1>
               <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-md bg-teal-50 text-teal-800 border border-teal-200/70">
@@ -119,17 +119,17 @@ export const AITutorPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3">
+        <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
           <LanguageToggle variant="navbar" />
           <button
             onClick={loadHistory}
-            className="flex items-center gap-1.5 text-xs text-slate-500 hover:text-slate-700 font-medium transition px-2 py-1 rounded-lg hover:bg-slate-100"
+            className="flex items-center gap-1.5 text-xs text-slate-600 hover:text-slate-900 font-medium transition px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100"
             title="Load conversation history"
           >
             <History className="w-4 h-4" />
             <span>{language === 'ta' ? 'வரலாறு' : 'History'}</span>
           </button>
-          <div className="flex items-center gap-2 text-xs text-slate-500 font-medium">
+          <div className="hidden md:flex items-center gap-2 text-xs text-slate-500 font-medium">
             <ShieldCheck className="w-4 h-4 text-secondary" />
             <span>{language === 'ta' ? 'அங்கீகரிக்கப்பட்ட பாடக் குறிப்புகள்' : 'Verified Syllabus Context'}</span>
           </div>
@@ -137,7 +137,7 @@ export const AITutorPage: React.FC = () => {
       </div>
 
       {/* Suggested Prompt Chips */}
-      <div className="flex items-center gap-2 overflow-x-auto pb-1 custom-scrollbar">
+      <div className="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar">
         {samplePrompts.map((p, idx) => (
           <button
             key={idx}
@@ -151,28 +151,28 @@ export const AITutorPage: React.FC = () => {
       </div>
 
       {/* Chat Messages Log */}
-      <div className="bg-white rounded-3xl border border-slate-200/80 shadow-subtle flex flex-col h-[520px] overflow-hidden">
-        <div className="flex-1 p-6 overflow-y-auto space-y-5 custom-scrollbar">
+      <div className="bg-white rounded-2xl sm:rounded-3xl border border-slate-200/80 shadow-subtle flex flex-col h-[calc(100dvh-280px)] min-h-[380px] sm:h-[520px] overflow-hidden">
+        <div className="flex-1 p-3.5 sm:p-6 overflow-y-auto space-y-4 sm:space-y-5 custom-scrollbar">
           {messages.map((m, idx) => {
             const isUser = m.role === 'user';
             return (
               <div
                 key={idx}
-                className={`flex items-start gap-3.5 ${isUser ? 'flex-row-reverse' : ''}`}
+                className={`flex items-start gap-2.5 sm:gap-3.5 ${isUser ? 'flex-row-reverse' : ''}`}
               >
                 <div
-                  className={`w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold shrink-0 ${
+                  className={`w-7 h-7 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl flex items-center justify-center text-xs font-bold shrink-0 ${
                     isUser
                       ? 'bg-secondary text-white'
                       : 'bg-primary text-white shadow-sm'
                   }`}
                 >
-                  {isUser ? <User className="w-5 h-5" /> : <Bot className="w-5 h-5 text-accent" />}
+                  {isUser ? <User className="w-4 h-4 sm:w-5 sm:h-5" /> : <Bot className="w-4 h-4 sm:w-5 sm:h-5 text-accent" />}
                 </div>
 
-                <div className={`space-y-2 max-w-[80%] ${isUser ? 'items-end' : ''}`}>
+                <div className={`space-y-2 max-w-[86%] sm:max-w-[80%] ${isUser ? 'items-end' : ''}`}>
                   <div
-                    className={`p-4 rounded-2xl text-xs sm:text-sm leading-relaxed whitespace-pre-line font-tamil ${
+                    className={`p-3 sm:p-4 rounded-2xl text-xs sm:text-sm leading-relaxed whitespace-pre-line font-tamil break-words ${
                       isUser
                         ? 'bg-secondary text-white rounded-tr-none'
                         : 'bg-slate-50 text-slate-800 border border-slate-200/80 rounded-tl-none shadow-2xs'

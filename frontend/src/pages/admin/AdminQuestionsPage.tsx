@@ -361,7 +361,7 @@ export const AdminQuestionsPage: React.FC = () => {
                   { opt: 'D', ta: optDTa, setTa: setOptDTa, en: optDEn, setEn: setOptDEn },
                   { opt: 'E', ta: optETa, setTa: setOptETa, en: optEEn, setEn: setOptEEn },
                 ].map((row) => (
-                  <div key={row.opt} className="grid grid-cols-2 gap-2">
+                  <div key={row.opt} className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     <input
                       required
                       type="text"
@@ -382,7 +382,7 @@ export const AdminQuestionsPage: React.FC = () => {
                 ))}
               </div>
 
-              <div className="grid grid-cols-3 gap-3">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <div>
                   <label className="block font-bold text-slate-700 mb-1">Correct Answer</label>
                   <select

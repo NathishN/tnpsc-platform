@@ -295,22 +295,22 @@ export const PracticeZonePage: React.FC = () => {
     const userPick = selectedAnswers[currentQ.id];
 
     return (
-      <div className="max-w-3xl mx-auto space-y-6 pb-12">
+      <div className="max-w-3xl mx-auto space-y-4 sm:space-y-6 pb-12">
         {/* Top Session Progress Bar */}
-        <div className="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-subtle flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <span className="text-xs font-black uppercase text-secondary bg-secondary-light px-2.5 py-1 rounded">
-              Question {currentIndex + 1} of {questions.length}
+        <div className="bg-white p-3.5 sm:p-4 rounded-2xl border border-slate-200/80 shadow-subtle flex flex-wrap items-center justify-between gap-2.5">
+          <div className="flex items-center gap-2 sm:gap-3">
+            <span className="text-xs font-black uppercase text-secondary bg-secondary-light px-2.5 py-1 rounded whitespace-nowrap">
+              Q {currentIndex + 1} / {questions.length}
             </span>
             <span className="text-xs text-slate-500 font-medium hidden sm:inline">
               {currentQ.subject_name_ta || currentQ.subject_name_en || 'General'}
             </span>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-2 sm:gap-3">
             <LanguageToggle variant="navbar" />
 
-            <div className="flex items-center gap-1.5 text-xs font-mono font-bold text-slate-700 bg-slate-100 px-3 py-1 rounded-lg">
+            <div className="flex items-center gap-1.5 text-xs font-mono font-bold text-slate-700 bg-slate-100 px-2.5 sm:px-3 py-1 rounded-lg">
               <Clock className="w-3.5 h-3.5 text-slate-500" />
               <span>{Math.floor(secondsSpent / 60).toString().padStart(2, '0')}:{(secondsSpent % 60).toString().padStart(2, '0')}</span>
             </div>
@@ -338,7 +338,7 @@ export const PracticeZonePage: React.FC = () => {
         </div>
 
         {/* Question Card */}
-        <div className="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-subtle space-y-6">
+        <div className="bg-white p-4 sm:p-8 rounded-2xl sm:rounded-3xl border border-slate-200/80 shadow-subtle space-y-5 sm:space-y-6">
           <div className="space-y-3">
             <div className="flex items-center gap-2">
               <span className="text-[11px] font-bold uppercase bg-slate-100 text-slate-600 px-2 py-0.5 rounded">
@@ -559,15 +559,15 @@ export const PracticeZonePage: React.FC = () => {
       </div>
 
       {/* Filter and Launch Bar */}
-      <div className="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-subtle flex flex-col md:flex-row items-center justify-between gap-4">
-        <div className="flex flex-wrap items-center gap-4 w-full md:w-auto">
+      <div className="bg-white p-4 sm:p-6 rounded-2xl border border-slate-200/80 shadow-subtle flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
+        <div className="grid grid-cols-1 sm:flex sm:flex-wrap items-center gap-3 sm:gap-4 w-full md:w-auto">
           {mode === 'subject_practice' && (
-            <div>
+            <div className="w-full sm:w-auto">
               <label className="block text-[11px] font-bold uppercase text-slate-500 mb-1">Subject</label>
               <select
                 value={selectedSubject}
                 onChange={(e) => setSelectedSubject(e.target.value)}
-                className="px-3 py-2 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-secondary/50"
+                className="w-full sm:w-auto px-3 py-2.5 sm:py-2 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-secondary/50"
               >
                 <option value="">All Subjects</option>
                 {subjects.map((s) => (
@@ -579,12 +579,12 @@ export const PracticeZonePage: React.FC = () => {
             </div>
           )}
 
-          <div>
+          <div className="w-full sm:w-auto">
             <label className="block text-[11px] font-bold uppercase text-slate-500 mb-1">Difficulty</label>
             <select
               value={difficulty}
               onChange={(e) => setDifficulty(e.target.value)}
-              className="px-3 py-2 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-secondary/50"
+              className="w-full sm:w-auto px-3 py-2.5 sm:py-2 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-secondary/50"
             >
               <option value="all">All Difficulties</option>
               <option value="easy">Easy (எளியவை)</option>

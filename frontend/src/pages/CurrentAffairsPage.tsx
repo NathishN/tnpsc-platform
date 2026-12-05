@@ -199,12 +199,12 @@ export const CurrentAffairsPage: React.FC = () => {
       {/* Feed Tab: Category Pills + Articles */}
       {activeTab === 'feed' && (
         <>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex items-center gap-2 overflow-x-auto pb-1.5 sm:flex-wrap sm:overflow-visible sm:pb-0 no-scrollbar">
             {categories.map((c) => (
               <button
                 key={c.key}
                 onClick={() => setSelectedCategory(c.key)}
-                className={`px-4 py-2 rounded-xl text-xs font-bold transition ${
+                className={`px-3.5 sm:px-4 py-2 rounded-xl text-xs font-bold transition whitespace-nowrap shrink-0 ${
                   selectedCategory === c.key
                     ? 'bg-primary text-white shadow-sm'
                     : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
@@ -422,8 +422,8 @@ export const CurrentAffairsPage: React.FC = () => {
 
       {/* DAILY CURRENT AFFAIRS QUIZ MODAL */}
       {showDailyQuizModal && quizMCQs.length > 0 && (
-        <div className="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 space-y-6 shadow-2xl border border-slate-100 animate-in zoom-in-95">
+        <div className="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4">
+          <div className="bg-white rounded-2xl sm:rounded-3xl max-w-xl w-full max-h-[90dvh] overflow-y-auto p-5 sm:p-8 space-y-5 sm:space-y-6 shadow-2xl border border-slate-100 animate-in zoom-in-95">
             <div className="flex items-center justify-between pb-4 border-b border-slate-100">
               <div>
                 <span className="text-xs font-bold text-secondary">Daily Current Affairs Quiz</span>

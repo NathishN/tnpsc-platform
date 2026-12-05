@@ -67,10 +67,10 @@ export const AnalyticsPage: React.FC = () => {
       {/* Exam Readiness Index & Syllabus Completion Projection */}
       {advanced && (
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          <div className="lg:col-span-2 bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-subtle space-y-5">
-            <div className="flex items-center justify-between">
+          <div className="lg:col-span-2 bg-white p-5 sm:p-8 rounded-2xl sm:rounded-3xl border border-slate-200/80 shadow-subtle space-y-5">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div className="flex items-center gap-2.5">
-                <ShieldCheck className="w-6 h-6 text-secondary" />
+                <ShieldCheck className="w-6 h-6 text-secondary shrink-0" />
                 <div>
                   <h2 className="text-base font-black text-slate-900">
                     {language === 'ta' ? 'தேர்வு தயார்நிலை குறியீடு' : 'TNPSC Exam Readiness Index'}
@@ -78,8 +78,8 @@ export const AnalyticsPage: React.FC = () => {
                   <p className="text-xs text-slate-500">Weighted score across syllabus, accuracy, mocks, and revision</p>
                 </div>
               </div>
-              <div className="text-right">
-                <div className="text-3xl font-black text-primary">{advanced.readiness_score}%</div>
+              <div className="flex sm:flex-col items-center sm:items-end justify-between sm:justify-start gap-2 bg-slate-50 sm:bg-transparent p-3 sm:p-0 rounded-xl border sm:border-0 border-slate-100">
+                <div className="text-2xl sm:text-3xl font-black text-primary">{advanced.readiness_score}%</div>
                 <span className="text-[11px] font-bold uppercase px-2.5 py-0.5 rounded-full bg-secondary/10 text-secondary">
                   {advanced.readiness_band}
                 </span>
@@ -211,10 +211,10 @@ export const AnalyticsPage: React.FC = () => {
           </div>
           <div className="h-64 w-full pt-2">
             <ResponsiveContainer width="100%" height="100%">
-              <BarChart data={stats?.subject_accuracy || []} layout="vertical">
+              <BarChart data={stats?.subject_accuracy || []} layout="vertical" margin={{ left: -8, right: 8 }}>
                 <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="#E2E8F0" />
-                <XAxis type="number" domain={[0, 100]} stroke="#64748B" fontSize={12} tickLine={false} />
-                <YAxis type="category" dataKey="subject" width={110} stroke="#64748B" fontSize={11} tickLine={false} />
+                <XAxis type="number" domain={[0, 100]} stroke="#64748B" fontSize={11} tickLine={false} />
+                <YAxis type="category" dataKey="subject" width={92} stroke="#64748B" fontSize={10} tickLine={false} />
                 <Tooltip
                   contentStyle={{ backgroundColor: '#142B4A', borderRadius: '12px', color: '#fff', fontSize: '12px' }}
                 />

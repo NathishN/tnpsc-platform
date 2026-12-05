@@ -77,6 +77,7 @@ export const HistoryGeographyPage: React.FC = () => {
   const [subject, setSubject] = useState<SubjectMode>('tn-history');
   const [activeTab, setActiveTab] = useState<HistoryTab>('chapters');
   const [activeModuleId, setActiveModuleId] = useState<string>('module-1');
+  const [mobileModulesOpen, setMobileModulesOpen] = useState<boolean>(false);
   const [practiceModuleId, setPracticeModuleId] = useState<PracticeFilter>('module-1');
 
   // Sub-tabs for Geography, Polity, Economy
@@ -229,7 +230,7 @@ export const HistoryGeographyPage: React.FC = () => {
           </div>
 
           {/* 4-SUBJECT SWITCHER */}
-          <div className="flex flex-wrap items-center gap-2.5 pt-2">
+          <div className="flex items-center gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0 pt-2 no-scrollbar">
             {(
               [
                 {
@@ -276,7 +277,7 @@ export const HistoryGeographyPage: React.FC = () => {
                   key={item.id}
                   type="button"
                   onClick={() => setSubject(item.id)}
-                  className={`btn-press inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold border transition ${
+                  className={`btn-press inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl text-xs sm:text-sm font-extrabold border transition whitespace-nowrap shrink-0 ${
                     isSelected
                       ? 'bg-white text-slate-950 border-white shadow-md'
                       : 'bg-white/10 text-white border-white/20 hover:bg-white/20'
@@ -340,13 +341,31 @@ export const HistoryGeographyPage: React.FC = () => {
             </div>
 
             {activeTab === 'chapters' && (
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-start">
                 <aside className="lg:col-span-3 space-y-2.5 lg:sticky lg:top-20">
-                  <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-3.5 space-y-2 max-h-[80vh] overflow-y-auto custom-scrollbar">
-                    <p className="px-2 text-[11px] font-extrabold text-slate-400 uppercase tracking-wider">
+                  <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-3.5 space-y-2">
+                    <button
+                      type="button"
+                      onClick={() => setMobileModulesOpen((v) => !v)}
+                      className="lg:hidden w-full flex items-center justify-between gap-2 text-left"
+                    >
+                      <div className="min-w-0">
+                        <p className="text-[10px] font-extrabold text-indigo-700 uppercase tracking-wider">
+                          Tamil Nadu History (9 Modules)
+                        </p>
+                        <p className="text-sm font-extrabold text-slate-900 truncate">
+                          {activeModule.code}: {activeModule.title}
+                        </p>
+                      </div>
+                      <span className="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-800 text-xs font-extrabold border border-indigo-200 shrink-0">
+                        {mobileModulesOpen ? 'Hide' : 'Change'}
+                      </span>
+                    </button>
+
+                    <p className="hidden lg:block px-2 text-[11px] font-extrabold text-slate-400 uppercase tracking-wider">
                       Tamil Nadu History (9 Modules)
                     </p>
-                    <div className="space-y-1.5">
+                    <div className={`${mobileModulesOpen ? 'block' : 'hidden'} lg:block space-y-1.5 max-h-[55vh] lg:max-h-[75vh] overflow-y-auto custom-scrollbar pt-2 lg:pt-0 border-t lg:border-t-0 border-slate-100`}>
                       {LIVE_HISTORY_MODULES.map((mod) => {
                         const isSelected = mod.id === activeModule.id;
                         return (
@@ -355,6 +374,7 @@ export const HistoryGeographyPage: React.FC = () => {
                             type="button"
                             onClick={() => {
                               setActiveModuleId(mod.id);
+                              setMobileModulesOpen(false);
                               window.scrollTo({ top: 0, behavior: 'smooth' });
                             }}
                             className={`w-full text-left p-3 rounded-xl border transition-all ${

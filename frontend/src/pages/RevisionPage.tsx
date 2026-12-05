@@ -167,29 +167,29 @@ export const RevisionPage: React.FC = () => {
                   </div>
                 </div>
 
-                <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+                <div className="pt-2 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <span className="text-xs font-semibold text-slate-600">
                     How well do you remember this concept?
                   </span>
-                  <div className="flex items-center gap-2">
+                  <div className="grid grid-cols-3 sm:flex items-center gap-2">
                     <button
                       onClick={() => handleRecordPerformance(item.id, 1)}
                       disabled={recordingId === item.id}
-                      className="px-3 py-1.5 rounded-xl bg-rose-50 text-rose-700 hover:bg-rose-100 border border-rose-200 text-xs font-bold"
+                      className="px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-xl bg-rose-50 text-rose-700 hover:bg-rose-100 border border-rose-200 text-[11px] sm:text-xs font-bold text-center"
                     >
                       Hard (1d)
                     </button>
                     <button
                       onClick={() => handleRecordPerformance(item.id, 3)}
                       disabled={recordingId === item.id}
-                      className="px-3 py-1.5 rounded-xl bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200 text-xs font-bold"
+                      className="px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-xl bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200 text-[11px] sm:text-xs font-bold text-center"
                     >
                       Good ({item.interval_days * 2}d)
                     </button>
                     <button
                       onClick={() => handleRecordPerformance(item.id, 5)}
                       disabled={recordingId === item.id}
-                      className="px-3 py-1.5 rounded-xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100 border border-emerald-200 text-xs font-bold"
+                      className="px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100 border border-emerald-200 text-[11px] sm:text-xs font-bold text-center"
                     >
                       Mastered ({item.interval_days * 3}d)
                     </button>
@@ -207,7 +207,7 @@ export const RevisionPage: React.FC = () => {
           <h2 className="text-base font-bold text-slate-900">Upcoming Scheduled Intervals</h2>
           <div className="divide-y divide-slate-100">
             {upcomingItems.map((item) => (
-              <div key={item.id} className="py-3 flex items-center justify-between text-xs">
+              <div key={item.id} className="py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 text-xs">
                 <div>
                   <span className="font-bold text-slate-800">{item.topic_name}</span>
                   <span className="text-slate-400 ml-2">({item.subject_name})</span>

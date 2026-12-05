@@ -3,7 +3,8 @@ import { useParams, useNavigate, Link } from 'react-router-dom';
 import {
   Clock, CheckCircle2, AlertCircle, ArrowLeft, ArrowRight,
   RotateCcw, Flag, Award, Sparkles, RefreshCw, AlertTriangle,
-  HelpCircle, ChevronLeft, ChevronRight, CheckCircle, XCircle
+  HelpCircle, ChevronLeft, ChevronRight, CheckCircle, XCircle,
+  LayoutGrid, X
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { api } from '../services/api';
@@ -31,6 +32,7 @@ export const ExamEnginePage: React.FC = () => {
   const [timeLeftSeconds, setTimeLeftSeconds] = useState<number>(180 * 60);
   const [totalSecondsElapsed, setTotalSecondsElapsed] = useState<number>(0);
   const [showSubmitModal, setShowSubmitModal] = useState(false);
+  const [showMobilePalette, setShowMobilePalette] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [examResult, setExamResult] = useState<ExamResult | null>(null);
 
@@ -398,16 +400,16 @@ export const ExamEnginePage: React.FC = () => {
             </div>
           )}
 
-          <div className="pt-4 flex items-center justify-center gap-4">
+          <div className="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4">
             <Link
               to="/dashboard"
-              className="px-6 py-3 rounded-xl bg-primary text-white text-xs sm:text-sm font-bold shadow-md hover:bg-primary-hover transition"
+              className="px-6 py-3 rounded-xl bg-primary text-white text-xs sm:text-sm font-bold shadow-md hover:bg-primary-hover transition text-center"
             >
               Back to Student Dashboard
             </Link>
             <Link
               to="/mock-tests"
-              className="px-6 py-3 rounded-xl border border-slate-300 text-slate-700 text-xs sm:text-sm font-bold hover:bg-slate-50 transition"
+              className="px-6 py-3 rounded-xl border border-slate-300 text-slate-700 text-xs sm:text-sm font-bold hover:bg-slate-50 transition text-center"
             >
               Explore More Mock Tests
             </Link>
@@ -514,29 +516,39 @@ export const ExamEnginePage: React.FC = () => {
   return (
     <div className="min-h-screen bg-slate-100 flex flex-col font-sans select-none">
       {/* Top CBT Bar */}
-      <header className="bg-primary text-white h-16 px-4 sm:px-8 flex items-center justify-between shadow-md sticky top-0 z-40">
-        <div className="flex items-center gap-3">
-          <span className="bg-secondary text-white text-xs font-black px-2.5 py-1 rounded">
-            CBT Mode
+      <header className="bg-primary text-white min-h-14 sm:h-16 px-3 sm:px-6 lg:px-8 py-2 sm:py-0 flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 shadow-md sticky top-0 z-40">
+        <div className="flex items-center gap-2 min-w-0 flex-1">
+          <span className="bg-secondary text-white text-[10px] sm:text-xs font-black px-2 py-0.5 sm:px-2.5 sm:py-1 rounded shrink-0">
+            CBT
           </span>
-          <span className="font-bold text-sm truncate max-w-[240px] sm:max-w-md">
+          <span className="font-bold text-xs sm:text-sm truncate">
             {examData?.title}
           </span>
         </div>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-1.5 sm:gap-3 shrink-0 w-full sm:w-auto justify-between sm:justify-end">
+          {/* Mobile Palette Quick Drawer Trigger */}
+          <button
+            type="button"
+            onClick={() => setShowMobilePalette(true)}
+            className="lg:hidden inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-white text-[11px] font-bold"
+          >
+            <LayoutGrid className="w-3.5 h-3.5 text-accent" />
+            <span>Q {currentIndex + 1}/{examData?.questions.length}</span>
+          </button>
+
           {/* Real-time Medium Switcher */}
           <LanguageToggle variant="navbar" className="bg-slate-900 border-slate-700 text-white" />
 
           {/* Synchronized Countdown Timer */}
-          <div className="flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-accent font-mono font-black text-sm sm:text-base">
-            <Clock className="w-4 h-4 text-accent animate-pulse" />
+          <div className="flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-accent font-mono font-black text-xs sm:text-base">
+            <Clock className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-accent animate-pulse shrink-0" />
             <span>{formatTime(timeLeftSeconds)}</span>
           </div>
 
           <button
             onClick={() => setShowSubmitModal(true)}
-            className="px-4 py-2 rounded-xl bg-secondary hover:bg-secondary-hover text-white text-xs font-bold shadow transition"
+            className="px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl bg-secondary hover:bg-secondary-hover text-white text-[11px] sm:text-xs font-bold shadow transition whitespace-nowrap"
           >
             {t('submitExam')}
           </button>
@@ -544,16 +556,16 @@ export const ExamEnginePage: React.FC = () => {
       </header>
 
       {/* Main Examination Working Area */}
-      <div className="flex-1 w-full p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div className="flex-1 w-full p-3 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6">
         {/* Left Column: Active Question Workspace (8 cols) */}
-        <div className="lg:col-span-8 bg-white rounded-3xl border border-slate-200/80 shadow-subtle p-6 sm:p-8 flex flex-col justify-between space-y-6">
-          <div className="space-y-6">
+        <div className="lg:col-span-8 bg-white rounded-2xl sm:rounded-3xl border border-slate-200/80 shadow-subtle p-4 sm:p-8 flex flex-col justify-between space-y-5 sm:space-y-6">
+          <div className="space-y-5 sm:space-y-6">
             {/* Question Header */}
-            <div className="flex items-center justify-between pb-4 border-b border-slate-100">
+            <div className="flex flex-wrap items-center justify-between gap-2 pb-3 sm:pb-4 border-b border-slate-100">
               <span className="text-xs font-black uppercase text-secondary bg-secondary-light px-3 py-1 rounded-full">
                 Question {currentIndex + 1} of {examData?.questions.length}
               </span>
-              <div className="flex items-center gap-2 text-xs text-slate-500 font-bold">
+              <div className="flex items-center gap-2 text-[11px] sm:text-xs text-slate-500 font-bold">
                 <span>Marks: +1.5</span>
                 <span>•</span>
                 <span>Negative: 0.0</span>
@@ -629,47 +641,67 @@ export const ExamEnginePage: React.FC = () => {
           </div>
 
           {/* Bottom Question Controls */}
-          <div className="pt-6 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
-            <div className="flex items-center gap-2">
+          <div className="pt-5 sm:pt-6 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="grid grid-cols-2 sm:flex items-center gap-2">
               <button
                 onClick={handleMarkForReviewAndNext}
-                className="px-3.5 py-2 rounded-xl bg-purple-50 text-purple-700 hover:bg-purple-100 text-xs font-bold transition border border-purple-200"
+                className="px-3 sm:px-3.5 py-2.5 sm:py-2 rounded-xl bg-purple-50 text-purple-700 hover:bg-purple-100 text-xs font-bold transition border border-purple-200 text-center"
               >
                 {t('markForReview')} & Next
               </button>
               <button
                 onClick={handleClearResponse}
-                className="px-3.5 py-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 text-xs font-semibold transition"
+                className="px-3 sm:px-3.5 py-2.5 sm:py-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 text-xs font-semibold transition text-center"
               >
                 {t('clearResponse')}
               </button>
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="grid grid-cols-2 sm:flex items-center gap-2">
               <button
                 onClick={goToPrev}
                 disabled={currentIndex === 0}
-                className="px-4 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-50 disabled:opacity-40"
+                className="px-4 py-2.5 sm:py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-50 disabled:opacity-40 text-center"
               >
                 {t('previous')}
               </button>
               <button
                 onClick={handleSaveAndNext}
-                className="px-5 py-2 rounded-xl bg-primary hover:bg-primary-hover text-white text-xs font-bold shadow transition flex items-center gap-1.5"
+                className="px-4 sm:px-5 py-2.5 sm:py-2 rounded-xl bg-primary hover:bg-primary-hover text-white text-xs font-bold shadow transition flex items-center justify-center gap-1.5"
               >
                 <span>{currentIndex === (examData?.questions.length || 0) - 1 ? 'Last Question' : t('saveAndNext')}</span>
-                <ChevronRight className="w-4 h-4" />
+                <ChevronRight className="w-4 h-4 shrink-0" />
               </button>
             </div>
           </div>
         </div>
 
-        {/* Right Column: Question Palette & Official Status Legend (4 cols) */}
-        <div className="lg:col-span-4 bg-white rounded-3xl border border-slate-200/80 shadow-subtle p-6 space-y-6 flex flex-col justify-between">
+        {/* Right Column: Question Palette & Official Status Legend (4 cols, desktop inline; mobile via slide-over sheet) */}
+        <div
+          className={`${
+            showMobilePalette
+              ? 'fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-end lg:static lg:bg-transparent lg:backdrop-blur-none'
+              : 'hidden lg:flex'
+          } lg:col-span-4`}
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setShowMobilePalette(false);
+          }}
+        >
+        <div className="w-full max-h-[82dvh] lg:max-h-none overflow-y-auto bg-white rounded-t-3xl lg:rounded-3xl border border-slate-200/80 shadow-subtle p-5 sm:p-6 space-y-5 flex flex-col justify-between pb-safe lg:pb-6">
           <div className="space-y-4">
-            <h3 className="text-sm font-black text-slate-900 uppercase tracking-wider">
-              {t('questionPalette')}
-            </h3>
+            <div className="flex items-center justify-between">
+              <h3 className="text-sm font-black text-slate-900 uppercase tracking-wider">
+                {t('questionPalette')}
+              </h3>
+              <button
+                type="button"
+                onClick={() => setShowMobilePalette(false)}
+                className="lg:hidden p-1.5 rounded-lg text-slate-500 hover:bg-slate-100"
+                aria-label="Close question palette"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
 
             {/* Official 5 Statuses Legend */}
             <div className="grid grid-cols-2 gap-2 text-[11px] p-3 rounded-2xl bg-slate-50 border border-slate-100">
@@ -726,7 +758,10 @@ export const ExamEnginePage: React.FC = () => {
                 return (
                   <button
                     key={q.id}
-                    onClick={() => jumpToQuestion(idx)}
+                    onClick={() => {
+                      jumpToQuestion(idx);
+                      setShowMobilePalette(false);
+                    }}
                     className={`h-9 rounded-xl text-xs font-bold transition flex items-center justify-center relative ${colorStyle} ${
                       isCurrent ? 'ring-2 ring-primary ring-offset-2 scale-105' : ''
                     }`}
@@ -739,11 +774,15 @@ export const ExamEnginePage: React.FC = () => {
           </div>
 
           <button
-            onClick={() => setShowSubmitModal(true)}
+            onClick={() => {
+              setShowMobilePalette(false);
+              setShowSubmitModal(true);
+            }}
             className="w-full py-3 rounded-xl bg-secondary hover:bg-secondary-hover text-white text-xs font-bold shadow-md transition"
           >
             {t('submitExam')}
           </button>
+        </div>
         </div>
       </div>
 

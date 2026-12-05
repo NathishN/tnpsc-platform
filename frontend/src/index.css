@@ -13,12 +13,16 @@
 
   html {
     scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
   }
 
   body {
     @apply bg-background text-slate-900 antialiased font-semibold;
     font-weight: 600;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: clip;
   }
 
   /* High-readability bold typography across the entire platform */
@@ -66,14 +70,16 @@
   .stagger > *:nth-child(8) { animation-delay: 0.38s; }
   .stagger > *:nth-child(n+9) { animation-delay: 0.42s; }
 
-  /* Lift-on-hover card */
+  /* Lift-on-hover card (hover devices only to prevent sticky touch states) */
   .card-lift {
     transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
                 box-shadow 0.25s ease, border-color 0.25s ease;
   }
-  .card-lift:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 18px 36px -14px rgba(30, 27, 75, 0.22);
+  @media (hover: hover) {
+    .card-lift:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px -14px rgba(30, 27, 75, 0.22);
+    }
   }
   .card-lift:active {
     transform: translateY(-1px) scale(0.995);
@@ -83,7 +89,9 @@
   .btn-press {
     transition: transform 0.15s ease, box-shadow 0.2s ease, background-color 0.2s ease;
   }
-  .btn-press:hover { transform: translateY(-1px); }
+  @media (hover: hover) {
+    .btn-press:hover { transform: translateY(-1px); }
+  }
   .btn-press:active { transform: translateY(0) scale(0.97); }
 
   /* Shine sweep across primary CTAs */
@@ -172,6 +180,20 @@ html[data-theme-medium="english"] .medium-badge {
 }
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
   background: rgba(100, 116, 139, 0.6);
+}
+
+/* Hide scrollbars cleanly for mobile horizontal pill rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Mobile safe-area bottom padding (notched iOS/Android devices) */
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 0.35rem);
 }
 
 /* Accessibility: respect reduced-motion preferences */
